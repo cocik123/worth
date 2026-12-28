@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<defs><marker id="ah" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker></defs>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="45" font-size="28" text-anchor="middle" fill="#222" font-weight="bold">금리가 주가에 닿는 세 갈래</text>
+<rect x="370" y="75" width="260" height="70" rx="10" fill="#EEF3FA" stroke="#222" stroke-width="2"/>
+<text x="500" y="120" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">기준금리 (중앙은행)</text>
+<line x1="500" y1="145" x2="175" y2="225" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="500" y1="145" x2="500" y2="225" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="500" y1="145" x2="825" y2="225" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="25" y="230" width="300" height="80" rx="10" fill="#ffffff" stroke="#1F5FA8" stroke-width="4"/>
+<text x="175" y="280" font-size="24" text-anchor="middle" fill="#222">국채 금리</text>
+<rect x="350" y="230" width="300" height="80" rx="10" fill="#ffffff" stroke="#E07B00" stroke-width="4" stroke-dasharray="12 6"/>
+<text x="500" y="280" font-size="24" text-anchor="middle" fill="#222">대출·회사채 이자율</text>
+<rect x="675" y="230" width="300" height="80" rx="10" fill="#ffffff" stroke="#8A8F98" stroke-width="4" stroke-dasharray="3 5"/>
+<text x="825" y="280" font-size="24" text-anchor="middle" fill="#222">예금 금리</text>
+<line x1="175" y1="310" x2="175" y2="365" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="500" y1="310" x2="500" y2="365" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="825" y1="310" x2="825" y2="365" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="25" y="370" width="300" height="80" rx="10" fill="#1F5FA8" stroke="#1F5FA8" stroke-width="4"/>
+<text x="175" y="420" font-size="24" text-anchor="middle" fill="#ffffff">할인율 r → PER</text>
+<rect x="350" y="370" width="300" height="80" rx="10" fill="#FCEBD6" stroke="#E07B00" stroke-width="4" stroke-dasharray="12 6"/>
+<text x="500" y="420" font-size="24" text-anchor="middle" fill="#222">이자비용 → EPS</text>
+<rect x="675" y="370" width="300" height="80" rx="10" fill="#EDEEF0" stroke="#8A8F98" stroke-width="4" stroke-dasharray="3 5"/>
+<text x="825" y="420" font-size="24" text-anchor="middle" fill="#222">옮겨 가는 돈 → 수급</text>
+<text x="175" y="500" font-size="24" text-anchor="middle" fill="#1F5FA8" font-weight="bold">할인율의 길</text>
+<text x="500" y="500" font-size="24" text-anchor="middle" fill="#B35F00" font-weight="bold">이자의 길</text>
+<text x="825" y="500" font-size="24" text-anchor="middle" fill="#555" font-weight="bold">돈의 길</text>
+<text x="175" y="535" font-size="24" text-anchor="middle" fill="#555">1·2·3단계</text>
+<text x="500" y="535" font-size="24" text-anchor="middle" fill="#555">4단계</text>
+<text x="825" y="535" font-size="24" text-anchor="middle" fill="#555">4단계</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#ffffff"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">회사 값의 몇 %가 N년 안에 들어오나 (모형, r 10%)</text>
+<line x1="120" y1="80" x2="120" y2="500" stroke="#222" stroke-width="2"/>
+<line x1="120" y1="500" x2="940" y2="500" stroke="#222" stroke-width="2"/>
+<line x1="120" y1="80" x2="940" y2="80" stroke="#DDD" stroke-width="1"/>
+<line x1="120" y1="185" x2="940" y2="185" stroke="#DDD" stroke-width="1"/>
+<line x1="120" y1="395" x2="940" y2="395" stroke="#DDD" stroke-width="1"/>
+<text x="108" y="88" font-size="24" text-anchor="end" fill="#222">100%</text>
+<text x="108" y="193" font-size="24" text-anchor="end" fill="#222">75%</text>
+<text x="108" y="298" font-size="24" text-anchor="end" fill="#222">50%</text>
+<text x="108" y="403" font-size="24" text-anchor="end" fill="#222">25%</text>
+<text x="108" y="508" font-size="24" text-anchor="end" fill="#222">0%</text>
+<text x="120" y="535" font-size="24" text-anchor="middle" fill="#222">0</text>
+<text x="325" y="535" font-size="24" text-anchor="middle" fill="#222">10</text>
+<text x="530" y="535" font-size="24" text-anchor="middle" fill="#222">20</text>
+<text x="735" y="535" font-size="24" text-anchor="middle" fill="#222">30</text>
+<text x="940" y="535" font-size="24" text-anchor="middle" fill="#222">40</text>
+<text x="530" y="578" font-size="24" text-anchor="middle" fill="#222">지금부터 몇 년 뒤까지 (년)</text>
+<line x1="120" y1="290" x2="940" y2="290" stroke="#8A8F98" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="935" y="280" font-size="24" text-anchor="end" fill="#555">절반</text>
+<polyline fill="none" stroke="#1F5FA8" stroke-width="4" points="120,500 161,426.9 202,366.9 243,316.9 284,276.1 325,242.1 366,214.0 407,190.5 448,171.6 489,155.6 530,142.6 632.5,118.6 735,103.9 837.5,95.1 940,89.2"/>
+<polyline fill="none" stroke="#E07B00" stroke-width="4" stroke-dasharray="14 8" points="120,500 161,462.6 202,428.6 243,397.5 284,369.4 325,343.8 366,320.2 407,298.8 448,279.5 489,261.9 530,245.5 632.5,211.5 735,184.2 837.5,162.3 940,145.5"/>
+<circle cx="269" cy="290" r="8" fill="#1F5FA8"/>
+<circle cx="425.5" cy="290" r="8" fill="#ffffff" stroke="#E07B00" stroke-width="4"/>
+<text x="255" y="275" font-size="24" text-anchor="end" fill="#1F5FA8" font-weight="bold">7.3년</text>
+<text x="438" y="325" font-size="24" text-anchor="start" fill="#B35F00" font-weight="bold">14.9년</text>
+<line x1="520" y1="372" x2="570" y2="372" stroke="#1F5FA8" stroke-width="4"/>
+<text x="582" y="380" font-size="24" fill="#222">성장 0%, 듀레이션 11년</text>
+<line x1="520" y1="427" x2="570" y2="427" stroke="#E07B00" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="582" y="435" font-size="24" fill="#222">성장 5%, 듀레이션 22년</text>
+</svg>

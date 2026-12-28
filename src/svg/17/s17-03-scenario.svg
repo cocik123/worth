@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="sans-serif">
+<defs>
+<pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FCEBD6"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#ffffff"/><circle cx="6" cy="6" r="2.5" fill="#8A8F98"/></pattern>
+</defs>
+<rect width="1000" height="520" fill="#ffffff"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">성장 5% 한빛전자의 PER — 금리가 내린 이유별 (모형)</text>
+<line x1="732" y1="85" x2="732" y2="495" stroke="#8A8F98" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="20" y="120" font-size="24" fill="#222" font-weight="bold">기준</text>
+<text x="20" y="150" font-size="24" fill="#555">r 10%, g 5%, ROE 25%</text>
+<rect x="460" y="102" width="272" height="50" fill="#8A8F98"/>
+<text x="746" y="136" font-size="24" fill="#222">16.0 (기준)</text>
+<text x="20" y="220" font-size="24" fill="#222" font-weight="bold">A 실질금리만 1%p 하락</text>
+<text x="20" y="250" font-size="24" fill="#555">r 10→9%, g 5% 그대로</text>
+<rect x="460" y="202" width="340" height="50" fill="#1F5FA8"/>
+<text x="814" y="236" font-size="24" fill="#222">20.0 (+25%)</text>
+<text x="20" y="320" font-size="24" fill="#222" font-weight="bold">B 물가 기대만 1%p 하락</text>
+<text x="20" y="350" font-size="24" fill="#555">r 10→9%, g 5→4%</text>
+<rect x="460" y="302" width="285.6" height="50" fill="url(#hatch)" stroke="#E07B00" stroke-width="2"/>
+<text x="760" y="336" font-size="24" fill="#222">16.8 (+5%)</text>
+<text x="20" y="420" font-size="24" fill="#222" font-weight="bold">C 경기 침체 걱정</text>
+<text x="20" y="450" font-size="24" fill="#555">r 10→9%, g 5→3.5%</text>
+<rect x="460" y="402" width="265.8" height="50" fill="url(#dots)" stroke="#555" stroke-width="2"/>
+<text x="744" y="436" font-size="24" fill="#222">15.6 (−2.3%)</text>
+<text x="20" y="500" font-size="24" fill="#555">PER = (1 − g ÷ ROE) ÷ (r − g), 16강 2단계 식</text>
+</svg>

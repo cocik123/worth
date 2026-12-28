@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#1F5FA8"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="580" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="26" font-weight="bold" fill="#222222">같은 3억 원을 돌려주는 두 방법 (한빛전자, 1주 기준)</text>
+<rect x="40" y="64" width="24" height="24" fill="#1F5FA8"/><text x="72" y="85" font-size="24" fill="#222222">주가</text>
+<rect x="160" y="64" width="24" height="24" fill="#E07B00"/><text x="192" y="85" font-size="24" fill="#222222">받은 현금 배당</text>
+<rect x="400" y="64" width="24" height="24" fill="url(#h)"/><text x="432" y="85" font-size="24" fill="#222222">주식 수가 줄어든 뒤의 주가</text>
+<line x1="80" y1="470" x2="920" y2="470" stroke="#8A8F98" stroke-width="2"/>
+<rect x="110" y="130" width="160" height="340" fill="#1F5FA8"/>
+<rect x="420" y="140" width="160" height="330" fill="#1F5FA8"/>
+<rect x="420" y="130" width="160" height="10" fill="#E07B00"/>
+<rect x="730" y="130" width="160" height="340" fill="url(#h)"/>
+<text x="190" y="118" font-size="24" text-anchor="middle" fill="#222222">10,030원</text>
+<text x="500" y="118" font-size="24" text-anchor="middle" fill="#222222">9,730원 + 배당 300원</text>
+<text x="810" y="118" font-size="24" text-anchor="middle" fill="#222222">10,030원</text>
+<rect x="115" y="248" width="150" height="70" fill="#FFFFFF"/>
+<rect x="425" y="248" width="150" height="70" fill="#FFFFFF"/>
+<rect x="735" y="248" width="150" height="70" fill="#FFFFFF"/>
+<text x="190" y="275" font-size="24" text-anchor="middle" fill="#222222">시가총액</text>
+<text x="190" y="305" font-size="24" text-anchor="middle" fill="#222222">100.3억 원</text>
+<text x="500" y="275" font-size="24" text-anchor="middle" fill="#222222">시가총액</text>
+<text x="500" y="305" font-size="24" text-anchor="middle" fill="#222222">97.3억 원</text>
+<text x="810" y="275" font-size="24" text-anchor="middle" fill="#222222">시가총액</text>
+<text x="810" y="305" font-size="24" text-anchor="middle" fill="#222222">97.3억 원</text>
+<text x="190" y="505" font-size="24" text-anchor="middle" fill="#222222">배당 전</text>
+<text x="500" y="505" font-size="24" text-anchor="middle" fill="#222222">배당 뒤 (현금으로 받음)</text>
+<text x="810" y="505" font-size="24" text-anchor="middle" fill="#222222">자사주 소각 뒤</text>
+<text x="190" y="540" font-size="24" text-anchor="middle" fill="#8A8F98">100만 주</text>
+<text x="500" y="540" font-size="24" text-anchor="middle" fill="#8A8F98">100만 주</text>
+<text x="810" y="540" font-size="24" text-anchor="middle" fill="#8A8F98">970,090주</text>
+</svg>

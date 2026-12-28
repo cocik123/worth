@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="26" font-weight="bold" fill="#222222">배당 300원 뒤 주주가 가진 것 (모형)</text>
+<rect x="40" y="70" width="24" height="24" fill="#1F5FA8"/><text x="72" y="91" font-size="24" fill="#222222">배당 뒤 주가</text>
+<rect x="250" y="70" width="24" height="24" fill="#E07B00"/><text x="282" y="91" font-size="24" fill="#222222">받은 배당</text>
+<line x1="180" y1="470" x2="730" y2="470" stroke="#8A8F98" stroke-width="2"/>
+<line x1="180" y1="258" x2="730" y2="258" stroke="#8A8F98" stroke-width="2" stroke-dasharray="10,8"/>
+<text x="740" y="250" font-size="24" fill="#8A8F98">배당 전 10,030원</text>
+<rect x="210" y="378" width="180" height="92" fill="#1F5FA8"/>
+<rect x="210" y="258" width="180" height="120" fill="#E07B00"/>
+<rect x="530" y="318" width="180" height="152" fill="#1F5FA8"/>
+<rect x="530" y="198" width="180" height="120" fill="#E07B00"/>
+<text x="300" y="432" font-size="24" text-anchor="middle" fill="#FFFFFF">주가 9,730원</text>
+<text x="300" y="326" font-size="24" text-anchor="middle" fill="#222222">배당 300원</text>
+<text x="620" y="402" font-size="24" text-anchor="middle" fill="#FFFFFF">주가 9,880원</text>
+<text x="620" y="266" font-size="24" text-anchor="middle" fill="#222222">배당 300원</text>
+<text x="300" y="240" font-size="24" text-anchor="middle" fill="#222222">합계 10,030원 (변화 0)</text>
+<text x="620" y="180" font-size="24" text-anchor="middle" fill="#222222">합계 10,180원 (+150원)</text>
+<text x="300" y="505" font-size="24" text-anchor="middle" fill="#222222">현금 1원 = 1원</text>
+<text x="300" y="540" font-size="24" text-anchor="middle" fill="#8A8F98">그대로 인정</text>
+<text x="620" y="505" font-size="24" text-anchor="middle" fill="#222222">현금 1원 = 0.5원</text>
+<text x="620" y="540" font-size="24" text-anchor="middle" fill="#8A8F98">절반만 인정</text>
+<text x="40" y="580" font-size="24" fill="#8A8F98">세로축은 9,500원부터 (모형, 세금 무시)</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#1F5FA8"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="30" y="45" font-size="26" font-weight="bold" fill="#222222">자사주 매입 발표 뒤 4년 초과수익률 (미국 1980~1990년 발표)</text>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#8A8F98" stroke-width="2"/>
+<rect x="130" y="370" width="180" height="80" fill="#8A8F98"/>
+<rect x="410" y="150" width="180" height="300" fill="url(#h)"/>
+<rect x="690" y="446" width="180" height="4" fill="#E07B00"/>
+<text x="220" y="355" font-size="26" font-weight="bold" text-anchor="middle" fill="#222222">12.1%</text>
+<text x="500" y="135" font-size="26" font-weight="bold" text-anchor="middle" fill="#222222">45.3%</text>
+<text x="780" y="430" font-size="24" text-anchor="middle" fill="#E07B00">양의 표류 없음</text>
+<text x="220" y="490" font-size="24" text-anchor="middle" fill="#222222">전체</text>
+<text x="500" y="490" font-size="24" text-anchor="middle" fill="#222222">가치주</text>
+<text x="780" y="490" font-size="24" text-anchor="middle" fill="#222222">글래머주(인기주)</text>
+<text x="220" y="525" font-size="24" text-anchor="middle" fill="#8A8F98">(모든 발표)</text>
+<text x="500" y="525" font-size="24" text-anchor="middle" fill="#8A8F98">(저평가 가능성 큼)</text>
+<text x="780" y="525" font-size="24" text-anchor="middle" fill="#8A8F98">(저평가 가능성 작음)</text>
+<text x="30" y="575" font-size="24" fill="#8A8F98">출처: Ikenberry·Lakonishok·Vermaelen(1995) 초록</text>
+</svg>

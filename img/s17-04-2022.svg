@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" font-family="sans-serif">
+<defs>
+<pattern id="hatch4" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FCEBD6"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="590" fill="#ffffff"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">2022년: 금리가 크게 오른 해의 성장주와 가치주</text>
+<line x1="90" y1="120" x2="580" y2="120" stroke="#222" stroke-width="2"/>
+<text x="80" y="128" font-size="24" text-anchor="end" fill="#222">0%</text>
+<rect x="100" y="120" width="160" height="291" fill="#1F5FA8"/>
+<text x="180" y="446" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">−29.1%</text>
+<rect x="400" y="120" width="160" height="75" fill="url(#hatch4)" stroke="#E07B00" stroke-width="2"/>
+<text x="480" y="230" font-size="24" text-anchor="middle" fill="#222" font-weight="bold">−7.5%</text>
+<text x="180" y="485" font-size="24" text-anchor="middle" fill="#222">성장주 지수</text>
+<text x="480" y="485" font-size="24" text-anchor="middle" fill="#222">가치주 지수</text>
+<text x="180" y="518" font-size="24" text-anchor="middle" fill="#555">Russell 1000 Growth</text>
+<text x="480" y="518" font-size="24" text-anchor="middle" fill="#555">Russell 1000 Value</text>
+<rect x="640" y="110" width="340" height="300" rx="10" fill="#F4F5F7" stroke="#8A8F98" stroke-width="2"/>
+<text x="660" y="155" font-size="24" fill="#222" font-weight="bold">미국 10년 국채 금리</text>
+<text x="660" y="192" font-size="24" fill="#222">1.51% → 3.88%</text>
+<text x="660" y="265" font-size="24" fill="#222" font-weight="bold">연준 정책금리 범위</text>
+<text x="660" y="302" font-size="24" fill="#222">0~0.25% →</text>
+<text x="660" y="337" font-size="24" fill="#222">4.25~4.5%</text>
+<text x="660" y="390" font-size="24" fill="#555">2021년 말 → 2022년 말</text>
+<text x="500" y="570" font-size="24" text-anchor="middle" fill="#555">막대: 2022년 총수익률(배당 포함), FTSE Russell</text>
+</svg>

@@ -22,6 +22,10 @@ button{font:inherit;font-weight:500;color:inherit;min-height:44px;border:0;borde
 button:disabled{opacity:.35}
 header button,nav button{flex:1;box-shadow:none;white-space:nowrap;padding:8px 2px}
 .go,header [aria-current],nav [aria-current]{background:var(--ink);color:var(--bg);font-weight:700}
+/* 꾹 누르기를 브라우저가 스크롤, 글자 선택, 메뉴로 가로채지 않게 한다 */
+header button{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.sort button{outline:1px dashed var(--sub);outline-offset:-1px}
+.sort .lift{position:relative;z-index:1;outline:0;background:var(--ink);color:var(--bg);box-shadow:0 4px 14px #0006;cursor:grabbing}
 .top{display:flex;align-items:flex-start;gap:8px}.top h1{margin-right:auto}
 .lead{margin:2px 0 8px;color:var(--sub)}
 .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin:0 -16px 14px;padding:0 12px;overflow-x:auto;scrollbar-width:none}
@@ -36,6 +40,10 @@ figcaption{padding:6px 8px 0;font-size:15px;line-height:1.5}figcaption small{dis
 .tw{overflow-x:auto;margin:0 0 14px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}th,td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top;min-width:68px}th{font-size:14px;color:var(--sub);font-weight:500}td:nth-child(n+2){min-width:84px}
 pre{background:var(--soft);border-radius:10px;padding:12px;overflow-x:auto;font:14px/1.5 Consolas,"D2Coding",monospace;margin:0 0 14px}code{font-family:Consolas,monospace;font-size:.93em}
 .todo{margin:0 0 14px}.todo label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.todo input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--hi)}
+.tight :is(th,td){min-width:0;padding-right:6px;font-size:14px}.tight td{white-space:nowrap}
+.cards>div{border-radius:10px;box-shadow:inset 0 0 0 1px var(--line);padding:10px 14px;margin:0 0 10px}.cards dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:6px 0 0;font-size:15px;line-height:1.5}.cards dt{color:var(--sub);max-width:120px}.cards dd{margin:0}
+.tm{color:inherit;text-decoration:underline dotted var(--hi);text-underline-offset:4px;text-decoration-thickness:2px}.def{background:var(--soft);border-radius:10px;padding:10px 14px;margin:0 0 12px;font-size:15px;list-style:none}
+.warn{margin-top:18px;font-size:15px;color:var(--sub)}
 .src{font-size:15px;color:var(--sub)}.next{border-top:1px solid var(--line);padding-top:14px}
 .item{display:block;width:100%;text-align:left;box-shadow:none;border-radius:0;border-bottom:1px solid var(--line);padding:9px 0;font-weight:400}.item b{display:block;font-weight:600;line-height:1.4}.item small{display:block;line-height:1.45}.item[aria-current] b{color:var(--hi)}
 input[type=search],input[type=number]{width:100%;font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px}
@@ -52,12 +60,12 @@ dialog img{display:block;width:max(100%,860px);margin:auto;max-width:1200px;heig
 <main id="app"></main>
 <dialog id="big" aria-label="그림 크게 보기"></dialog>
 <nav aria-label="메뉴"><div><button data-v="feed">이어서</button><button data-v="list">목록</button><button data-v="calc">계산</button><button data-v="help">도움말</button></div></nav>
-<script src="data.js?v=a528f37f"></script>
+<script src="data.js?v=e452b9be"></script>
 <script>{
 const $=i=>document.getElementById(i),app=$('app'),big=$('big'),LS='worth-v1',GAP=[1,2,4,7,15,30,60];
 const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-// su 보던 분야, at 분야마다 보던 [강, 갈피], p 익힌 강(d 다시 물을 날, b 맞힌 횟수), k 표시한 점검표, c 계산에 넣은 값
-let S={su:'r',at:{r:['r1',0],s:['s1',0]},p:{},k:{},c:{}};
+// su 보던 분야, at 분야마다 보던 [강, 갈피], p 익힌 강(d 다시 물을 날, b 맞힌 횟수), k 표시한 점검표, c 계산에 넣은 값, o 분야 단추의 순서
+let S={su:'r',at:{r:['r1',0],s:['s1',0]},p:{},k:{},c:{},o:[]};
 const by=Object.fromEntries(L.map(x=>[x.id,x]));
 try{Object.assign(S,JSON.parse(localStorage.getItem(LS)||'{}'))}catch{}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch{}};
@@ -95,15 +103,17 @@ const outS={mul:()=>{const v=((1+val('eps')/100)*(1+val('per')/100)-1)*100;retur
  pv:()=>{const a=100/(1+val('dr')/100)**val('yrs'),b=100/(1+val('dr2')/100)**val('yrs');return`<p class="big">${a.toFixed(1)}원 → ${b.toFixed(1)}원 (${pct((b/a-1)*100)})</p><p>${val('yrs')}년 뒤 100원의 지금 값이에요. 햇수를 1로 바꿔 보면, 먼 미래의 돈일수록 금리에 더 흔들리는 것이 보여요.</p>`},
  loss:()=>{const l=val('loss');return l>=100?'<p class="big">되찾을 수 없어요</p><p>남은 돈이 0이면 몇 배로 불려도 0이에요.</p>':`<p class="big">${pct(l/(100-l)*100)} 올라야 본전</p><p>줄어든 돈을 바탕으로 다시 벌어야 해서, 잃은 비율보다 더 크게 올라야 해요.</p>`}};
 const calcView=()=>S.su=='r'?`<h1>얼마까지 빌릴 수 있나</h1><p class="lead">세 문 가운데 가장 좁은 문이 한도예요.</p><div class="calc">${F.r.map(f=>field(f[0])).join('')}</div><div id="o-r" aria-live="polite">${outR()}</div>
-<p><small>처음 숫자는 강의의 예시 부부(규제지역, 생애 첫 집, 주기형 대출)예요. 2026년 12월 27일 기준으로 규제지역 LTV는 무주택 40%, 생애 첫 집 70%이고, 금액 한도는 집값 15억 원 이하 6억, 25억 원 이하 4억, 그 위는 2억 원이에요. 제도는 자주 바뀌니 계약 전에 은행에서 확인하세요.</small></p><p><a href="#" data-les="r6">6강 대출 규제</a></p>`
+<p><small>처음 숫자는 강의의 예시 부부(규제지역, 생애 첫 집, 주기형 대출)예요. 규제지역 LTV는 무주택 40%, 생애 첫 집 70%이고, 금액 한도는 집값 15억 원 이하 6억, 25억 원 이하 4억, 그 위는 2억 원이에요. 제도는 자주 바뀌니 계약 전에 은행에서 확인하세요.</small></p><p><a href="#" data-les="r6">6강 대출 규제</a></p>`
 :`<h1>주가를 숫자로 풀어 보기</h1><h2>주가 = EPS × PER</h2><div class="calc">${field('eps')}${field('per')}</div><div class="box key" id="o-mul" aria-live="polite">${outS.mul()}</div><h2>미래의 돈은 지금 얼마인가</h2><div class="calc">${field('yrs')}${field('dr')}${field('dr2')}</div><div class="box key" id="o-pv" aria-live="polite">${outS.pv()}</div><h2>잃은 돈을 되찾으려면</h2><div class="calc">${field('loss')}</div><div class="box key" id="o-loss" aria-live="polite">${outS.loss()}</div>`;
 
 const helpView=()=>`<h1>도움말</h1>
 <details open><summary>읽는 순서</summary><p>‘이어서’는 분야마다 읽던 자리에서 열려요. 한 강을 갈피로 나눠 두었으니 ‘다음’을 눌러 한 단계씩 넘기면 돼요.</p><p>질문을 누르기 전에 답을 먼저 떠올려 보세요. 다시 읽는 것보다 꺼내 보는 쪽이 오래 기억에 남아요.</p></details>
 <details><summary>‘익혔어요’를 누르면</summary><p>얼마 뒤 강과 강 사이에 물음으로 다시 나와요. 잊을 때쯤 꺼내야 기억이 단단해지기 때문이에요. 기억나면 간격이 1, 2, 4, 7, 15, 30, 60일로 늘고, 모르면 처음부터 다시 세요.</p></details>
+<details><summary>분야 순서 바꾸기</summary><p>맨 위의 부동산이나 주식을 꾹 누르면 단추가 떠올라요. 그대로 옆으로 끌어 놓으면 순서가 바뀌어요.</p></details>
 <details><summary>그림과 찾기</summary><p>그림을 누르면 크게 볼 수 있어요. ‘목록’의 찾기는 본문까지 뒤져요. 뉴스에서 막힌 말을 넣어 보세요.</p></details>
-<details><summary>숫자의 기준 날짜</summary><p>금리, 대출, 세금은 자주 바뀌어요. 부동산 강의 맨 앞에 적힌 기준 날짜를 확인하세요.</p><p>값이 움직이는 원리를 배우는 자료예요. 어느 집이나 종목을 사거나 팔라는 뜻은 아니에요.</p></details>
-<details><summary>기록</summary><p>읽던 자리, 점검표, 계산에 넣은 숫자는 이 기기 안에만 저장돼요.</p></details>`;
+<details><summary>모르는 말이 나오면</summary><p>부동산 강의에서 점선 밑줄이 있는 말을 누르면 뜻이 나와요. 다시 누르면 닫혀요.</p></details>
+<details><summary>숫자가 지금과 다를 때</summary><p>금리, 대출, 세금은 자주 바뀌어요. 부동산 강의를 쓴 날은 ‘정리’ 갈피의 출처 안에 있어요.</p><p>값이 움직이는 원리를 배우는 자료예요. 어느 집이나 종목을 사거나 팔라는 뜻은 아니에요.</p></details>
+<details><summary>기록</summary><p>읽던 자리, 점검표, 계산에 넣은 숫자, 분야 순서는 이 기기 안에만 저장돼요.</p></details>`;
 
 const draw=()=>{for(const b of document.querySelectorAll('header button,nav button'))(b.dataset.su==S.su||b.dataset.v==view&&!(map&&view=='feed'))?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');
  app.innerHTML=view=='feed'?(asks.length&&!map?askView(asks[0]):lesView()):view=='list'?listView():view=='calc'?calcView():helpView();
@@ -114,8 +124,9 @@ const step=n=>{if(view!='feed'||asks.length&&!map)return;const a=spot(),x=by[a[0
  if(x.s[a[1]+n])a[1]+=n;else{const y=!map&&seq()[seq().indexOf(x)+n];if(!y)return;S.at[S.su]=[y.id,n>0?0:y.s.length-1];if(n>0)asks=due()}show()};
 const openLes=id=>{const x=by[id];S.su=x.su;asks=[];open=false;if(x.no){map=null;if(S.at[S.su][0]!=id)S.at[S.su]=[id,0]}else map=[id,0];view='feed';show()};
 const go=v=>{if(v=='feed')map=null;view=v;show()};
-document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-les]');if(!b||big.contains(b))return;const d=b.dataset;
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-les],a[data-tm]');if(!b||big.contains(b))return;const d=b.dataset;
  if(d.les){e.preventDefault();openLes(d.les)}
+ else if(d.tm){e.preventDefault();const at=b.closest('.tw,.cards,.box,ul,ol,details,p')||b,old=app.querySelector('.def'),same=old?.dataset.of==d.tm;old?.remove();if(!same){const[w,no,t]=TM[d.tm];at.insertAdjacentHTML('afterend',`<div class="def" data-of="${d.tm}" role="status"><b>${w}</b> ${t} <a href="#" data-les="r${no}">${no}강에서 자세히</a></div>`);app.querySelector('.def').scrollIntoView({block:'nearest'})}}
  else if(d.su){if(d.su!=S.su){S.su=d.su;map=null;open=false;asks=[];find=''}show()}
  else if(d.v)go(d.v);
  else if(d.pane){spot()[1]=+d.pane;show()}
@@ -132,6 +143,29 @@ app.addEventListener('input',e=>{const t=e.target,d=t.dataset;
  else if(d.chk){t.checked?S.k[d.chk]=1:delete S.k[d.chk];save()}
  else if(d.c){S.c[d.c]=t.value;save();if(S.su=='r')$('o-r').innerHTML=outR();else for(const k in outS)$('o-'+k).innerHTML=outS[k]()}});
 addEventListener('keydown',e=>{if(big.open||e.target.matches('input'))return;if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)});
+
+// 분야 순서 바꾸기(Daily와 같다): 단추를 0.4초 누르고 있으면 떠오르고, 그대로 좌우로 끌어 놓으면 저장된다.
+// 끄는 단추는 문서에서 떼지 않고 옆 단추를 반대편으로 옮긴다. 끄는 단추를 떼면 브라우저가 손가락 추적(pointer capture)을 끊는다
+{const bar=document.querySelector('header div');let drag=null,lifted=false;
+ for(const id of S.o){const b=bar.querySelector(`[data-su="${id}"]`);if(b)bar.append(b)}
+ const place=()=>{const b=drag.b;b.style.transform='';b.style.transform=`translateX(${drag.x-drag.grab-b.getBoundingClientRect().left}px)`};
+ const swap=(n,before)=>{const x=n.offsetLeft;bar.insertBefore(n,before);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)n.animate([{transform:`translateX(${x-n.offsetLeft}px)`},{transform:'none'}],150)};
+ const drop=()=>{if(!drag)return;const{b,t,up}=drag;clearTimeout(t);drag=null;if(!up)return;
+  b.classList.remove('lift');bar.classList.remove('sort');b.style.transform='';S.o=[...bar.children].map(x=>x.dataset.su);save()};
+ bar.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b||drag||e.button)return;lifted=false;
+  drag={b,id:e.pointerId,x:e.clientX,x0:e.clientX,y0:e.clientY,grab:e.clientX-b.getBoundingClientRect().left,up:false,
+   t:setTimeout(()=>{drag.up=lifted=true;b.setPointerCapture(drag.id);b.classList.add('lift');bar.classList.add('sort');navigator.vibrate?.(15);place()},400)}});
+ bar.addEventListener('pointermove',e=>{if(!drag||e.pointerId!=drag.id)return;drag.x=e.clientX;
+  if(!drag.up){if(Math.hypot(e.clientX-drag.x0,e.clientY-drag.y0)>10)drop();return}
+  // 단추가 화면 절반만큼 넓어서, 중심이 아니라 앞쪽 가장자리가 옆 단추의 중심을 넘으면 바꾼다
+  const b=drag.b,left=drag.x-drag.grab,right=left+b.offsetWidth,c=n=>n.offsetLeft+n.offsetWidth/2;
+  for(let n;(n=b.previousElementSibling)&&left<c(n);)swap(n,b.nextSibling);
+  for(let n;(n=b.nextElementSibling)&&right>c(n);)swap(n,b);
+  place()});
+ for(const t of['pointerup','pointercancel'])addEventListener(t,e=>{if(drag&&e.pointerId==drag.id)drop()});
+ bar.addEventListener('contextmenu',e=>e.preventDefault());
+ // 끌어 놓고 손을 뗄 때 생기는 click으로 분야가 바뀌지 않게 한다
+ bar.addEventListener('click',e=>{if(lifted&&e.detail){lifted=false;e.stopPropagation()}},true)}
 
 // 뒤로 가기: 큰 그림을 닫고 → '이어서'로 → 거기서 두 번 누르면 나간다(Daily와 같다). Daily처럼 다른 앱 안에 열렸을 때는 그 앱이 맡는다.
 // 폰의 뒤로 가기는 방문 기록을 한 칸 되돌리는 일이라, 돌아올 칸을 미리 쌓아 둔다. 크롬은 손대지 않고 쌓은 칸을 건너뛰므로 누를 때만 쌓는다
