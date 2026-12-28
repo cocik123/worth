@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<defs><pattern id="ho" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#222">이번 서프라이즈 +50원이 다음 네 번의 발표에 남기는 몫</text>
+<text x="500" y="85" font-size="24" text-anchor="middle" fill="#444">작년 같은 분기만 보는 시장 기준, 평균의 근사</text>
+<line x1="150" y1="300" x2="890" y2="300" stroke="#222" stroke-width="2"/>
+<rect x="190" y="164" width="120" height="136" fill="#1F5FA8"/>
+<rect x="370" y="224" width="120" height="76" fill="#1F5FA8"/>
+<rect x="550" y="276" width="120" height="24" fill="#1F5FA8"/>
+<rect x="730" y="300" width="120" height="96" fill="url(#ho)" stroke="#E07B00" stroke-width="3"/>
+<g font-size="24" text-anchor="middle" fill="#222">
+<text x="250" y="150">+17.0원</text><text x="430" y="210">+9.5원</text><text x="610" y="262">+3.0원</text><text x="790" y="425">−12.0원</text>
+</g>
+<g font-size="24" text-anchor="middle" fill="#444">
+<text x="250" y="470">1분기 뒤</text><text x="430" y="470">2분기 뒤</text><text x="610" y="470">3분기 뒤</text><text x="790" y="470">4분기 뒤</text>
+<text x="250" y="505">상관 0.34</text><text x="430" y="505">상관 0.19</text><text x="610" y="505">상관 0.06</text><text x="790" y="505">상관 −0.24</text>
+</g>
+</svg>

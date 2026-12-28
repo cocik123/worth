@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="ho" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="40" font-size="28" text-anchor="middle" fill="#222">같은 +50원, 다른 SUE</text>
+<text x="280" y="80" font-size="26" text-anchor="middle" fill="#1F5FA8">한빛전자: SUE 2.22</text>
+<text x="280" y="115" font-size="24" text-anchor="middle" fill="#444">표준편차 22.5원</text>
+<text x="740" y="80" font-size="26" text-anchor="middle" fill="#1F5FA8">샛별전자: SUE 0.56</text>
+<text x="740" y="115" font-size="24" text-anchor="middle" fill="#444">표준편차 90원</text>
+<line x1="70" y1="330" x2="485" y2="330" stroke="#222" stroke-width="2"/>
+<line x1="530" y1="330" x2="945" y2="330" stroke="#222" stroke-width="2"/>
+<line x1="70" y1="296.25" x2="485" y2="296.25" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="70" y1="363.75" x2="485" y2="363.75" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="530" y1="195" x2="945" y2="195" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="530" y1="465" x2="945" y2="465" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,6"/>
+<g fill="#1F5FA8">
+<rect x="80" y="300" width="30" height="30"/>
+<rect x="126" y="330" width="30" height="45"/>
+<rect x="172" y="315" width="30" height="15"/>
+<rect x="218" y="330" width="30" height="30"/>
+<rect x="264" y="285" width="30" height="45"/>
+<rect x="310" y="330" width="30" height="15"/>
+<rect x="356" y="292.5" width="30" height="37.5"/>
+<rect x="402" y="330" width="30" height="37.5"/>
+<rect x="540" y="210" width="30" height="120"/>
+<rect x="586" y="330" width="30" height="180"/>
+<rect x="632" y="270" width="30" height="60"/>
+<rect x="678" y="330" width="30" height="120"/>
+<rect x="724" y="150" width="30" height="180"/>
+<rect x="770" y="330" width="30" height="60"/>
+<rect x="816" y="180" width="30" height="150"/>
+<rect x="862" y="330" width="30" height="150"/>
+</g>
+<rect x="448" y="255" width="30" height="75" fill="url(#ho)" stroke="#E07B00" stroke-width="3"/>
+<rect x="908" y="255" width="30" height="75" fill="url(#ho)" stroke="#E07B00" stroke-width="3"/>
+<text x="40" y="560" font-size="24" fill="#222">주황 빗금 막대: 이번 분기 서프라이즈 +50원</text>
+<text x="40" y="597" font-size="24" fill="#222">회색 점선: 지난 8분기 서프라이즈의 표준편차(±)</text>
+</svg>

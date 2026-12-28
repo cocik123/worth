@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="500" y="35" font-size="26" text-anchor="middle" fill="#222">실적 발표 전후의 누적 초과수익률 (모형)</text>
+<g stroke="#E3E5E8" stroke-width="1">
+<line x1="120" y1="132.5" x2="940" y2="132.5"/><line x1="120" y1="211.25" x2="940" y2="211.25"/>
+<line x1="120" y1="368.75" x2="940" y2="368.75"/><line x1="120" y1="447.5" x2="940" y2="447.5"/>
+</g>
+<line x1="120" y1="290" x2="360" y2="290" stroke="#8A8F98" stroke-width="2"/>
+<line x1="760" y1="290" x2="940" y2="290" stroke="#8A8F98" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="500" stroke="#222" stroke-width="2"/>
+<line x1="120" y1="500" x2="940" y2="500" stroke="#222" stroke-width="2"/>
+<line x1="222.5" y1="82" x2="222.5" y2="500" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8,6"/>
+<line x1="868.25" y1="82" x2="868.25" y2="500" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="222.5" y="70" font-size="24" text-anchor="middle" fill="#444">실적 발표</text>
+<text x="868" y="70" font-size="24" text-anchor="middle" fill="#444">다음 분기 발표</text>
+<g font-size="24" text-anchor="end" fill="#444">
+<text x="105" y="140">+6%</text><text x="105" y="219">+3%</text><text x="105" y="298">0</text><text x="105" y="377">−3%</text><text x="105" y="455">−6%</text>
+</g>
+<polyline fill="none" stroke="#1F5FA8" stroke-width="5" points="120,290 212.25,276.9 222.5,274.25 232.75,185 325,169.25 427.5,158.75 530,150.875 632.5,145.625 735,140.375 858,137.75 878.5,122 940,119.375"/>
+<polyline fill="none" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,7" points="120,290 212.25,303.1 222.5,305.75 232.75,395 325,410.75 427.5,421.25 530,429.125 632.5,434.375 735,439.625 858,442.25 878.5,458 940,460.625"/>
+<text x="400" y="110" font-size="24" fill="#1F5FA8">SUE 상위 10%</text>
+<text x="400" y="490" font-size="24" fill="#E07B00">SUE 하위 10%</text>
+<text x="560" y="265" font-size="24" text-anchor="middle" fill="#222">발표 당일까지 ±4%</text>
+<text x="560" y="330" font-size="24" text-anchor="middle" fill="#222">그 뒤 표류 ±2.5%포인트 (모형)</text>
+<g font-size="24" text-anchor="middle" fill="#444">
+<text x="135" y="535">−10</text><text x="222.5" y="535">0</text><text x="427.5" y="535">20</text><text x="632.5" y="535">40</text><text x="837.5" y="535">60</text>
+</g>
+<text x="530" y="580" font-size="24" text-anchor="middle" fill="#222">가로축: 발표일부터 센 거래일 · 세로축: 누적 초과수익률</text>
+</svg>

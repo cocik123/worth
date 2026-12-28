@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="590" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="26" fill="#222222">주가 두 배로 가는 두 길 (연습용 숫자)</text>
+<rect x="120" y="270" width="180" height="170" fill="#8A8F98"/>
+<rect x="410" y="100" width="180" height="340" fill="#1F5FA8"/>
+<rect x="700" y="100" width="180" height="340" fill="url(#h)" stroke="#E07B00" stroke-width="3"/>
+<line x1="80" y1="440" x2="920" y2="440" stroke="#444444" stroke-width="2"/>
+<text x="210" y="258" font-size="26" text-anchor="middle" fill="#222222">10,030원</text>
+<text x="500" y="88" font-size="26" text-anchor="middle" fill="#222222">20,060원</text>
+<text x="790" y="88" font-size="26" text-anchor="middle" fill="#222222">20,060원</text>
+<text x="210" y="480" font-size="26" text-anchor="middle" fill="#222222">지금</text>
+<text x="500" y="480" font-size="26" text-anchor="middle" fill="#1F5FA8">길 A · 이익 2배</text>
+<text x="790" y="480" font-size="26" text-anchor="middle" fill="#B35F00">길 B · 배수 2배</text>
+<text x="210" y="520" font-size="24" text-anchor="middle" fill="#444444">EPS 1,000</text>
+<text x="210" y="552" font-size="24" text-anchor="middle" fill="#444444">× PER 10.03</text>
+<text x="500" y="520" font-size="24" text-anchor="middle" fill="#444444">EPS 2,000</text>
+<text x="500" y="552" font-size="24" text-anchor="middle" fill="#444444">× PER 10.03</text>
+<text x="790" y="520" font-size="24" text-anchor="middle" fill="#444444">EPS 1,000</text>
+<text x="790" y="552" font-size="24" text-anchor="middle" fill="#444444">× PER 20.06</text>
+</svg>
