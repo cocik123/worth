@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<rect width="1000" height="640" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">모형: 회사 가치에 따라 받는 돈 (빚 60억 원)</text>
+<line x1="120" y1="540" x2="940" y2="540" stroke="#8A8F98" stroke-width="2"/>
+<line x1="120" y1="540" x2="120" y2="120" stroke="#8A8F98" stroke-width="2"/>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="120" y="575">0</text><text x="280" y="575">30</text><text x="440" y="575">60</text><text x="600" y="575">90</text><text x="760" y="575">120</text><text x="920" y="575">150</text>
+</g>
+<text x="530" y="620" font-size="26" text-anchor="middle" fill="#222">회사 가치 (억 원)</text>
+<g font-size="24" fill="#222" text-anchor="end">
+<text x="108" y="548">0</text><text x="108" y="468">30</text><text x="108" y="388">60</text><text x="108" y="308">90</text>
+</g>
+<text x="40" y="100" font-size="24" fill="#222">받는 돈 (억 원)</text>
+<line x1="440" y1="540" x2="440" y2="130" stroke="#8A8F98" stroke-width="2" stroke-dasharray="4,6"/>
+<text x="448" y="160" font-size="24" fill="#555">꺾이는 점 = 빚 60억</text>
+<polyline points="120,540 440,380 920,380" fill="none" stroke="#E07B00" stroke-width="6" stroke-dasharray="16,10"/>
+<polyline points="120,534 440,534 920,300" fill="none" stroke="#1F5FA8" stroke-width="8"/>
+<text x="140" y="350" font-size="24" fill="#E07B00" font-weight="bold">채권자: 60억에서 멈춤</text>
+<text x="640" y="300" font-size="24" fill="#1F5FA8" font-weight="bold">주주: 가치 − 빚 (실선)</text>
+<text x="432" y="515" font-size="24" text-anchor="end" fill="#1F5FA8" font-weight="bold">주주: 0에서 멈춤</text>
+</svg>

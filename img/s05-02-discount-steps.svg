@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">10년 뒤 100원을 한 해씩 당기며 1.05로 나누기 (할인율 5%)</text>
+<text x="40" y="110" font-size="24" fill="#444">왼쪽 끝(주황) = 지금 값, 오른쪽 끝(회색) = 10년 뒤에 받을 돈</text>
+<line x1="70" y1="500" x2="970" y2="500" stroke="#8A8F98" stroke-width="2"/>
+<rect x="92" y="285.1" width="56" height="214.9" fill="#E07B00"/>
+<rect x="172" y="274.4" width="56" height="225.6" fill="#1F5FA8"/>
+<rect x="252" y="263.1" width="56" height="236.9" fill="#1F5FA8"/>
+<rect x="332" y="251.3" width="56" height="248.7" fill="#1F5FA8"/>
+<rect x="412" y="238.8" width="56" height="261.2" fill="#1F5FA8"/>
+<rect x="492" y="225.8" width="56" height="274.2" fill="#1F5FA8"/>
+<rect x="572" y="212.1" width="56" height="287.9" fill="#1F5FA8"/>
+<rect x="652" y="197.7" width="56" height="302.3" fill="#1F5FA8"/>
+<rect x="732" y="182.5" width="56" height="317.5" fill="#1F5FA8"/>
+<rect x="812" y="166.7" width="56" height="333.3" fill="#1F5FA8"/>
+<rect x="892" y="150" width="56" height="350" fill="#8A8F98"/>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="120" y="275">61.39</text>
+<text x="200" y="264">64.46</text>
+<text x="280" y="253">67.68</text>
+<text x="360" y="241">71.07</text>
+<text x="440" y="229">74.62</text>
+<text x="520" y="216">78.35</text>
+<text x="600" y="202">82.27</text>
+<text x="680" y="188">86.38</text>
+<text x="760" y="172">90.70</text>
+<text x="840" y="157">95.24</text>
+<text x="920" y="140">100</text>
+<text x="120" y="535">0</text>
+<text x="200" y="535">1</text>
+<text x="280" y="535">2</text>
+<text x="360" y="535">3</text>
+<text x="440" y="535">4</text>
+<text x="520" y="535">5</text>
+<text x="600" y="535">6</text>
+<text x="680" y="535">7</text>
+<text x="760" y="535">8</text>
+<text x="840" y="535">9</text>
+<text x="920" y="535">10</text>
+<text x="520" y="580" fill="#555">지금부터 몇 년 뒤의 시점인가</text>
+</g>
+</svg>

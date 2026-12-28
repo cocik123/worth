@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="sans-serif">
+<rect width="1000" height="470" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222222">한 번의 판매 — 이익이 잡히는 날과 현금이 들어오는 날</text>
+<line x1="80" y1="200" x2="910" y2="200" stroke="#8A8F98" stroke-width="3"/>
+<polygon points="910,192 926,200 910,208" fill="#8A8F98"/>
+<circle cx="200" cy="200" r="9" fill="#1F5FA8"/>
+<circle cx="470" cy="200" r="9" fill="#8A8F98"/>
+<circle cx="800" cy="200" r="9" fill="#E07B00"/>
+<text x="200" y="165" font-size="24" fill="#222222" text-anchor="middle">12월 20일 납품</text>
+<text x="470" y="165" font-size="24" fill="#222222" text-anchor="middle">12월 31일 결산</text>
+<text x="800" y="165" font-size="24" fill="#222222" text-anchor="middle">3월 20일 입금</text>
+<rect x="110" y="240" width="450" height="60" fill="#1F5FA8"/>
+<text x="125" y="280" font-size="24" fill="#FFFFFF">손익계산서 · 매출 10억 원</text>
+<rect x="110" y="320" width="580" height="60" fill="#EEF0F3" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="125" y="360" font-size="24" fill="#222222">현금 0원 · 대신 매출채권 10억 원</text>
+<rect x="700" y="320" width="210" height="60" fill="#E07B00"/>
+<text x="716" y="360" font-size="24" fill="#FFFFFF">현금 +10억 원</text>
+<text x="40" y="435" font-size="24" fill="#444444">12월 31일 사진: 이익은 10억 원 늘었는데 통장은 그대로</text>
+</svg>

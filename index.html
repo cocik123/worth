@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Worth</title>
+<meta name="description" content="부동산과 주식의 값이 무엇 때문에, 언제, 왜 움직이는지 짬짬이 배우는 앱">
+<meta name="theme-color" content="#14324f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+/* 강조는 파랑과 주황, 굵기로만 한다. 빨강과 초록의 차이에 뜻을 싣지 않는다 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171c);--ink:light-dark(#171a21,#eef1f6);--sub:light-dark(#59616e,#b0b8c5);--line:light-dark(#d8dde5,#363d49);--soft:light-dark(#eef4fb,#1d2937);--hi:light-dark(#1f5fa8,#8fbbe8);--warm:light-dark(#b85c00,#f2a04a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(4px + env(safe-area-inset-top,0px)) 10px 4px}
+header div,nav div{max-width:600px;margin:auto;display:flex;gap:4px}
+main{max-width:620px;margin:auto;padding:12px 16px calc(124px + env(safe-area-inset-bottom,0px))}
+h1{font-size:21px;margin:0;line-height:1.35}h2{font-size:18px;margin:20px 0 8px;line-height:1.4}h3{font-size:16px;margin:18px 0 4px}
+p{margin:0 0 12px}small{font-size:14px;color:var(--sub)}a{color:var(--hi)}ul,ol{margin:0 0 12px;padding-left:22px}li{margin:0 0 6px}
+button{font:inherit;font-weight:500;color:inherit;min-height:44px;border:0;border-radius:10px;background:none;box-shadow:inset 0 0 0 1px var(--line);padding:6px 12px;cursor:pointer}
+:is(button,input,summary,a):focus-visible{outline:3px solid var(--hi);outline-offset:-2px}
+button:disabled{opacity:.35}
+header button,nav button{flex:1;box-shadow:none;white-space:nowrap;padding:8px 2px}
+.go,header [aria-current],nav [aria-current]{background:var(--ink);color:var(--bg);font-weight:700}
+.top{display:flex;align-items:flex-start;gap:8px}.top h1{margin-right:auto}
+.lead{margin:2px 0 8px;color:var(--sub)}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin:0 -16px 14px;padding:0 12px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:1 0 auto;min-width:44px;box-shadow:none;border-radius:0;color:var(--sub);padding:4px 9px;font-size:15px;white-space:nowrap}
+.tabs [aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--hi)}
+#panel>h2:first-child{margin-top:0}
+.box{border-radius:10px;padding:12px 14px 2px;margin:0 0 14px;box-shadow:inset 0 0 0 1px var(--line)}.key{background:var(--soft);box-shadow:none}.law{font-size:15px}
+details{border-bottom:1px solid var(--line)}summary{padding:10px 0;font-weight:500;cursor:pointer;min-height:44px}details>:last-child{margin-bottom:12px}
+.box+h2,details+h2,details+.box,details+p,details+.next{margin-top:20px}
+figure{margin:4px -8px 16px}figure button{display:block;width:100%;padding:0;background:#fff;overflow:hidden}figure img{display:block;width:100%;height:auto}
+figcaption{padding:6px 8px 0;font-size:15px;line-height:1.5}figcaption small{display:block;font-size:13px}
+.tw{overflow-x:auto;margin:0 0 14px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}th,td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top;min-width:68px}th{font-size:14px;color:var(--sub);font-weight:500}td:nth-child(n+2){min-width:84px}
+pre{background:var(--soft);border-radius:10px;padding:12px;overflow-x:auto;font:14px/1.5 Consolas,"D2Coding",monospace;margin:0 0 14px}code{font-family:Consolas,monospace;font-size:.93em}
+.todo{margin:0 0 14px}.todo label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.todo input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--hi)}
+.src{font-size:15px;color:var(--sub)}.next{border-top:1px solid var(--line);padding-top:14px}
+.item{display:block;width:100%;text-align:left;box-shadow:none;border-radius:0;border-bottom:1px solid var(--line);padding:9px 0;font-weight:400}.item b{display:block;font-weight:600;line-height:1.4}.item small{display:block;line-height:1.45}.item[aria-current] b{color:var(--hi)}
+input[type=search],input[type=number]{width:100%;font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px}
+.ask{font-size:22px;font-weight:700;line-height:1.5;margin:14px 0}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}.calc label{font-size:14px;color:var(--sub)}.calc input{color:var(--ink);font-size:17px}
+.gate{display:grid;grid-template-columns:84px 1fr auto;gap:10px;align-items:center;padding:6px 0}.gate i{height:14px;border-radius:4px;background:var(--hi);opacity:.45}.gate.min i{background:var(--warm);opacity:1}.gate.min{font-weight:700}
+.big{font-size:20px;font-weight:700;margin:0 0 6px}
+.act{position:fixed;inset:auto 0 calc(51px + env(safe-area-inset-bottom,0px));background:var(--bg);padding:4px 10px}.act div{max-width:600px;margin:auto;display:flex;gap:6px}.act button{flex:1}.act .ar{flex:0 0 52px;font-size:20px;line-height:1}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:3px 10px calc(3px + env(safe-area-inset-bottom,0px))}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;overflow:auto}
+dialog img{display:block;width:max(100%,860px);margin:auto;max-width:1200px;height:auto}dialog button{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:#171a21;color:#fff}
+</style></head><body>
+<header><div role="group" aria-label="분야"><button data-su="r">부동산</button><button data-su="s">주식</button></div></header>
+<main id="app"></main>
+<dialog id="big" aria-label="그림 크게 보기"></dialog>
+<nav aria-label="메뉴"><div><button data-v="feed">이어서</button><button data-v="list">목록</button><button data-v="calc">계산</button><button data-v="help">도움말</button></div></nav>
+<script src="data.js?v=0f34fb97"></script>
+<script>{
+const $=i=>document.getElementById(i),app=$('app'),big=$('big'),LS='worth-v1',GAP=[1,2,4,7,15,30,60];
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+// su 보던 분야, at 분야마다 보던 [강, 갈피], p 익힌 강(d 다시 물을 날, b 맞힌 횟수), k 표시한 점검표, c 계산에 넣은 값
+let S={su:'r',at:{r:['r1',0],s:['s1',0]},p:{},k:{},c:{}};
+const by=Object.fromEntries(L.map(x=>[x.id,x]));
+try{Object.assign(S,JSON.parse(localStorage.getItem(LS)||'{}'))}catch{}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch{}};
+// 지도(no 0)는 찾아보는 글이라 읽던 자리를 바꾸지 않고 잠깐 연다
+let view='feed',map=null,find='',asks=[],open=false;
+const seq=()=>L.filter(x=>x.su==S.su&&x.no);
+const spot=()=>{if(map)return map;const a=S.at[S.su];if(!by[a[0]])S.at[S.su]=[seq()[0].id,0];const x=by[S.at[S.su][0]];S.at[S.su][1]=Math.min(S.at[S.su][1],x.s.length-1);return S.at[S.su]};
+const known=x=>!!S.p[x.id];
+// 다시 물을 때가 된 강. 한꺼번에 쌓이면 숙제가 되니 두 개까지만 섞는다
+const due=()=>seq().filter(x=>known(x)&&x.q.length&&S.p[x.id].d<=day()).sort((a,b)=>S.p[a.id].d<S.p[b.id].d?-1:1).slice(0,2);
+
+const askView=x=>{const q=x.q[S.p[x.id].b%x.q.length];return`<small>떠올려 보기</small><p class="ask">${q[0]}</p>${open?`<div class="box key"><p>${q[1]}</p></div><p><a href="#" data-les="${x.id}">${x.no}강 ${x.ti}</a></p>`:''}
+<div class="act"><div>${open?'<button data-ans="0">몰랐어요</button><button class="go" data-ans="1">기억났어요</button>':'<button data-skip>넘기기</button><button class="go" data-open>답 보기</button>'}</div></div>`};
+const lesView=()=>{const[id,n]=spot(),x=by[id],s=x.s[n],last=n==x.s.length-1,i=seq().indexOf(x);
+ return`<div class="top"><h1>${x.no?x.no+'강. ':''}${x.ti}</h1></div><p class="lead">${x.z}</p>
+<div class="tabs" role="group" aria-label="갈피">${x.s.map((t,i)=>`<button data-pane="${i}" aria-pressed="${i==n}" ${/^\d/.test(t[0])?`aria-label="${t[0]}단계 ${t[1].replace(/<.*?>/g,'')}"`:''}>${t[0]}</button>`).join('')}</div>
+<div id="panel">${s[1]?`<h2>${s[1]}</h2>`:''}${s[2]}${last&&x.u?`<p style="margin-top:16px"><a href="${x.u}" target="_blank" rel="noopener">노션에서 보기</a></p>`:''}</div>
+<div class="act"><div><button class="ar" data-go="-1" aria-label="이전" ${n||(!map&&i>0)?'':'disabled'}>‹</button>${!last?'<button class="go" data-go="1">다음</button>':map?'<button class="go" data-v="feed">읽던 강으로</button>':known(x)?'<button data-undo>익힘 취소</button>':'<button class="go" data-learn>익혔어요</button>'}${last&&!map?`<button class="ar" data-go="1" aria-label="다음 강" ${i<seq().length-1?'':'disabled'}>›</button>`:''}</div></div>`};
+
+const plain=x=>x.txt??=(x.ti+' '+x.z+' '+x.s.map(s=>s[1]+' '+s[2]).join(' ')).replace(/<[^>]*>/g,' ').toLowerCase();
+const rows=()=>{const w=find.trim().toLowerCase().split(/\s+/).filter(Boolean);let g='';const xs=L.filter(x=>x.su==S.su&&w.every(t=>plain(x).includes(t)));
+ return xs.map(x=>`${x.g!=g?`<h2>${g=x.g}</h2>`:''}<button class="item" data-les="${x.id}" ${x.no&&S.at[S.su][0]==x.id?'aria-current="true"':''}><b>${x.no?x.no+'강. ':''}${x.ti}${known(x)?' ✓':''}</b><small>${x.z}</small></button>`).join('')||'<p>찾는 말이 든 강이 없어요.</p>'};
+const listView=()=>`<input type="search" id="find" aria-label="본문에서 찾기" placeholder="본문에서 찾기 (예: 전세가율)" value="${find.replace(/"/g,'&quot;')}"><div id="rows">${rows()}</div>`;
+
+// 계산: 강의에 나온 식을 내 숫자로 돌려 본다. 만 원 단위로 셈한다
+const F={r:[['price','집값 (억 원)',10],['cash','가진 현금 (억 원)',5],['inc','연소득 (만 원)',10000],['debt','다른 빚, 매달 (만 원)',0],['ltv','LTV (%)',70],['cap','금액 한도 (억 원)',6],['rate','실제 금리 (%)',4.98],['add','심사 때 더하는 금리 (%p)',1.2],['yr','갚는 기간 (년)',30]],
+ s:[['eps','이익(EPS) 변화 (%)',20],['per','배수(PER) 변화 (%)',-30],['yrs','몇 년 뒤의 돈인가',30],['dr','할인율 (%)',3],['dr2','바뀐 할인율 (%)',5],['loss','잃은 비율 (%)',50]]};
+const val=k=>{const f=[...F.r,...F.s].find(f=>f[0]==k),v=S.c[k];return v===''?0:Number.isFinite(+v)&&v!=null?+v:f[2]};
+const field=k=>{const f=[...F.r,...F.s].find(f=>f[0]==k);return`<label>${f[1]}<input type="number" inputmode="${k=='eps'||k=='per'?'text':'decimal'}" step="any" data-c="${k}" value="${S.c[k]??f[2]}"></label>`};
+const won=m=>{const s=m<0?'-':'';m=Math.round(Math.abs(m));const a=Math.floor(m/1e4),b=m%1e4;return s+([a?a.toLocaleString()+'억':'',b?b.toLocaleString()+'만':''].filter(Boolean).join(' ')||'0')+' 원'},pct=v=>(v>0?'+':'')+(Math.round(v*10)/10)+'%';
+const pv=(pay,r,n)=>r?pay*(1-(1+r)**-n)/r:pay*n,pmt=(loan,r,n)=>r?loan*r/(1-(1+r)**-n):loan/n;
+const outR=()=>{const n=Math.max(1,val('yr')*12),price=val('price')*1e4,g=[['LTV',price*val('ltv')/100],['금액 한도',val('cap')*1e4],['DSR 40%',Math.max(0,pv(val('inc')*.4/12-val('debt'),(val('rate')+val('add'))/1200,n))]],m=Math.min(...g.map(a=>a[1])),top=Math.max(...g.map(a=>a[1]),1),loan=Math.min(m,price),gap=price-loan-val('cash')*1e4;
+ return`${g.map(([t,v])=>`<div class="gate ${v==m?'min':''}"><span>${t}</span><i style="width:${v/top*100}%"></i><span>${won(v)}</span></div>`).join('')}<div class="box key" style="margin-top:10px"><p class="big">빌릴 수 있는 돈 ${won(loan)}</p><p>가장 좁은 문이 한도를 정해요. ${gap>0?`가진 현금을 더해도 ${won(gap)}이 모자라요.`:`가진 현금에서 ${won(-gap)}이 남아요.`} 취득세, 중개보수, 이사 비용은 따로 더해야 해요.</p><p>매달 ${won(pmt(loan,val('rate')/1200,n))}씩 갚아요. 금리가 2%포인트 오르면 ${won(pmt(loan,(val('rate')+2)/1200,n))}이에요.</p></div>`};
+const outS={mul:()=>{const v=((1+val('eps')/100)*(1+val('per')/100)-1)*100;return`<p class="big">주가 ${pct(v)}</p><p>${(1+val('eps')/100).toFixed(2)} × ${(1+val('per')/100).toFixed(2)} = ${(1+v/100).toFixed(2)}배예요. 두 비율은 더하지 않고 곱해요.</p>`},
+ pv:()=>{const a=100/(1+val('dr')/100)**val('yrs'),b=100/(1+val('dr2')/100)**val('yrs');return`<p class="big">${a.toFixed(1)}원 → ${b.toFixed(1)}원 (${pct((b/a-1)*100)})</p><p>${val('yrs')}년 뒤 100원의 지금 값이에요. 햇수를 1로 바꿔 보면, 먼 미래의 돈일수록 금리에 더 흔들리는 것이 보여요.</p>`},
+ loss:()=>{const l=val('loss');return l>=100?'<p class="big">되찾을 수 없어요</p><p>남은 돈이 0이면 몇 배로 불려도 0이에요.</p>':`<p class="big">${pct(l/(100-l)*100)} 올라야 본전</p><p>줄어든 돈을 바탕으로 다시 벌어야 해서, 잃은 비율보다 더 크게 올라야 해요.</p>`}};
+const calcView=()=>S.su=='r'?`<h1>얼마까지 빌릴 수 있나</h1><p class="lead">세 문 가운데 가장 좁은 문이 한도예요.</p><div class="calc">${F.r.map(f=>field(f[0])).join('')}</div><div id="o-r" aria-live="polite">${outR()}</div>
+<p><small>처음 숫자는 강의의 예시 부부(규제지역, 생애 첫 집, 주기형 대출)예요. 2026년 12월 27일 기준으로 규제지역 LTV는 무주택 40%, 생애 첫 집 70%이고, 금액 한도는 집값 15억 원 이하 6억, 25억 원 이하 4억, 그 위는 2억 원이에요. 제도는 자주 바뀌니 계약 전에 은행에서 확인하세요.</small></p><p><a href="#" data-les="r6">6강 대출 규제</a></p>`
+:`<h1>주가를 숫자로 풀어 보기</h1><h2>주가 = EPS × PER</h2><div class="calc">${field('eps')}${field('per')}</div><div class="box key" id="o-mul" aria-live="polite">${outS.mul()}</div><h2>미래의 돈은 지금 얼마인가</h2><div class="calc">${field('yrs')}${field('dr')}${field('dr2')}</div><div class="box key" id="o-pv" aria-live="polite">${outS.pv()}</div><h2>잃은 돈을 되찾으려면</h2><div class="calc">${field('loss')}</div><div class="box key" id="o-loss" aria-live="polite">${outS.loss()}</div>`;
+
+const helpView=()=>`<h1>도움말</h1>
+<details open><summary>읽는 순서</summary><p>‘이어서’는 분야마다 읽던 자리에서 열려요. 한 강을 갈피로 나눠 두었으니 ‘다음’을 눌러 한 단계씩 넘기면 돼요.</p><p>질문을 누르기 전에 답을 먼저 떠올려 보세요. 다시 읽는 것보다 꺼내 보는 쪽이 오래 기억에 남아요.</p></details>
+<details><summary>‘익혔어요’를 누르면</summary><p>얼마 뒤 강과 강 사이에 물음으로 다시 나와요. 잊을 때쯤 꺼내야 기억이 단단해지기 때문이에요. 기억나면 간격이 1, 2, 4, 7, 15, 30, 60일로 늘고, 모르면 처음부터 다시 세요.</p></details>
+<details><summary>그림과 찾기</summary><p>그림을 누르면 크게 볼 수 있어요. ‘목록’의 찾기는 본문까지 뒤져요. 뉴스에서 막힌 말을 넣어 보세요.</p></details>
+<details><summary>숫자의 기준 날짜</summary><p>금리, 대출, 세금은 자주 바뀌어요. 부동산 강의 맨 앞에 적힌 기준 날짜를 확인하세요.</p><p>값이 움직이는 원리를 배우는 자료예요. 어느 집이나 종목을 사거나 팔라는 뜻은 아니에요.</p></details>
+<details><summary>기록</summary><p>읽던 자리, 점검표, 계산에 넣은 숫자는 이 기기 안에만 저장돼요.</p></details>`;
+
+const draw=()=>{for(const b of document.querySelectorAll('header button,nav button'))(b.dataset.su==S.su||b.dataset.v==view&&!(map&&view=='feed'))?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');
+ app.innerHTML=view=='feed'?(asks.length&&!map?askView(asks[0]):lesView()):view=='list'?listView():view=='calc'?calcView():helpView();
+ for(const c of app.querySelectorAll('[data-chk]'))c.checked=!!S.k[c.dataset.chk];
+ const t=app.querySelector('.tabs [aria-pressed=true]');if(t)t.parentNode.scrollLeft=t.offsetLeft-t.parentNode.clientWidth/2+t.offsetWidth/2};
+const show=()=>{save();draw();scrollTo(0,0)};
+const step=n=>{if(view!='feed'||asks.length&&!map)return;const a=spot(),x=by[a[0]];
+ if(x.s[a[1]+n])a[1]+=n;else{const y=!map&&seq()[seq().indexOf(x)+n];if(!y)return;S.at[S.su]=[y.id,n>0?0:y.s.length-1];if(n>0)asks=due()}show()};
+const openLes=id=>{const x=by[id];S.su=x.su;asks=[];open=false;if(x.no){map=null;if(S.at[S.su][0]!=id)S.at[S.su]=[id,0]}else map=[id,0];view='feed';show()};
+const go=v=>{if(v=='feed')map=null;view=v;show()};
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-les]');if(!b||big.contains(b))return;const d=b.dataset;
+ if(d.les){e.preventDefault();openLes(d.les)}
+ else if(d.su){if(d.su!=S.su){S.su=d.su;map=null;open=false;asks=[];find=''}show()}
+ else if(d.v)go(d.v);
+ else if(d.pane){spot()[1]=+d.pane;show()}
+ else if(d.go)step(+d.go);
+ else if('learn'in d){const x=by[spot()[0]];S.p[x.id]={d:day(1),b:0};const i=seq().indexOf(x);i<seq().length-1?step(1):show()}
+ else if('undo'in d){delete S.p[spot()[0]];show()}
+ else if('open'in d){open=true;show()}
+ else if('skip'in d){asks.shift();open=false;show()}
+ else if(d.ans){const p=S.p[asks[0].id],n=d.ans=='1'?Math.min(p.b+1,GAP.length-1):0;S.p[asks[0].id]={d:day(GAP[n]),b:n};asks.shift();open=false;show()}
+ else if(d.pic){big.innerHTML='<img alt=""><button>닫기</button>';big.firstChild.src='img/'+d.pic;big.firstChild.alt=b.firstChild.alt;big.showModal()}});
+big.addEventListener('click',()=>big.close());
+app.addEventListener('input',e=>{const t=e.target,d=t.dataset;
+ if(t.id=='find'){find=t.value;$('rows').innerHTML=rows()}
+ else if(d.chk){t.checked?S.k[d.chk]=1:delete S.k[d.chk];save()}
+ else if(d.c){S.c[d.c]=t.value;save();if(S.su=='r')$('o-r').innerHTML=outR();else for(const k in outS)$('o-'+k).innerHTML=outS[k]()}});
+addEventListener('keydown',e=>{if(big.open||e.target.matches('input'))return;if(e.key=='ArrowLeft')step(-1);if(e.key=='ArrowRight')step(1)});
+
+// 뒤로 가기: 큰 그림을 닫고 → '이어서'로 → 거기서 두 번 누르면 나간다(Daily와 같다). Daily처럼 다른 앱 안에 열렸을 때는 그 앱이 맡는다.
+// 폰의 뒤로 가기는 방문 기록을 한 칸 되돌리는 일이라, 돌아올 칸을 미리 쌓아 둔다. 크롬은 손대지 않고 쌓은 칸을 건너뛰므로 누를 때만 쌓는다
+if(parent==self){let depth=history.state?.d||0,quiet=false;const home=()=>view=='feed'&&!map;
+ addEventListener('click',e=>e.isTrusted&&setTimeout(()=>{for(const n=1+!home()+big.open;depth<n;)history.pushState({d:++depth},'')},50));
+ addEventListener('popstate',e=>{const from=depth;depth=e.state?.d||0;if(quiet){quiet=false;return}if(depth>from)return;if(big.open)return big.close();if(!home())return go('feed');if(depth){quiet=true;history.go(-depth)}})}
+if(!spot()[1])asks=due();
+draw();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}</script></body></html>

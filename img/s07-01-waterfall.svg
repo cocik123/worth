@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="10" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#222">한빛전자 1년: 매출 100억 원이 순이익 10억 원이 되기까지</text>
+<line x1="32" y1="460" x2="968" y2="460" stroke="#8A8F98" stroke-width="2"/>
+<g stroke="#8A8F98" stroke-width="2" stroke-dasharray="5,4">
+<line x1="119" y1="100" x2="153" y2="100"/><line x1="223" y1="352" x2="257" y2="352"/><line x1="327" y1="352" x2="361" y2="352"/><line x1="431" y1="404.2" x2="465" y2="404.2"/><line x1="535" y1="404.2" x2="569" y2="404.2"/><line x1="639" y1="415" x2="673" y2="415"/><line x1="743" y1="415" x2="777" y2="415"/><line x1="847" y1="424" x2="881" y2="424"/>
+</g>
+<rect x="49" y="100" width="70" height="360" fill="#1F5FA8"/>
+<rect x="153" y="100" width="70" height="252" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="257" y="352" width="70" height="108" fill="#1F5FA8"/>
+<rect x="361" y="352" width="70" height="52.2" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="465" y="404.2" width="70" height="55.8" fill="#1F5FA8"/>
+<rect x="569" y="404.2" width="70" height="10.8" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="673" y="415" width="70" height="45" fill="#1F5FA8"/>
+<rect x="777" y="415" width="70" height="9" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="881" y="424" width="70" height="36" fill="#1F5FA8"/>
+<g font-size="24" text-anchor="middle" fill="#222">
+<text x="84" y="90">100</text><text x="188" y="90">−70</text><text x="292" y="342">30</text><text x="396" y="342">−14.5</text><text x="500" y="394">15.5</text><text x="604" y="394">−3</text><text x="708" y="405">12.5</text><text x="812" y="405">−2.5</text><text x="916" y="414">10</text>
+</g>
+<g font-size="24" text-anchor="middle" fill="#222">
+<text x="84" y="495">매출</text>
+<text x="188" y="495">매출</text><text x="188" y="525">원가</text>
+<text x="292" y="495">매출</text><text x="292" y="525">총이익</text>
+<text x="396" y="495">판관비</text>
+<text x="500" y="495">영업</text><text x="500" y="525">이익</text>
+<text x="604" y="495">이자</text>
+<text x="708" y="495">세전</text><text x="708" y="525">이익</text>
+<text x="812" y="495">법인세</text>
+<text x="916" y="495">순이익</text>
+</g>
+<rect x="600" y="128" width="30" height="24" fill="#1F5FA8"/>
+<text x="640" y="150" font-size="24" fill="#222">남은 돈 (단계별 합계)</text>
+<rect x="600" y="168" width="30" height="24" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="640" y="190" font-size="24" fill="#222">빠져나간 돈</text>
+<text x="600" y="235" font-size="24" fill="#8A8F98">단위: 억 원, 연습용 숫자</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="sans-serif">
+<rect width="1000" height="500" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">종이 주권 대신 장부 기록 (상장주식, 2019-09-16부터)</text>
+<g font-size="24" text-anchor="middle" fill="#222">
+<rect x="20" y="130" width="215" height="170" rx="14" fill="#EAF1FA" stroke="#1F5FA8" stroke-width="3"/>
+<text x="127" y="180" font-weight="bold" font-size="28">나</text>
+<text x="127" y="225">증권 앱에서</text><text x="127" y="258">주문</text>
+<rect x="270" y="130" width="215" height="170" rx="14" fill="#FDF1E3" stroke="#E07B00" stroke-width="3"/>
+<text x="377" y="180" font-weight="bold" font-size="26">증권회사</text>
+<text x="377" y="225">내 계좌에</text><text x="377" y="258">주식 수 기록</text>
+<rect x="520" y="130" width="215" height="170" rx="14" fill="#EAF1FA" stroke="#1F5FA8" stroke-width="3"/>
+<text x="627" y="180" font-weight="bold" font-size="24">한국예탁결제원</text>
+<text x="627" y="225">증권회사별</text><text x="627" y="258">합계 기록</text>
+<rect x="770" y="130" width="215" height="170" rx="14" fill="#F1F2F4" stroke="#8A8F98" stroke-width="3"/>
+<text x="877" y="180" font-weight="bold" font-size="26">회사 주주명부</text>
+<text x="877" y="225">기준일에</text><text x="877" y="258">누가 주주인가</text>
+</g>
+<g fill="#555"><polygon points="238,205 266,215 238,225"/><polygon points="488,205 516,215 488,225"/><polygon points="738,205 766,215 738,225"/></g>
+<text x="500" y="380" font-size="26" text-anchor="middle" fill="#222">세 장부의 숫자가 서로 맞아야 해요.</text>
+<text x="500" y="425" font-size="26" text-anchor="middle" fill="#222">배당과 의결권은 기준일의 주주명부를 보고 정해요.</text>
+</svg>

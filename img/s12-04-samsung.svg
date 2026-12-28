@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="500" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#222222">삼성전자 연결 실적 (2023년 = 100)</text>
+<text x="185" y="172" font-size="24" text-anchor="end" fill="#222222">매출</text>
+<rect x="200" y="110" width="140" height="48" fill="#8A8F98"/>
+<text x="352" y="143" font-size="24" fill="#222222">2023년 258.9조 원</text>
+<rect x="200" y="168" width="162.7" height="48" fill="#1F5FA8"/>
+<text x="375" y="201" font-size="24" fill="#222222">2024년 300.9조 원 (+16.2%)</text>
+<text x="185" y="332" font-size="24" text-anchor="end" fill="#222222">영업이익</text>
+<rect x="200" y="270" width="140" height="48" fill="#8A8F98"/>
+<text x="352" y="303" font-size="24" fill="#222222">2023년 6.57조 원</text>
+<rect x="200" y="328" width="697.6" height="48" fill="url(#h)"/>
+<text x="200" y="410" font-size="24" fill="#222222">2024년 32.73조 원 (+398.3%)</text>
+<text x="500" y="470" font-size="24" text-anchor="middle" fill="#222222">매출이 1.16배일 때 영업이익은 4.98배</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5" opacity="0.45"/></pattern></defs>
+<rect width="1000" height="640" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">자산 값이 줄면 자본이 먼저 줄어요 (한빛전자, 억 원)</text>
+<rect x="120" y="280" width="160" height="240" fill="url(#h)"/>
+<text x="200" y="408" font-size="24" text-anchor="middle" font-weight="bold" fill="#111">부채 60</text>
+<rect x="120" y="120" width="160" height="160" fill="#1F5FA8"/>
+<text x="200" y="208" font-size="24" text-anchor="middle" fill="#FFFFFF">자본 40</text>
+<rect x="420" y="280" width="160" height="240" fill="url(#h)"/>
+<text x="500" y="408" font-size="24" text-anchor="middle" font-weight="bold" fill="#111">부채 60</text>
+<rect x="420" y="200" width="160" height="80" fill="#1F5FA8"/>
+<text x="500" y="248" font-size="24" text-anchor="middle" fill="#FFFFFF">자본 20</text>
+<rect x="720" y="280" width="160" height="240" fill="url(#h)"/>
+<text x="800" y="408" font-size="24" text-anchor="middle" font-weight="bold" fill="#111">부채 60</text>
+<text x="800" y="266" font-size="24" text-anchor="middle" fill="#1F5FA8" font-weight="bold">자본 0</text>
+<line x1="80" y1="520" x2="920" y2="520" stroke="#222" stroke-width="2"/>
+<text x="200" y="560" font-size="24" text-anchor="middle" fill="#222">지금 (자산 100)</text>
+<text x="500" y="560" font-size="24" text-anchor="middle" fill="#222">자산 20% 감소 (80)</text>
+<text x="800" y="560" font-size="24" text-anchor="middle" fill="#222">자산 40% 감소 (60)</text>
+<text x="200" y="600" font-size="24" text-anchor="middle" fill="#222">부채비율 150%</text>
+<text x="500" y="600" font-size="24" text-anchor="middle" fill="#222">부채비율 300%</text>
+<text x="800" y="600" font-size="24" text-anchor="middle" fill="#222">주주 몫 없음</text>
+</svg>

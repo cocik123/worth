@@ -1,0 +1,101 @@
+// 노션 강의 원고를 앱 자료(data.js, img/)로 바꾼다: node build.js
+// 새 강이 생기면 이것만 다시 돌리면 된다. 판 번호(?v=, 캐시 이름)는 내용에서 계산하므로 손으로 올리지 않는다.
+const fs=require('fs'),P=require('path'),crypto=require('crypto');
+const at=(...p)=>P.join(__dirname,...p),rd=f=>fs.readFileSync(f,'utf8').replace(/\r/g,'').replace(/^\uFEFF/,'');
+const SPRINT=at('../../Gmail/SundaySprint'),RE=P.join(SPRINT,'runs/interactive/real-estate-01'),ST=P.join(SPRINT,'stocks');
+const two=n=>String(n).padStart(2,'0'),hex=u=>(u.match(/[0-9a-f]{32}/)||[])[0];
+const stop=m=>{console.error('멈춤: '+m);process.exit(1)};
+
+// 0. 주식 7강부터는 그림을 PC에 두지 않고 노션에 바로 올린다. 그 강을 만든 세션 기록에 남은 SVG를 src/svg/NN에 꺼내 둔다
+const svgDir=(nn,d)=>{const own=P.join(d,'svg'),keep=at('src/svg',nn);if(fs.existsSync(own))return own;if(fs.existsSync(keep))return keep;
+ const root=P.join(require('os').homedir(),'.claude/projects'),id=JSON.parse(rd(P.join(d,'_result.json'))).session_id,log=fs.readdirSync(root).map(p=>P.join(root,p,id+'.jsonl')).find(f=>fs.existsSync(f));
+ if(!log)stop(`주식 ${nn}강 그림 원본이 없음`);const got={};
+ for(const l of rd(log).split('\n')){let j;try{j=JSON.parse(l)}catch{continue}
+  for(const c of Array.isArray(j.message?.content)?j.message.content:[])if(c.type=='tool_use'&&/create-attachment$/.test(c.name)&&/^[\w.-]+\.svg$/.test(c.input?.filename||'')&&c.input.content)got[c.input.filename]=c.input.content}
+ if(!Object.keys(got).length)stop(`주식 ${nn}강 기록에 그림이 없음`);
+ fs.mkdirSync(keep,{recursive:true});for(const n in got)fs.writeFileSync(P.join(keep,n),got[n]);return keep};
+
+// 1. 목차: 강 번호, 제목, 핵심 질문, 노션 주소, 부 이름
+const hub=f=>{const o={part:{},row:{}};let part='';for(const l of rd(at('src',f)).split('\n')){const c=l.split('|').map(t=>t.trim());if(c.length<5)continue;
+ const p=c[2].match(/^<b>\d+부 · (.*)<\/b>$/);if(p){part=p[1];continue}if(!/^\d+$/.test(c[1]))continue;
+ const m=c[2].match(/^\[(.*)\]\((.*)\)$/);o.row[+c[1]]={ti:m?m[1]:c[2],u:m?m[2]:'',z:c[3],part}}return o};
+const HR=hub('hub-r.md'),HS=hub('hub-s.md'),src=[];
+for(const no in HR.row){const own=at('src',`r${two(no)}.md`),f=fs.existsSync(own)?own:P.join(RE,'lessons',two(no)+'.md');if(fs.existsSync(f))src.push({id:'r'+no,su:'r',no:+no,f,...HR.row[no]})}
+src.push({id:'smap',su:'s',no:0,f:at('src/s-map.md'),ti:'주가가 오르는 이유, 내리는 이유',z:'뉴스를 보다가 막힐 때 찾아봐요.',u:'https://app.notion.com/p/443f7fd0e09b8161b30cf655e2fc16d5',part:'찾아보는 지도'});
+src.push({id:'smasters',su:'s',no:0,f:at('src/s-masters.md'),ti:'대가들의 투자법',z:'누가 무엇을 사고 언제 파는지 견줘요.',u:'https://app.notion.com/p/443f7fd0e09b812d9ca5d8857eb73bea',part:'찾아보는 지도'});
+for(const no in HS.row){const own=at('src',`s${two(no)}.md`),d=P.join(ST,'bulk',two(no)),r={id:'s'+no,su:'s',no:+no,...HS.row[no]};
+ if(fs.existsSync(own))src.push({...r,f:own});
+ // page_url.txt는 강을 끝까지 만든 뒤에 생긴다. 만드는 중인 강은 넣지 않는다
+ else if(fs.existsSync(P.join(d,'page_url.txt'))&&fs.existsSync(P.join(d,'lesson.md')))src.push({...r,u:rd(P.join(d,'page_url.txt')).trim(),f:P.join(d,'lesson.md'),svg:svgDir(two(no),d)})}
+const byUrl=Object.fromEntries(src.map(x=>[hex(x.u),x.id]));
+
+// 2. 그림: 노션에 올린 이름을 PC의 원본 파일로 되돌린다
+const up=Object.fromEntries(Object.entries(JSON.parse(rd(P.join(RE,'up.json')))).map(([k,v])=>[v,k])),R2=['re02-time.svg','re02-permit.svg','re02-2026.svg'];
+// 주식 원고의 그림 주소에는 파일 이름이 없고, 파일 번호가 본문 순서와 다를 때도 있다. 설명글의 낱말과 숫자가 그림 속 글자와 많이 겹치는 것끼리 짝짓는다
+const words=t=>new Set(t.replace(/<[^>]*>/g,' ').replace(/(\d),(?=\d)/g,'$1').match(/\d+(?:\.\d+)?|[\p{L}]{2,}/gu)||[]);
+const match=x=>{const all=fs.readdirSync(x.svg).filter(n=>n.endsWith('.svg')),fs_=all.filter(n=>!all.includes(n.replace('.svg','-fix.svg'))),im=[...tidy(rd(x.f)).matchAll(/^!\[(.*?)\]\((.*)\)$/gm)],o={},sc=[];
+ for(const[,alt,u]of im){const n=P.basename(u);if(fs_.includes(n)){o[u]=n;continue}const a=[...words(alt)];for(const f of fs_){const w=[...words(rd(P.join(x.svg,f)))];sc.push([a.filter(t=>w.some(v=>v==t||/\p{L}/u.test(t)&&(v.startsWith(t)||t.startsWith(v)))).length/a.length,u,f])}}
+ for(const[s,u,f]of sc.sort((a,b)=>b[0]-a[0]))if(s>=.3&&!o[u]&&!Object.values(o).includes(f)){o[u]=f;const r=sc.filter(c=>c[1]==u&&c[2]!=f&&c[0]>=s-.1);if(r.length)console.log(`${x.id}: 그림 짝을 눈으로 확인 ${f} ${s.toFixed(2)} / ${r.map(c=>c[2]+' '+c[0].toFixed(2))}`)}
+ return o};
+const pics=new Set();
+const pic=(x,url,i)=>{let f;const n=(url.match(/[?&]name=([\w.-]+)/)||[])[1];
+ if(n)f=P.join(n.startsWith('re')?RE:P.join(ST,'img'),n);
+ else if(x.su=='r')f=P.join(RE,up[url]||(x.no==2&&R2[i])||stop(`${x.id} 그림 ${i+1}의 원본을 모름`));
+ else f=P.join(x.svg,(x.pair??=match(x))[url]||stop(`${x.id} 그림 ${i+1}의 짝을 찾지 못함`));
+ if(!fs.existsSync(f))stop('파일 없음 '+f);const name=P.basename(f);fs.copyFileSync(f,at('img',name));pics.add(name);return name};
+
+// 3. 글: 노션 마크다운 → HTML. 아는 꼴만 바꾸고 나머지 꺾쇠는 글자로 둔다
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const link=(t,u)=>{const id=byUrl[hex(u)];return id?`<a href="#" data-les="${id}">${t}</a>`:/^https?:/.test(u)?`<a href="${u}" target="_blank" rel="noopener">${t}</a>`:t};
+const inl=t=>esc(t).replace(/&lt;mention url=&quot;(.*?)&quot;&gt;(.*?)&lt;\/mention&gt;/g,(_,u,s)=>link(s,u)).replace(/&lt;(\/?[bi])&gt;/g,'<$1>').replace(/&lt;br ?\/?&gt;/g,'<br>')
+ .replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()]*\))+)\)/g,(_,s,u)=>link(s,u)).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\\([~*_$\[\]<>|\\])/g,'$1');
+const tidy=t=>t.replace(/<table-of-contents ?\/>/g,'').replace(/^\t+/gm,'')
+ .replace(/<image source="([^"]+)">\n([\s\S]*?)\n<\/image>/g,(_,u,c)=>`![${c.replace(/\n/g,' ')}](${u})`)
+ .replace(/^- (질문 .*)\n  - (.*)$/gm,'<toggle>\n$1\n\n$2\n</toggle>')
+ .replace(/(?:^>.*\n?)+/gm,b=>{const s=b.replace(/^> ?/gm,'').trim(),m=s.match(/^(🎯|📜|🔁|💬|⚠️|🔄)\s*/u);return`<callout icon="${m?m[1]:''}">\n${s.slice(m?m[0].length:0)}\n</callout>\n`});
+const blocks=(x,t,n)=>{const L=t.split('\n'),out=[];let i=0;const until=e=>{const a=[];i++;while(i<L.length&&L[i].trim()!=e)a.push(L[i++]);i++;return a.join('\n')};
+ while(i<L.length){const l=L[i],s=l.trim();let m;
+  if(!s||s=='---'){i++;continue}
+  if(s=='<toggle>'){const b=until('</toggle>').trim(),k=b.search(/\n|<br ?\/?>/);out.push(`<details><summary>${inl(k<0?b:b.slice(0,k))}</summary>${k<0?'':blocks(x,b.slice(k).replace(/^(\n|<br ?\/?>)/,''),n)}</details>`);continue}
+  if(m=s.match(/^<callout icon="(.*?)"/)){const c={'🎯':'key','📜':'law','🔁':'key'}[m[1]]||'';out.push(`<div class="box ${c}">${blocks(x,until('</callout>'),n)}</div>`);continue}
+  if(s.startsWith('```')){const b=until('```');out.push(`<pre>${esc(b)}</pre>`);continue}
+  if(m=s.match(/^!\[(.*?)\]\((.*)\)$/)){const f=pic(x,m[2],n.i++);let cap='';let j=i+1;while(j<L.length&&!L[j].trim())j++;const c=(L[j]||'').trim().match(/^(?:<i>(.*)<\/i>|\*([^*].*)\*)$/);if(c){cap=c[1]||c[2];i=j}i++;
+   out.push(`<figure><button data-pic="${f}" aria-label="그림 크게 보기"><img src="img/${f}" alt="${inl(m[1])}" loading="lazy"></button><figcaption>${cap?inl(cap):''}<small>${inl(m[1])}</small></figcaption></figure>`);continue}
+  if(s[0]=='|'){const r=[];while(i<L.length&&L[i].trim()[0]=='|')r.push(L[i++].trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(c=>inl(c.trim())));
+   out.push(`<div class="tw"><table><tr>${r[0].map(c=>`<th>${c}</th>`).join('')}</tr>${r.slice(2).map(a=>`<tr>${a.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`);continue}
+  if(m=s.match(/^(#{3,4}) (.*)/)){out.push(`<h3>${inl(m[2])}</h3>`);i++;continue}
+  if(/^- \[[ x]\] /.test(s)){const a=[];while(i<L.length&&/^- \[[ x]\] /.test(L[i].trim()))a.push(L[i++].trim().slice(6));out.push(`<div class="todo">${a.map(c=>`<label><input type="checkbox" data-chk="${esc(c)}"><span>${inl(c)}</span></label>`).join('')}</div>`);continue}
+  if(m=s.match(/^(-|\d+\.) /)){const ol=m[1]!='-',re=ol?/^\d+\. /:/^- /,a=[];while(i<L.length&&re.test(L[i].trim())&&!/^- \[[ x]\]/.test(L[i].trim()))a.push(L[i++].trim().replace(re,''));out.push(ol?`<ol start="${parseInt(m[1])}">${a.map(c=>`<li>${inl(c)}</li>`).join('')}</ol>`:`<ul>${a.map(c=>`<li>${inl(c)}</li>`).join('')}</ul>`);continue}
+  out.push(`<p>${inl(s)}</p>`);i++}
+ return out.join('\n')};
+
+// 4. 한 강을 갈피로 나눈다. 한 화면에 한 단계만 보여 스크롤을 줄인다
+const lesson=x=>{const t=tidy(rd(x.f)).replace(/^# .*\n/,'').replace(/^(Notion|아이콘): .*\n/gm,''),n={i:0},sec=[],q=[];
+ let end='',step=0;const add=(l,h,b)=>{const s=sec.find(s=>s[0]==l);if(s)s[2]+=(h?`<h2>${inl(h)}</h2>`:'')+b;else sec.push([l,h?inl(h):'',b])};
+ const raw=t.split(/^## /m);add('핵심','',blocks(x,raw[0],n));
+ for(const r of raw.slice(1)){const k=r.indexOf('\n'),h=r.slice(0,k).replace(/^[^\p{L}\d]+/u,'').trim();let b=r.slice(k+1),m;
+  if(h=='Anki 카드'){for(const l of b.split('\n').slice(2)){const c=l.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(t=>t.trim());if(l.trim()[0]=='|'&&c.length==2&&!/^-+$/.test(c[0])&&c[0]!='앞면')q.push(c.map(inl))}
+   end+=`<h2>가려 보기</h2>${q.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join('')}`}
+  else if(h=='출처'){const[a,next]=b.split(/^---$/m);end+=`<details class="src"><summary>출처</summary>${blocks(x,a,n)}</details>`;if(next)end+=`<div class="next">${blocks(x,next.replace(/ → (?=\[)[^\n]*/,''),n)}</div>`}
+  else if(/^(기억 꺼내기|먼저 짐작)/.test(h))add('핵심','',`<h2>${inl(h)}</h2>`+blocks(x,b,n));
+  else if(/^처음 나오는 용어/.test(h)){// 🎯 상자가 이 절 안에 들어 있는 원고가 있어서 용어만 접는다
+   const i=b.indexOf('<callout'),w=i<0?b:b.slice(0,i);add('핵심','',`<details><summary>처음 나오는 용어</summary>${blocks(x,w,n)}</details>`+(i<0?'':blocks(x,b.slice(i),n)))}
+  else if(m=h.match(/^\d+단계 · (.*)/)||h.match(/^\d+\. (.*)/))add(String(++step),m[1],blocks(x,b,n));
+  else if(/^실제 사례/.test(h))add('사례',h,blocks(x,b,n));
+  else if(/^집을 살 때/.test(h))add('쓰임',h,blocks(x,b,n));
+  else if(/^직접 해 보기/.test(h))add('해 보기',h,blocks(x,b,n));
+  else if(/^다시 한 번|^다른 (분야|페이지)와 연결/.test(h))end=(h[0]=='다'&&h[1]=='시'?blocks(x,b,n)+end:end+`<h2>${h}</h2>`+blocks(x,b,n));
+  else{console.log(`${x.id}: 처음 보는 절 "${h}"을 정리에 넣음`);end+=`<h2>${inl(h)}</h2>`+blocks(x,b,n)}}
+ add('정리','',end);
+ return{id:x.id,su:x.su,no:x.no,ti:x.ti,z:x.z,u:x.u,g:x.part,s:sec,q}};
+fs.mkdirSync(at('img'),{recursive:true});
+const L=src.map(lesson);
+for(const f of fs.readdirSync(at('img')))if(!pics.has(f))fs.unlinkSync(at('img',f));
+fs.writeFileSync(at('data.js'),'// build.js가 만든 파일이다. 직접 고치지 않는다.\nconst L='+JSON.stringify(L).replace(/<\/script/gi,'<\\/script')+';\n');
+
+// 5. 판 번호. 화면, 자료, 그림 가운데 하나라도 바뀌면 달라져서 폰이 새것을 받는다
+const h=crypto.createHash('sha1'),strip=t=>t.replace(/\?v=\w*/g,'?v=');h.update(strip(rd(at('index.html')))+rd(at('data.js')));for(const f of[...pics].sort())h.update(fs.readFileSync(at('img',f)));
+const v=h.digest('hex').slice(0,8);
+fs.writeFileSync(at('index.html'),rd(at('index.html')).replace(/\?v=\w*/g,'?v='+v));
+fs.writeFileSync(at('sw.js'),rd(at('sw.js')).replace(/const N = ".*?"/,`const N = "${v}"`).replace(/const PICS = \[.*?\]/s,'const PICS = '+JSON.stringify([...pics].sort())));
+console.log(`부동산 ${L.filter(x=>x.su=='r').length}편, 주식 ${L.filter(x=>x.su=='s').length}편, 그림 ${pics.size}장, 판 ${v}`);

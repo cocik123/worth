@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5" opacity="0.45"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">한빛전자 재무상태표 (연습용 숫자, 단위 억 원)</text>
+<rect x="150" y="100" width="300" height="45" fill="#1F5FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300" y="131" font-size="24" text-anchor="middle" fill="#FFFFFF">현금 10</text>
+<rect x="150" y="145" width="300" height="54" fill="#1F5FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300" y="181" font-size="24" text-anchor="middle" fill="#FFFFFF">매출채권 12</text>
+<rect x="150" y="199" width="300" height="81" fill="#1F5FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300" y="248" font-size="24" text-anchor="middle" fill="#FFFFFF">재고자산 18</text>
+<rect x="150" y="280" width="300" height="270" fill="#8A8F98" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300" y="408" font-size="24" text-anchor="middle" fill="#FFFFFF">유형자산 60</text>
+<text x="300" y="442" font-size="24" text-anchor="middle" fill="#FFFFFF">(공장·기계)</text>
+<line x1="142" y1="102" x2="142" y2="278" stroke="#222" stroke-width="3"/>
+<text x="134" y="198" font-size="24" text-anchor="end" fill="#222">유동 40</text>
+<line x1="142" y1="282" x2="142" y2="548" stroke="#222" stroke-width="3"/>
+<text x="134" y="423" font-size="24" text-anchor="end" fill="#222">비유동 60</text>
+<text x="500" y="340" font-size="48" text-anchor="middle" fill="#222">=</text>
+<rect x="550" y="100" width="300" height="90" fill="url(#h)" stroke="#FFFFFF" stroke-width="2"/>
+<text x="700" y="154" font-size="24" text-anchor="middle" font-weight="bold" fill="#111">단기차입금 20</text>
+<rect x="550" y="190" width="300" height="180" fill="url(#h)" stroke="#FFFFFF" stroke-width="2"/>
+<text x="700" y="289" font-size="24" text-anchor="middle" font-weight="bold" fill="#111">장기차입금 40</text>
+<rect x="550" y="370" width="300" height="180" fill="#1F5FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="700" y="468" font-size="24" text-anchor="middle" fill="#FFFFFF">자본 40</text>
+<line x1="858" y1="102" x2="858" y2="188" stroke="#222" stroke-width="3"/>
+<text x="866" y="154" font-size="24" fill="#222">유동 20</text>
+<line x1="858" y1="192" x2="858" y2="368" stroke="#222" stroke-width="3"/>
+<text x="866" y="289" font-size="24" fill="#222">비유동 40</text>
+<text x="300" y="590" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">자산 100</text>
+<text x="700" y="590" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">부채 60 + 자본 40</text>
+</svg>

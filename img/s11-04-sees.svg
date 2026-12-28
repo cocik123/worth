@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="sans-serif">
+<rect width="1000" height="470" fill="#FFFFFF"/>
+<defs><pattern id="st" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><rect width="5" height="12" fill="#F2B366"/></pattern></defs>
+<text x="30" y="55" font-size="26" font-weight="bold" fill="#222">씨즈캔디 1972 → 2007</text>
+<text x="30" y="106" font-size="24" fill="#333">더 넣은 자본</text>
+<rect x="330" y="80" width="38" height="36" fill="url(#st)"/>
+<text x="380" y="106" font-size="24" fill="#222">3,200만 달러</text>
+<text x="30" y="156" font-size="24" fill="#333">늘어난 세전이익</text>
+<rect x="330" y="130" width="91" height="36" fill="#1F5FA8"/>
+<text x="432" y="156" font-size="24" fill="#222">7,700만 달러 이상</text>
+<text x="30" y="210" font-size="24" fill="#1F5FA8" font-weight="bold">더 넣은 1달러가 해마다 2.4달러 이상을 더 벌어요</text>
+<text x="30" y="275" font-size="26" font-weight="bold" fill="#222">플라이트세이프티 1996 → 2007</text>
+<text x="30" y="326" font-size="24" fill="#333">더 넣은 자본</text>
+<rect x="330" y="300" width="600" height="36" fill="url(#st)"/>
+<rect x="340" y="305" width="190" height="26" fill="#FFFFFF"/>
+<text x="348" y="326" font-size="24" fill="#222">5억 900만 달러</text>
+<text x="30" y="376" font-size="24" fill="#333">늘어난 세전이익</text>
+<rect x="330" y="350" width="187" height="36" fill="#1F5FA8"/>
+<text x="530" y="376" font-size="24" fill="#222">1억 5,900만 달러</text>
+<text x="30" y="430" font-size="24" fill="#1F5FA8" font-weight="bold">더 넣은 1달러가 해마다 0.31달러를 더 벌어요</text>
+</svg>

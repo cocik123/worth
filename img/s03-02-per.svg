@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" font-family="sans-serif">
+<defs>
+<pattern id="g" x="170" y="0" width="36" height="1000" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="33" height="1000" fill="#8A8F98"/></pattern>
+<pattern id="b" x="170" y="0" width="36" height="1000" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="33" height="1000" fill="#1F5FA8"/></pattern>
+<pattern id="o" x="170" y="0" width="36" height="1000" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="33" height="1000" fill="#E07B00"/></pattern>
+</defs>
+<rect width="1000" height="580" fill="#FFFFFF"/>
+<text x="500" y="44" font-size="30" font-weight="bold" text-anchor="middle" fill="#222">같은 EPS 1,000원에 붙는 PER이 다르면 (연습용 숫자)</text>
+<text x="500" y="86" font-size="24" text-anchor="middle" fill="#222">칸 하나 = 한 해 이익 1,000원 · 칸 수 = PER = 이익 몇 년 치 값</text>
+<text x="40" y="190" font-size="28" font-weight="bold" fill="#222">PER 5</text>
+<text x="170" y="140" font-size="24" fill="#222">주가 5,000원 = 1,000원 × 5</text>
+<rect x="170" y="150" width="177" height="60" fill="url(#g)"/>
+<text x="40" y="340" font-size="28" font-weight="bold" fill="#1F5FA8">PER 10</text>
+<text x="170" y="290" font-size="24" fill="#1F5FA8">주가 10,000원 = 1,000원 × 10 (한빛전자, 약 10,030원)</text>
+<rect x="170" y="300" width="357" height="60" fill="url(#b)"/>
+<text x="40" y="490" font-size="28" font-weight="bold" fill="#E07B00">PER 20</text>
+<text x="170" y="440" font-size="24" fill="#E07B00">주가 20,000원 = 1,000원 × 20</text>
+<rect x="170" y="450" width="717" height="60" fill="url(#o)"/>
+<text x="500" y="560" font-size="24" text-anchor="middle" fill="#222">회사가 버는 돈은 셋 다 같아요. 다른 것은 사람들이 매긴 배수뿐이에요.</text>
+</svg>

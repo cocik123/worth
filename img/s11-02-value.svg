@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<rect x="330" y="20" width="26" height="26" fill="#8A8F98"/>
+<text x="366" y="42" font-size="24" fill="#333">투하자본 40억 원</text>
+<rect x="330" y="56" width="26" height="26" fill="#1F5FA8"/>
+<text x="366" y="78" font-size="24" fill="#333">자본비용을 넘는 이익의 현재가치</text>
+<g font-size="24" fill="#222">
+<text x="30" y="138">격차 바로 사라짐</text>
+<text x="30" y="253">해마다 50% 남음</text>
+<text x="30" y="368">해마다 90% 남음</text>
+<text x="30" y="483">영원히 남음</text>
+</g>
+<g fill="#8A8F98">
+<rect x="330" y="110" width="240" height="40"/>
+<rect x="330" y="225" width="240" height="40"/>
+<rect x="330" y="340" width="240" height="40"/>
+<rect x="330" y="455" width="240" height="40"/>
+</g>
+<g fill="#1F5FA8">
+<rect x="570" y="110" width="33" height="40"/>
+<rect x="570" y="225" width="60" height="40"/>
+<rect x="570" y="340" width="180" height="40"/>
+<rect x="570" y="455" width="360" height="40"/>
+</g>
+<g font-size="24" fill="#222">
+<text x="330" y="180">45.5억 원 · PER 4.5</text>
+<text x="330" y="295">50억 원 · PER 5</text>
+<text x="330" y="410">70억 원 · PER 7</text>
+<text x="330" y="525">100억 원 · PER 10</text>
+</g>
+</svg>

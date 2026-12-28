@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs>
+<pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="500" y="44" font-size="30" font-weight="bold" text-anchor="middle" fill="#222">EPS = 순이익 ÷ 주식 수 (연습용 숫자)</text>
+<rect x="40" y="80" width="260" height="120" rx="12" fill="#1F5FA8"/>
+<text x="170" y="130" font-size="26" text-anchor="middle" fill="#FFFFFF">한 해 순이익</text>
+<text x="170" y="172" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">10억 원</text>
+<text x="345" y="155" font-size="44" text-anchor="middle" fill="#222">÷</text>
+<rect x="390" y="80" width="260" height="120" rx="12" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="520" y="130" font-size="26" text-anchor="middle" fill="#222">주식 수</text>
+<text x="520" y="172" font-size="32" font-weight="bold" text-anchor="middle" fill="#222">100만 주</text>
+<text x="695" y="155" font-size="44" text-anchor="middle" fill="#222">=</text>
+<rect x="740" y="80" width="220" height="120" rx="12" fill="#FFFFFF" stroke="#1F5FA8" stroke-width="6"/>
+<text x="850" y="130" font-size="26" text-anchor="middle" fill="#1F5FA8">EPS</text>
+<text x="850" y="172" font-size="32" font-weight="bold" text-anchor="middle" fill="#1F5FA8">1,000원</text>
+<line x1="40" y1="240" x2="960" y2="240" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="40" y="285" font-size="26" font-weight="bold" fill="#222">해 중간에 주식이 늘면: 7월 1일에 20만 주 새로 발행</text>
+<rect x="140" y="400" width="360" height="100" fill="#1F5FA8"/>
+<rect x="500" y="400" width="360" height="100" fill="#1F5FA8"/>
+<rect x="500" y="340" width="360" height="60" fill="url(#h)" stroke="#E07B00" stroke-width="3"/>
+<text x="320" y="460" font-size="26" text-anchor="middle" fill="#FFFFFF">100만 주</text>
+<text x="680" y="460" font-size="26" text-anchor="middle" fill="#FFFFFF">100만 주</text>
+<text x="680" y="330" font-size="24" text-anchor="middle" fill="#E07B00">+20만 주 (반년만 있음)</text>
+<text x="140" y="535" font-size="24" fill="#222">1월</text>
+<text x="500" y="535" font-size="24" text-anchor="middle" fill="#222">7월 1일</text>
+<text x="860" y="535" font-size="24" text-anchor="end" fill="#222">12월</text>
+<text x="500" y="580" font-size="26" text-anchor="middle" fill="#222">가중평균 = 100만 + 20만 × 6/12 = 110만 주 → EPS = 10억 ÷ 110만 ≈ 909원</text>
+</svg>

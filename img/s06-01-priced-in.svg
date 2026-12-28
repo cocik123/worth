@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="sans-serif">
+<defs><pattern id="h" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="16" stroke="#F6C27A" stroke-width="6"/></pattern></defs>
+<rect width="1000" height="420" fill="#FFFFFF"/>
+<text x="500" y="55" font-size="28" text-anchor="middle" font-weight="bold" fill="#222222">새싹소프트 주가 10,000원에 들어 있는 것</text>
+<rect x="100" y="110" width="320" height="100" fill="#1F5FA8"/>
+<rect x="420" y="110" width="480" height="100" fill="url(#h)"/>
+<text x="260" y="171" font-size="30" text-anchor="middle" font-weight="bold" fill="#FFFFFF">40%</text>
+<rect x="620" y="140" width="80" height="40" rx="6" fill="#FFFFFF"/>
+<text x="660" y="171" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">60%</text>
+<text x="260" y="260" font-size="24" text-anchor="middle" fill="#1F5FA8" font-weight="bold">지금 이익만의 값</text>
+<text x="260" y="295" font-size="24" text-anchor="middle" fill="#222222">400 ÷ 0.10 = 4,000원</text>
+<text x="660" y="260" font-size="24" text-anchor="middle" fill="#B35F00" font-weight="bold">성장 기대의 값</text>
+<text x="660" y="295" font-size="24" text-anchor="middle" fill="#222222">10,000 − 4,000 = 6,000원</text>
+<text x="500" y="370" font-size="24" text-anchor="middle" fill="#555555">성장률 6%라는 기대가 빠지면 주가의 60%가 사라져요 (모형)</text>
+</svg>

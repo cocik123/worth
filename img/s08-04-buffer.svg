@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5" opacity="0.45"/></pattern></defs>
+<rect width="1000" height="490" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">자산 값이 몇 % 줄면 자본이 0이 되나 (자본 ÷ 자산)</text>
+<text x="60" y="110" font-size="24" fill="#222">샛별전자 — 빚 0, 자본 100</text>
+<rect x="60" y="122" width="800" height="50" fill="#1F5FA8"/>
+<text x="875" y="156" font-size="24" fill="#222" font-weight="bold">100%</text>
+<text x="60" y="220" font-size="24" fill="#222">한빛전자 — 부채비율 150% (부채 60, 자본 40)</text>
+<rect x="60" y="232" width="320" height="50" fill="#8A8F98"/>
+<text x="395" y="266" font-size="24" fill="#222" font-weight="bold">40%</text>
+<text x="60" y="330" font-size="24" fill="#222">한진해운 2015년 말 — 부채비율 817%</text>
+<rect x="60" y="342" width="87.2" height="50" fill="url(#h)"/>
+<text x="162" y="376" font-size="24" fill="#222" font-weight="bold">10.9%</text>
+<line x1="60" y1="410" x2="860" y2="410" stroke="#222" stroke-width="2"/>
+<text x="500" y="455" font-size="24" text-anchor="middle" fill="#222">한진해운은 기사 수치(부채 6조 5,795억 원, 817%)로 계산</text>
+</svg>

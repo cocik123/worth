@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" font-family="sans-serif">
+<rect x="0" y="0" width="1000" height="480" fill="#FFFFFF"/>
+<text x="30" y="50" font-size="28" font-weight="bold" fill="#222">회사를 통째로 사는 값 = 시가총액 + 빚 − 현금</text>
+<text x="30" y="160" font-size="26" fill="#222">한빛전자</text>
+<rect x="200" y="120" width="351" height="60" fill="#DCE7F5" stroke="#1F5FA8" stroke-width="2"/>
+<text x="215" y="160" font-size="24" fill="#1F5FA8">시가총액 100.3</text>
+<rect x="551" y="120" width="210" height="60" fill="#FBE3C4" stroke="#E07B00" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="566" y="160" font-size="24" fill="#B05F00">빚 60</text>
+<path d="M726,188 L726,198 L761,198 L761,188" fill="none" stroke="#8A8F98" stroke-width="3"/>
+<text x="743" y="228" font-size="24" text-anchor="middle" fill="#555">현금 −10</text>
+<text x="775" y="160" font-size="24" font-weight="bold" fill="#222">EV 150.3억</text>
+<text x="30" y="330" font-size="26" fill="#222">샛별전자</text>
+<rect x="200" y="290" width="490" height="60" fill="#DCE7F5" stroke="#1F5FA8" stroke-width="2"/>
+<text x="215" y="330" font-size="24" fill="#1F5FA8">시가총액 140 (빚 0)</text>
+<path d="M655,358 L655,368 L690,368 L690,358" fill="none" stroke="#8A8F98" stroke-width="3"/>
+<text x="672" y="398" font-size="24" text-anchor="middle" fill="#555">현금 −10</text>
+<text x="705" y="330" font-size="24" font-weight="bold" fill="#222">EV 130억</text>
+<text x="30" y="455" font-size="24" fill="#8A8F98">이자 빼기 전 이익(영업이익)은 둘 다 13억 원 · 연습용 숫자</text>
+</svg>

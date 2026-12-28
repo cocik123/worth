@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" font-family="sans-serif">
+<defs>
+<pattern id="dense" width="6" height="50" patternUnits="userSpaceOnUse"><line x1="3" y1="0" x2="3" y2="50" stroke="#1F5FA8" stroke-width="1.5"/></pattern>
+</defs>
+<rect x="0" y="0" width="1000" height="450" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="30" font-weight="bold" fill="#222">주가 × 주식 수 = 시가총액</text>
+<text x="40" y="135" font-size="24" fill="#222">갑: 1,000원 × 1억 주</text>
+<rect x="370" y="100" width="590" height="50" fill="#DCE7F5"/>
+<rect x="370" y="100" width="590" height="50" fill="url(#dense)"/>
+<rect x="370" y="100" width="590" height="50" fill="none" stroke="#1F5FA8" stroke-width="2"/>
+<text x="370" y="185" font-size="24" fill="#1F5FA8">시가총액 1,000억 원 · 아주 작은 조각 1억 개</text>
+<text x="40" y="275" font-size="24" fill="#222">을: 100만 원 × 10만 주</text>
+<rect x="370" y="240" width="590" height="50" fill="#FBE3C4" stroke="#E07B00" stroke-width="2"/>
+<line x1="429" y1="240" x2="429" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="488" y1="240" x2="488" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="547" y1="240" x2="547" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="606" y1="240" x2="606" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="665" y1="240" x2="665" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="724" y1="240" x2="724" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="783" y1="240" x2="783" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="842" y1="240" x2="842" y2="290" stroke="#E07B00" stroke-width="3"/>
+<line x1="901" y1="240" x2="901" y2="290" stroke="#E07B00" stroke-width="3"/>
+<text x="370" y="325" font-size="24" fill="#B05F00">시가총액 1,000억 원 · 큰 조각 10만 개</text>
+<text x="40" y="385" font-size="24" fill="#222">조각의 크기만 다르고 회사 전체의 값은 같아요</text>
+<text x="40" y="425" font-size="24" fill="#8A8F98">(칸 수는 실제 주식 수가 아니라 조각 크기를 보여 주는 그림이에요)</text>
+</svg>

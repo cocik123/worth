@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="sans-serif">
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="#8A8F98"/><line x1="0" y1="0" x2="0" y2="16" stroke="#C9CCD1" stroke-width="6"/></pattern></defs>
+<rect width="1000" height="500" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" font-weight="bold" fill="#222222">기대 1,100원과 견준 발표 EPS (연습용 숫자)</text>
+<rect x="163" y="260" width="140" height="100" fill="url(#g)"/>
+<rect x="430" y="254" width="140" height="12" fill="#E07B00"/>
+<rect x="697" y="160" width="140" height="100" fill="#1F5FA8"/>
+<line x1="80" y1="260" x2="840" y2="260" stroke="#555555" stroke-width="3" stroke-dasharray="10,6"/>
+<text x="852" y="268" font-size="24" fill="#555555">기대 선</text>
+<text x="233" y="395" font-size="24" text-anchor="middle" fill="#222222" font-weight="bold">−50원 (−4.5%)</text>
+<text x="500" y="235" font-size="24" text-anchor="middle" fill="#222222" font-weight="bold">0원 (0%)</text>
+<text x="767" y="145" font-size="24" text-anchor="middle" fill="#222222" font-weight="bold">+50원 (+4.5%)</text>
+<text x="233" y="440" font-size="24" text-anchor="middle" fill="#222222">발표 1,050원</text>
+<text x="500" y="440" font-size="24" text-anchor="middle" fill="#222222">발표 1,100원</text>
+<text x="767" y="440" font-size="24" text-anchor="middle" fill="#222222">발표 1,150원</text>
+<text x="233" y="478" font-size="24" text-anchor="middle" fill="#555555">기대에 못 미침</text>
+<text x="500" y="478" font-size="24" text-anchor="middle" fill="#B35F00">기대와 같음</text>
+<text x="767" y="478" font-size="24" text-anchor="middle" fill="#1F5FA8">기대를 넘음</text>
+</svg>

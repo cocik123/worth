@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" font-family="sans-serif">
+<rect width="1000" height="530" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="24" font-weight="bold" fill="#222222">대우조선해양 영업활동현금흐름 (연결, 억 원)</text>
+<text x="40" y="85" font-size="24" fill="#555555">같은 해 장부에는 영업이익 흑자로 공시됨</text>
+<line x1="80" y1="150" x2="920" y2="150" stroke="#8A8F98" stroke-width="2"/>
+<text x="200" y="135" font-size="24" fill="#222222" text-anchor="middle">2010년</text>
+<text x="400" y="135" font-size="24" fill="#222222" text-anchor="middle">2012년</text>
+<text x="600" y="135" font-size="24" fill="#222222" text-anchor="middle">2013년</text>
+<text x="800" y="135" font-size="24" fill="#222222" text-anchor="middle">2014년</text>
+<rect x="140" y="150" width="120" height="52.5" fill="#E07B00"/>
+<rect x="340" y="150" width="120" height="249" fill="#E07B00"/>
+<rect x="540" y="150" width="120" height="299.5" fill="#E07B00"/>
+<rect x="740" y="150" width="120" height="140" fill="#E07B00"/>
+<text x="200" y="232" font-size="24" fill="#222222" text-anchor="middle">−2,098</text>
+<text x="400" y="429" font-size="24" fill="#222222" text-anchor="middle">−9,961</text>
+<text x="600" y="480" font-size="24" fill="#222222" text-anchor="middle">−11,979</text>
+<text x="800" y="320" font-size="24" fill="#222222" text-anchor="middle">−5,602</text>
+<text x="40" y="512" font-size="24" fill="#555555">2011년은 기사에 수치가 없어 뺐어요</text>
+</svg>

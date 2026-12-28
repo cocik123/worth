@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#222222">매출에 따른 영업이익 (모형, 단위 억 원)</text>
+<line x1="120" y1="80" x2="120" y2="520" stroke="#444444" stroke-width="2"/>
+<line x1="120" y1="520" x2="940" y2="520" stroke="#444444" stroke-width="2"/>
+<line x1="120" y1="316.9" x2="940" y2="316.9" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="108" y="190" font-size="24" text-anchor="end" fill="#444444">20</text>
+<text x="108" y="325" font-size="24" text-anchor="end" fill="#444444">0</text>
+<text x="108" y="461" font-size="24" text-anchor="end" fill="#444444">−20</text>
+<text x="120" y="552" font-size="24" text-anchor="middle" fill="#444444">40</text>
+<text x="325" y="552" font-size="24" text-anchor="middle" fill="#444444">60</text>
+<text x="530" y="552" font-size="24" text-anchor="middle" fill="#444444">80</text>
+<text x="735" y="552" font-size="24" text-anchor="middle" fill="#444444">100</text>
+<text x="940" y="552" font-size="24" text-anchor="middle" fill="#444444">120</text>
+<text x="530" y="598" font-size="24" text-anchor="middle" fill="#444444">매출 (억 원)</text>
+<line x1="120" y1="333.8" x2="940" y2="171.4" stroke="#1F5FA8" stroke-width="4"/>
+<line x1="120" y1="496.3" x2="940" y2="117.2" stroke="#E07B00" stroke-width="4" stroke-dasharray="14 8"/>
+<circle cx="205.4" cy="316.9" r="7" fill="#1F5FA8"/>
+<circle cx="507.6" cy="316.9" r="7" fill="#E07B00"/>
+<circle cx="735" cy="212" r="8" fill="#FFFFFF" stroke="#444444" stroke-width="3"/>
+<text x="160" y="362" font-size="24" fill="#1F5FA8">손익분기점 48.3억</text>
+<text x="520" y="362" font-size="24" fill="#E07B00">손익분기점 77.9억</text>
+<text x="300" y="160" font-size="24" fill="#222222">매출 100억 원에서는 둘 다 15.5억 원</text>
+<line x1="560" y1="402" x2="610" y2="402" stroke="#1F5FA8" stroke-width="4"/>
+<text x="622" y="410" font-size="24" fill="#222222">원래 (변동비율 70%)</text>
+<line x1="560" y1="447" x2="610" y2="447" stroke="#E07B00" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="622" y="455" font-size="24" fill="#222222">자동화 (변동비율 30%)</text>
+</svg>

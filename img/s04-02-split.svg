@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" font-family="sans-serif">
+<defs>
+<marker id="ah" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#8A8F98"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="530" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="28" font-weight="bold" fill="#222">한빛전자 1주를 5주로 나누면 (액면분할)</text>
+<rect x="60" y="90" width="300" height="300" fill="#DCE7F5" stroke="#1F5FA8" stroke-width="3"/>
+<text x="210" y="200" font-size="30" text-anchor="middle" fill="#222">1주</text>
+<text x="210" y="255" font-size="28" text-anchor="middle" fill="#222">10,030원</text>
+<text x="210" y="305" font-size="24" text-anchor="middle" fill="#1F5FA8">EPS 1,000원</text>
+<line x1="390" y1="240" x2="560" y2="240" stroke="#8A8F98" stroke-width="4" marker-end="url(#ah)"/>
+<text x="475" y="220" font-size="24" text-anchor="middle" fill="#555">5조각으로</text>
+<rect x="600" y="90" width="300" height="300" fill="#DCE7F5" stroke="#1F5FA8" stroke-width="3"/>
+<line x1="660" y1="90" x2="660" y2="390" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="720" y1="90" x2="720" y2="390" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="780" y1="90" x2="780" y2="390" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,6"/>
+<line x1="840" y1="90" x2="840" y2="390" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,6"/>
+<text x="630" y="250" font-size="28" text-anchor="middle" fill="#222">1</text>
+<text x="690" y="250" font-size="28" text-anchor="middle" fill="#222">2</text>
+<text x="750" y="250" font-size="28" text-anchor="middle" fill="#222">3</text>
+<text x="810" y="250" font-size="28" text-anchor="middle" fill="#222">4</text>
+<text x="870" y="250" font-size="28" text-anchor="middle" fill="#222">5</text>
+<text x="210" y="430" font-size="24" text-anchor="middle" fill="#222">PER 10.03</text>
+<text x="210" y="470" font-size="24" text-anchor="middle" fill="#222">시가총액 100.3억 원</text>
+<text x="750" y="430" font-size="24" text-anchor="middle" fill="#222">1주 = 2,006원, EPS 200원</text>
+<text x="750" y="470" font-size="24" text-anchor="middle" fill="#222">PER 10.03 (그대로)</text>
+<text x="750" y="510" font-size="24" text-anchor="middle" fill="#222">시가총액 100.3억 원 (그대로)</text>
+</svg>

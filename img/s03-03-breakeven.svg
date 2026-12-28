@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="40" font-size="28" font-weight="bold" text-anchor="middle" fill="#222">EPS가 20% 늘 때, PER 변화에 따른 주가 변화</text>
+<g stroke="#DDDDDD" stroke-width="1">
+<line x1="140" y1="124.4" x2="900" y2="124.4"/><line x1="140" y1="213.3" x2="900" y2="213.3"/><line x1="140" y1="391.1" x2="900" y2="391.1"/><line x1="140" y1="480" x2="900" y2="480"/>
+<line x1="266.7" y1="80" x2="266.7" y2="480"/><line x1="393.3" y1="80" x2="393.3" y2="480"/><line x1="520" y1="80" x2="520" y2="480"/><line x1="773.3" y1="80" x2="773.3" y2="480"/><line x1="900" y1="80" x2="900" y2="480"/>
+</g>
+<line x1="140" y1="302.2" x2="900" y2="302.2" stroke="#222" stroke-width="2"/>
+<line x1="646.7" y1="80" x2="646.7" y2="480" stroke="#222" stroke-width="2"/>
+<g font-size="24" fill="#222" text-anchor="end">
+<text x="128" y="132">+40%</text><text x="128" y="221">+20%</text><text x="128" y="310">0%</text><text x="128" y="399">−20%</text><text x="128" y="488">−40%</text>
+</g>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="140" y="515">−40%</text><text x="266.7" y="515">−30%</text><text x="393.3" y="515">−20%</text><text x="520" y="515">−10%</text><text x="646.7" y="515">0%</text><text x="773.3" y="515">+10%</text><text x="900" y="515">+20%</text>
+</g>
+<text x="520" y="552" font-size="24" text-anchor="middle" fill="#222">가로: PER 변화율 · 세로: 주가 변화율</text>
+<line x1="140" y1="480" x2="900" y2="213.3" stroke="#8A8F98" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="140" y1="426.7" x2="900" y2="106.7" stroke="#1F5FA8" stroke-width="6"/>
+<text x="905" y="100" font-size="24" fill="#1F5FA8" text-anchor="end">실선: EPS +20%</text>
+<text x="905" y="250" font-size="24" fill="#8A8F98" text-anchor="end">점선: EPS 그대로</text>
+<circle cx="435.6" cy="302.2" r="12" fill="#E07B00"/>
+<text x="445" y="285" font-size="24" fill="#E07B00">손익분기: PER −16.7% (10 → 8.33)</text>
+<rect x="254.7" y="361.3" width="24" height="24" fill="#FFFFFF" stroke="#1F5FA8" stroke-width="5"/>
+<text x="292" y="420" font-size="24" fill="#1F5FA8">PER 10 → 7이면 주가 −16%</text>
+<text x="500" y="600" font-size="24" text-anchor="middle" fill="#222">주가 변화 = 1.2 × (1 + PER 변화율) − 1</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">10년 뒤 100원의 지금 값 — 이 금리로 할인한다면</text>
+<text x="40" y="95" font-size="24" fill="#444">연습 계산(모형): 한국은행 기준금리를 할인율로 넣은 값</text>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#8A8F98" stroke-width="2"/>
+<rect x="200" y="164.6" width="200" height="285.4" fill="#1F5FA8"/>
+<rect x="600" y="237.3" width="200" height="212.7" fill="url(#h)"/>
+<g font-size="24" fill="#222" text-anchor="middle">
+<text x="300" y="152">95.13원</text>
+<text x="700" y="225">70.89원</text>
+<text x="500" y="205" fill="#B35F00" font-weight="bold">−25.5%</text>
+<text x="300" y="490">기준금리 0.50%</text>
+<text x="300" y="525" fill="#555">(2020년 5월 28일부터)</text>
+<text x="700" y="490">기준금리 3.50%</text>
+<text x="700" y="525" fill="#555">(2023년 1월 13일부터)</text>
+</g>
+</svg>

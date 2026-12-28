@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="sans-serif">
+<rect width="1000" height="460" fill="#FFFFFF"/>
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">1주의 값 10,000원이 어느 해의 돈에서 오나 (할인율 10%, 모형)</text>
+<text x="20" y="173" font-size="24" fill="#222" font-weight="bold">한빛전자</text>
+<text x="20" y="310" font-size="24" fill="#222" font-weight="bold">새싹소프트</text>
+<text x="20" y="342" font-size="24" fill="#555">(성장)</text>
+<rect x="220" y="130" width="405.6" height="70" fill="#1F5FA8"/>
+<rect x="625.6" y="130" width="216.6" height="70" fill="url(#h)"/>
+<rect x="842.2" y="130" width="37.8" height="70" fill="#8A8F98"/>
+<rect x="220" y="280" width="204.6" height="70" fill="#1F5FA8"/>
+<rect x="424.6" y="280" width="238.3" height="70" fill="url(#h)"/>
+<rect x="662.9" y="280" width="217.1" height="70" fill="#8A8F98"/>
+<g font-size="24" font-weight="bold" text-anchor="middle">
+<text x="422.8" y="174" fill="#FFFFFF">61.4%</text>
+<rect x="696" y="148" width="76" height="34" fill="#FFFFFF"/>
+<text x="733.9" y="174" fill="#222">32.8%</text>
+<text x="917" y="174" fill="#222">5.7%</text>
+<text x="322.3" y="324" fill="#FFFFFF">31.0%</text>
+<rect x="506" y="298" width="76" height="34" fill="#FFFFFF"/>
+<text x="543.7" y="324" fill="#222">36.1%</text>
+<text x="771.4" y="324" fill="#FFFFFF">32.9%</text>
+</g>
+<rect x="220" y="398" width="30" height="30" fill="#1F5FA8"/>
+<text x="260" y="422" font-size="24" fill="#222">0~10년</text>
+<rect x="400" y="398" width="30" height="30" fill="url(#h)"/>
+<text x="440" y="422" font-size="24" fill="#222">10~30년</text>
+<rect x="600" y="398" width="30" height="30" fill="#8A8F98"/>
+<text x="640" y="422" font-size="24" fill="#222">30년 뒤부터</text>
+</svg>

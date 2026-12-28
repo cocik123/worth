@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="sans-serif">
+<defs>
+<pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="14" stroke="#E07B00" stroke-width="7"/></pattern>
+</defs>
+<rect width="1000" height="660" fill="#FFFFFF"/>
+<text x="500" y="40" font-size="28" font-weight="bold" text-anchor="middle" fill="#222">올해 EPS는 20% 늘었는데 주가는 27% 내린 경우</text>
+<text x="500" y="78" font-size="24" text-anchor="middle" fill="#222">시장은 내년 예상 EPS에 PER 10을 붙인다고 가정 (연습용 숫자)</text>
+<line x1="80" y1="480" x2="940" y2="480" stroke="#222" stroke-width="2"/>
+<rect x="120" y="280" width="140" height="200" fill="#8A8F98"/>
+<text x="190" y="268" font-size="26" font-weight="bold" text-anchor="middle" fill="#222">1,000원</text>
+<rect x="330" y="240" width="140" height="240" fill="#8A8F98"/>
+<text x="400" y="228" font-size="26" font-weight="bold" text-anchor="middle" fill="#222">1,200원</text>
+<text x="400" y="190" font-size="24" text-anchor="middle" fill="#222">(+20%)</text>
+<rect x="540" y="180" width="140" height="300" fill="#1F5FA8"/>
+<text x="610" y="168" font-size="26" font-weight="bold" text-anchor="middle" fill="#1F5FA8">1,500원</text>
+<rect x="750" y="260" width="140" height="220" fill="url(#h)" stroke="#E07B00" stroke-width="4"/>
+<text x="820" y="248" font-size="26" font-weight="bold" text-anchor="middle" fill="#E07B00">1,100원</text>
+<g font-size="24" text-anchor="middle" fill="#222">
+<text x="190" y="515">작년 실적</text>
+<text x="400" y="515">올해 실적</text>
+<text x="610" y="515">내년 예상</text><text x="610" y="545">(발표 전)</text>
+<text x="820" y="515">내년 예상</text><text x="820" y="545">(발표 후)</text>
+</g>
+<text x="610" y="600" font-size="24" text-anchor="middle" fill="#1F5FA8">주가 15,000원 = 10 × 1,500</text>
+<text x="820" y="635" font-size="24" text-anchor="middle" fill="#E07B00">주가 11,000원 = 10 × 1,100</text>
+<text x="80" y="600" font-size="24" fill="#222">회색 = 이미 나온 실적</text>
+<text x="80" y="635" font-size="24" fill="#222">파랑·빗금 = 예상치</text>
+</svg>

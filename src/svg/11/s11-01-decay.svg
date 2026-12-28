@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="40" y="40" font-size="26" font-weight="bold" fill="#222">ROIC가 자본비용으로 끌려 내려가는 속도 (모형)</text>
+<line x1="120" y1="460" x2="900" y2="460" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="80" x2="120" y2="460" stroke="#444" stroke-width="2"/>
+<g font-size="24" fill="#333" text-anchor="end">
+<text x="108" y="109">25%</text>
+<text x="108" y="214">20%</text>
+<text x="108" y="320">15%</text>
+<text x="108" y="425">10%</text>
+</g>
+<g stroke="#DDD" stroke-width="1">
+<line x1="120" y1="101" x2="900" y2="101"/>
+<line x1="120" y1="207" x2="900" y2="207"/>
+<line x1="120" y1="312" x2="900" y2="312"/>
+</g>
+<line x1="120" y1="418" x2="900" y2="418" stroke="#8A8F98" stroke-width="3" stroke-dasharray="3,5"/>
+<g font-size="24" fill="#333" text-anchor="middle">
+<text x="120" y="492">0</text><text x="198" y="492">1</text><text x="276" y="492">2</text><text x="354" y="492">3</text><text x="432" y="492">4</text><text x="510" y="492">5</text><text x="588" y="492">6</text><text x="666" y="492">7</text><text x="744" y="492">8</text><text x="822" y="492">9</text><text x="900" y="492">10</text>
+<text x="510" y="535">해 (년)</text>
+</g>
+<polyline fill="none" stroke="#1F5FA8" stroke-width="5" points="120,101 198,133 276,161 354,187 432,210 510,231 588,250 666,266 744,281 822,295 900,307"/>
+<g fill="#1F5FA8"><circle cx="120" cy="101" r="6"/><circle cx="510" cy="231" r="6"/><circle cx="900" cy="307" r="6"/></g>
+<polyline fill="none" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8" points="120,101 198,259 276,339 354,378 432,398 510,408 588,413 666,415 744,417 822,417 900,418"/>
+<g fill="#E07B00"><rect x="192" y="253" width="12" height="12"/><rect x="270" y="333" width="12" height="12"/><rect x="504" y="402" width="12" height="12"/></g>
+<line x1="560" y1="90" x2="610" y2="90" stroke="#1F5FA8" stroke-width="5"/>
+<text x="620" y="98" font-size="24" fill="#1F5FA8">해자 있음 (격차 90%씩 남음)</text>
+<line x1="560" y1="140" x2="610" y2="140" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<text x="620" y="148" font-size="24" fill="#B35F00">해자 없음 (격차 50%씩 남음)</text>
+<line x1="560" y1="190" x2="610" y2="190" stroke="#8A8F98" stroke-width="3" stroke-dasharray="3,5"/>
+<text x="620" y="198" font-size="24" fill="#555">자본비용 10%</text>
+</svg>

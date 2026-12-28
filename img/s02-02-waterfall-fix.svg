@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<defs><pattern id="h" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="#D9DBDF"/><line x1="0" y1="0" x2="0" y2="16" stroke="#8A8F98" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="640" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">회사를 팔면 누가 먼저 받나 (빚 60억 원, 주식 100만 주)</text>
+<rect x="250" y="70" width="34" height="26" fill="url(#h)" stroke="#555"/><text x="294" y="92" font-size="24" fill="#222">채권자 (먼저)</text>
+<rect x="520" y="70" width="34" height="26" fill="#1F5FA8"/><text x="564" y="92" font-size="24" fill="#222">주주 (남은 것)</text>
+<line x1="100" y1="360" x2="960" y2="360" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,8"/>
+<text x="390" y="318" font-size="24" text-anchor="middle" fill="#E07B00">빚</text><text x="390" y="348" font-size="24" text-anchor="middle" fill="#E07B00">60억</text>
+<rect x="150" y="386.7" width="180" height="133.3" fill="url(#h)" stroke="#555" stroke-width="2"/>
+<rect x="150" y="360" width="180" height="26.7" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,5"/>
+<text x="240" y="330" font-size="24" text-anchor="middle" fill="#222">못 받은 10억</text>
+<text x="240" y="462" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">50억</text>
+<rect x="450" y="360" width="180" height="160" fill="url(#h)" stroke="#555" stroke-width="2"/>
+<text x="540" y="450" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">60억</text>
+<rect x="450" y="253.3" width="180" height="106.7" fill="#1F5FA8"/>
+<text x="540" y="316" font-size="26" text-anchor="middle" fill="#FFFFFF" font-weight="bold">40억</text>
+<rect x="750" y="360" width="180" height="160" fill="url(#h)" stroke="#555" stroke-width="2"/>
+<text x="840" y="450" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">60억</text>
+<rect x="750" y="120" width="180" height="240" fill="#1F5FA8"/>
+<text x="840" y="250" font-size="26" text-anchor="middle" fill="#FFFFFF" font-weight="bold">90억</text>
+<line x1="100" y1="520" x2="960" y2="520" stroke="#555" stroke-width="2"/>
+<text x="240" y="560" font-size="24" text-anchor="middle" fill="#222">판 값 50억</text>
+<text x="540" y="560" font-size="24" text-anchor="middle" fill="#222">판 값 100억</text>
+<text x="840" y="560" font-size="24" text-anchor="middle" fill="#222">판 값 150억</text>
+<text x="240" y="600" font-size="26" text-anchor="middle" fill="#1F5FA8" font-weight="bold">1주 0원</text>
+<text x="540" y="600" font-size="26" text-anchor="middle" fill="#1F5FA8" font-weight="bold">1주 4,000원</text>
+<text x="840" y="600" font-size="26" text-anchor="middle" fill="#1F5FA8" font-weight="bold">1주 9,000원</text>
+</svg>

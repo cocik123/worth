@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="6"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" font-weight="bold" text-anchor="middle" fill="#222">같은 사업, 다른 자본 구조 — ROE와 ROIC (%)</text>
+<rect x="250" y="80" width="28" height="28" fill="#1F5FA8"/>
+<text x="290" y="103" font-size="24" fill="#222">한빛전자 (빚 60억, 자본 40억)</text>
+<rect x="250" y="120" width="28" height="28" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="290" y="143" font-size="24" fill="#222">샛별전자 (빚 0, 자본 100억)</text>
+<g stroke="#DDDDDD" stroke-width="1"><line x1="150" y1="426.7" x2="880" y2="426.7"/><line x1="150" y1="313.3" x2="880" y2="313.3"/><line x1="150" y1="200" x2="880" y2="200"/></g>
+<line x1="150" y1="540" x2="880" y2="540" stroke="#555" stroke-width="2"/>
+<g font-size="24" fill="#555" text-anchor="end"><text x="140" y="548">0</text><text x="140" y="435">10</text><text x="140" y="321">20</text><text x="140" y="208">30</text></g>
+<rect x="210" y="256.7" width="110" height="283.3" fill="#1F5FA8"/>
+<rect x="340" y="399.5" width="110" height="140.5" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="580" y="383.6" width="110" height="156.4" fill="#1F5FA8"/>
+<rect x="710" y="383.6" width="110" height="156.4" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<g font-size="26" font-weight="bold" fill="#222" text-anchor="middle"><text x="265" y="245">25.0</text><text x="395" y="388">12.4</text><text x="635" y="372">13.8</text><text x="765" y="372">13.8</text></g>
+<text x="700" y="290" font-size="24" fill="#555" text-anchor="middle">사업이 같으면 ROIC도 같아요</text>
+<g font-size="24" fill="#222" text-anchor="middle"><text x="330" y="580">ROE (순이익 ÷ 자본)</text><text x="715" y="580">ROIC (세후영업이익 ÷ 투하자본)</text></g>
+</svg>
