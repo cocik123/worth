@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" font-family="sans-serif">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="610" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="26" font-weight="bold" fill="#222">한빛전자 EV/EBITDA = 150.3 ÷ 21.5 = 6.99</text>
+<text x="40" y="92" font-size="24" font-weight="bold" fill="#444">분자: EV (1억 원 = 4칸)</text>
+<text x="40" y="137" font-size="24" fill="#222">시가총액</text>
+<rect x="260" y="110" width="401" height="36" fill="#1F5FA8"/>
+<text x="671" y="137" font-size="24" fill="#222">100.3억</text>
+<text x="40" y="187" font-size="24" fill="#222">+ 빚</text>
+<rect x="260" y="160" width="240" height="36" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="510" y="187" font-size="24" fill="#222">60억</text>
+<text x="40" y="237" font-size="24" fill="#222">− 현금</text>
+<rect x="260" y="210" width="40" height="36" fill="#8A8F98"/>
+<text x="310" y="237" font-size="24" fill="#222">10억</text>
+<text x="40" y="287" font-size="24" font-weight="bold" fill="#222">= EV</text>
+<rect x="260" y="260" width="601" height="36" fill="#1F5FA8" fill-opacity="0.55" stroke="#1F5FA8" stroke-width="2"/>
+<text x="871" y="287" font-size="24" font-weight="bold" fill="#222">150.3억</text>
+<text x="40" y="352" font-size="24" font-weight="bold" fill="#444">분모: EBITDA (1억 원 = 20칸)</text>
+<text x="40" y="397" font-size="24" fill="#222">영업이익</text>
+<rect x="260" y="370" width="310" height="36" fill="#1F5FA8"/>
+<text x="580" y="397" font-size="24" fill="#222">15.5억</text>
+<text x="40" y="447" font-size="24" fill="#222">+ 감가상각비</text>
+<rect x="260" y="420" width="120" height="36" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="390" y="447" font-size="24" fill="#222">6억</text>
+<text x="40" y="497" font-size="24" font-weight="bold" fill="#222">= EBITDA</text>
+<rect x="260" y="470" width="430" height="36" fill="#1F5FA8" fill-opacity="0.55" stroke="#1F5FA8" stroke-width="2"/>
+<text x="700" y="497" font-size="24" font-weight="bold" fill="#222">21.5억</text>
+<text x="40" y="565" font-size="24" fill="#444">빚을 가진 사람 몫까지 산 값 ÷ 이자·세금·감가상각을 빼기 전의 벌이</text>
+</svg>

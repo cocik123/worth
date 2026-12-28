@@ -4,7 +4,7 @@
 
 이 책은 원리와 분석 방법을 다뤄요. 어느 지역이나 단지를 사거나 팔라고 권하지 않아요. 금리·대출·세금 제도는 자주 바뀌므로 강마다 기준 날짜를 적어요.
 
-## 커리큘럼 (30강)
+## 커리큘럼 (55강)
 
 | 강 | 주제 | 핵심 질문 |
 | --- | --- | --- |
@@ -44,6 +44,36 @@
 | 28 | [일본의 거품](https://app.notion.com/p/443f7fd0e09b81f1ab3ceb446c2dc272) | 일본의 땅값은 왜 오래 회복하지 못했나? |
 | 29 | [상가·오피스텔·토지](https://app.notion.com/p/443f7fd0e09b8160a1b4e359fe9e5aa0) | 아파트와 무엇이 다른가? |
 | 30 | [나만의 시장 점검표](https://app.notion.com/p/443f7fd0e09b81c38596e2cd42415ac7) | 여섯 가지를 직접 재서 판단할 수 있나? |
+|  | <b>7부 · 그 집의 값을 매긴다</b> |  |
+| 31 | [시세 직접 매기기](https://app.notion.com/p/444f7fd0e09b810086ecff67084f24ab) | 이 집의 알맞은 값은 얼마인가? |
+| 32 | [층·향·평면](https://app.notion.com/p/444f7fd0e09b8124bbd4d4b0c45ba342) | 같은 단지에서 왜 값이 다른가? |
+| 33 | [단지의 크기와 잘 팔리는 집](https://app.notion.com/p/444f7fd0e09b811abc81cfab026566a0) | 빨리 팔 수 있다는 것도 값인가? |
+| 34 | [관리비와 장기수선](https://app.notion.com/p/444f7fd0e09b817bb945e77be95a2f98) | 매달 나가는 돈도 집값에 들어 있나? |
+| 35 | [고치기](https://app.notion.com/p/444f7fd0e09b81f6b1e8e07476c93fa1) | 수리비는 얼마나 돌아오나? |
+|  | <b>8부 · 사고파는 기술</b> |  |
+| 36 | [집 보는 법과 하자](https://app.notion.com/p/444f7fd0e09b8138bddece93bcd3243b) | 벽의 얼룩은 무엇을 말하나? |
+| 37 | [등기부 읽기](https://app.notion.com/p/444f7fd0e09b8155957ed385b45b0ef9) | 이 집에 다른 사람의 권리가 있나? |
+| 38 | [협상](https://app.notion.com/p/444f7fd0e09b8129b4b5ce5471260b58) | 부르는 값과 팔리는 값 사이에는 무엇이 있나? |
+| 39 | [계약서와 계약금](https://app.notion.com/p/444f7fd0e09b810ba656e0a5853bd6d9) | 돈을 보낸 뒤에도 되돌릴 수 있나? |
+| 40 | [갈아타기](https://app.notion.com/p/444f7fd0e09b8189a48ec80121cb158b) | 팔고 살까, 사고 팔까? |
+|  | <b>9부 · 다른 길과 다른 돈</b> |  |
+| 41 | [경매](https://app.notion.com/p/444f7fd0e09b8147a922e2b6706fc608) | 법원에서 사면 정말 싼가? |
+| 42 | [빌라와 단독주택](https://app.notion.com/p/444f7fd0e09b81e39a8df6ba46d3fb01) | 아파트와 무엇이 다른가? |
+| 43 | [분양권과 입주권](https://app.notion.com/p/444f7fd0e09b81b38f49cae1cc25a9d0) | 아직 없는 집을 사면 얼마를 내나? |
+| 44 | [사기와 빌리기](https://app.notion.com/p/444f7fd0e09b8191b328d3e76ceeac15) | 집값이 얼마나 올라야 본전인가? |
+| 45 | [부모의 도움과 공동명의](https://app.notion.com/p/444f7fd0e09b8195922efcdf56bd1f68) | 받은 돈과 빌린 돈은 무엇이 다른가? |
+|  | <b>10부 · 오래 가지고 가기</b> |  |
+| 46 | [대출 갚는 전략](https://app.notion.com/p/444f7fd0e09b8155991ef840ab791b3c) | 여윳돈이 생기면 빚부터 갚을까? |
+| 47 | [집과 주식](https://app.notion.com/p/444f7fd0e09b81f491fdd779cff2a5c1) | 20년 뒤 무엇이 더 벌었나? |
+| 48 | [노후와 주택연금](https://app.notion.com/p/444f7fd0e09b8179a027df4bfec4370a) | 집을 가진 채 생활비를 만들 수 있나? |
+| 49 | [침수·지진·지하](https://app.notion.com/p/444f7fd0e09b81d99e39d9458b332358) | 드문 위험은 값에 들어 있나? |
+| 50 | [종합 실습](https://app.notion.com/p/444f7fd0e09b810c80e6d0187fc2c687) | 집 세 채를 처음부터 끝까지 비교하면? |
+|  | <b>11부 · 아파트를 호수까지 고른다</b> |  |
+| 51 | [1층·필로티·탑층](https://app.notion.com/p/444f7fd0e09b8155a345f7be7305f818) | 층마다 무엇을 얻고 무엇을 잃나? |
+| 52 | [끝집과 가운데집](https://app.notion.com/p/444f7fd0e09b81649898e4f28b4550bc) | 같은 층의 1호와 2호는 무엇이 다른가? |
+| 53 | [동의 자리](https://app.notion.com/p/444f7fd0e09b811b9d01f168451de7f8) | 같은 단지에서 왜 어떤 동을 먼저 찾나? |
+| 54 | [구조와 평면](https://app.notion.com/p/444f7fd0e09b811aa3c2edd99e0627d1) | 벽과 바닥은 소리를 어떻게 나르나? |
+| 55 | [주차·승강기·난방과 동·호수 비교](https://app.notion.com/p/444f7fd0e09b81328af7edee692d8552) | 세 집 가운데 어느 값이 맞나? |
 
 ## 내 기록
 

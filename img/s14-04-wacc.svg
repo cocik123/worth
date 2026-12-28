@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" font-family="sans-serif">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="540" fill="#FFFFFF"/>
+<text x="40" y="42" font-size="26" font-weight="bold" fill="#222">할인율 WACC 만들기 (한빛전자, 연습용 숫자)</text>
+<text x="436" y="205" font-size="24" text-anchor="middle" fill="#1F5FA8">주주 60% × 14% = 8.4%p</text>
+<text x="970" y="160" font-size="24" text-anchor="end" fill="#A35A00">빚 40% × 4% = 1.6%p</text>
+<line x1="836" y1="168" x2="836" y2="226" stroke="#A35A00" stroke-width="2"/>
+<rect x="100" y="230" width="672" height="90" fill="#1F5FA8"/>
+<rect x="772" y="230" width="128" height="90" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="100" y="355" font-size="24" text-anchor="middle" fill="#444">0%</text>
+<text x="772" y="355" font-size="24" text-anchor="middle" fill="#444">8.4%</text>
+<text x="900" y="355" font-size="24" text-anchor="middle" fill="#444">10%</text>
+<text x="500" y="405" font-size="26" font-weight="bold" text-anchor="middle" fill="#222">WACC = 8.4% + 1.6% = 10%</text>
+<text x="40" y="460" font-size="24" fill="#333">빚의 세후 비용: 5% × (1 − 세율 20%) = 4% (이자는 세금을 줄여 줘요)</text>
+<text x="40" y="505" font-size="24" fill="#333">주주의 요구 수익률 14%: 빚보다 나중에 받으니 더 높아요 (연습용)</text>
+</svg>

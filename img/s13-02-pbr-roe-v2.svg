@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">할인율 10%, 성장 없음일 때 PBR = ROE ÷ 10% (모형)</text>
+<line x1="120" y1="460" x2="940" y2="460" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="460" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="350" x2="940" y2="350" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8,6"/>
+<line x1="120" y1="460" x2="920" y2="130" stroke="#1F5FA8" stroke-width="4"/>
+<circle cx="386.7" cy="350" r="9" fill="#FFFFFF" stroke="#8A8F98" stroke-width="3"/>
+<circle cx="786.7" cy="185" r="11" fill="#1F5FA8"/>
+<text x="380" y="170" font-size="24" fill="#1F5FA8">한빛전자 ROE 25% → PBR 2.5</text>
+<rect x="439.7" y="312.6" width="22" height="22" fill="#E07B00"/>
+<text x="130" y="270" font-size="24" fill="#E07B00">샛별전자 ROE 12.4% → 1.24</text>
+<polygon points="333.3,360 345.3,382 321.3,382" fill="#8A8F98"/>
+<text x="350" y="420" font-size="24" fill="#444">ROE 8% → 0.8 (PBR 1 아래)</text>
+<text x="95" y="358" font-size="24" fill="#444" text-anchor="end">1</text>
+<text x="95" y="248" font-size="24" fill="#444" text-anchor="end">2</text>
+<text x="95" y="138" font-size="24" fill="#444" text-anchor="end">3</text>
+<text x="120" y="492" font-size="24" fill="#444" text-anchor="middle">0%</text>
+<text x="386.7" y="492" font-size="24" fill="#444" text-anchor="middle">10%</text>
+<text x="653.3" y="492" font-size="24" fill="#444" text-anchor="middle">20%</text>
+<text x="920" y="492" font-size="24" fill="#444" text-anchor="middle">30%</text>
+<text x="40" y="540" font-size="24" fill="#444">가로: ROE · 세로: PBR · 회색 점선: PBR 1 · 빈 동그라미: ROE 10%</text>
+</svg>

@@ -6,11 +6,13 @@ const SPRINT=at('../../Gmail/SundaySprint'),RE=P.join(SPRINT,'runs/interactive/r
 const two=n=>String(n).padStart(2,'0'),hex=u=>(u.match(/[0-9a-f]{32}/)||[])[0];
 const stop=m=>{console.error('멈춤: '+m);process.exit(1)};
 
-// 0. 주식 7강부터는 그림을 PC에 두지 않고 노션에 바로 올린다. 그 강을 만든 세션 기록에 남은 SVG를 src/svg/NN에 꺼내 둔다
-const svgDir=(nn,d)=>{const own=P.join(d,'svg'),keep=at('src/svg',nn);if(fs.existsSync(own))return own;if(fs.existsSync(keep))return keep;
- const root=P.join(require('os').homedir(),'.claude/projects'),id=JSON.parse(rd(P.join(d,'_result.json'))).session_id,log=fs.readdirSync(root).map(p=>P.join(root,p,id+'.jsonl')).find(f=>fs.existsSync(f));
- if(!log)stop(`주식 ${nn}강 그림 원본이 없음`);const got={};
- for(const l of rd(log).split('\n')){let j;try{j=JSON.parse(l)}catch{continue}
+// 0. 주식 7강부터는 그림을 PC에 두지 않고 노션에 바로 올린다. 그 강을 만든 세션 기록에 남은 SVG를 src/svg/NN에 꺼내 둔다.
+// 도중에 끊겨 세션 여러 개로 만든 강도 있어서, 같은 폴더의 기록을 오래된 것부터 모두 읽는다.
+// 원고 폴더의 svg에는 옛 초안이 같은 이름으로 섞여 있을 수 있어서(7강) 꺼내 둔 것을 먼저 쓴다
+const svgDir=(nn,d)=>{const own=P.join(d,'svg'),keep=at('src/svg',nn);if(fs.existsSync(keep))return keep;if(fs.existsSync(own))return own;
+ const root=P.join(require('os').homedir(),'.claude/projects'),id=JSON.parse(rd(P.join(d,'_result.json'))).session_id,dir=fs.readdirSync(root).map(p=>P.join(root,p)).find(p=>fs.existsSync(P.join(p,id+'.jsonl')));
+ if(!dir)stop(`주식 ${nn}강 그림 원본이 없음`);const got={},logs=fs.readdirSync(dir).filter(n=>n.endsWith('.jsonl')).map(n=>P.join(dir,n)).sort((a,b)=>fs.statSync(a).mtimeMs-fs.statSync(b).mtimeMs);
+ for(const l of logs.flatMap(f=>rd(f).split('\n'))){let j;try{j=JSON.parse(l)}catch{continue}
   for(const c of Array.isArray(j.message?.content)?j.message.content:[])if(c.type=='tool_use'&&/create-attachment$/.test(c.name)&&/^[\w.-]+\.svg$/.test(c.input?.filename||'')&&c.input.content)got[c.input.filename]=c.input.content}
  if(!Object.keys(got).length)stop(`주식 ${nn}강 기록에 그림이 없음`);
  fs.mkdirSync(keep,{recursive:true});for(const n in got)fs.writeFileSync(P.join(keep,n),got[n]);return keep};

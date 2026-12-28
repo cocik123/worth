@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" font-family="sans-serif">
+<defs>
+<pattern id="hb" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#D6E2F2"/><line x1="0" y1="0" x2="0" y2="10" stroke="#1F5FA8" stroke-width="4"/></pattern>
+<pattern id="ho" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="10" height="10" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="4"/></pattern>
+</defs>
+<rect width="1000" height="630" fill="#FFFFFF"/>
+<text x="40" y="42" font-size="26" font-weight="bold" fill="#222">한빛전자 DCF 결과 (모형, 억 원)</text>
+<text x="110" y="100" font-size="24" fill="#1F5FA8">잔존가치 비중 77%</text>
+<line x1="100" y1="540" x2="970" y2="540" stroke="#555" stroke-width="2"/>
+<rect x="118" y="452.8" width="110" height="87.2" fill="#1F5FA8"/>
+<rect x="264" y="152.3" width="110" height="300.5" fill="url(#hb)" stroke="#1F5FA8" stroke-width="2"/>
+<rect x="410" y="152.3" width="110" height="387.7" fill="#8A8F98"/>
+<rect x="556" y="152.3" width="110" height="160" fill="url(#ho)" stroke="#E07B00" stroke-width="2"/>
+<rect x="702" y="285.6" width="110" height="26.7" fill="#1F5FA8"/>
+<rect x="848" y="285.6" width="110" height="254.4" fill="#8A8F98"/>
+<line x1="228" y1="452.8" x2="264" y2="452.8" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="374" y1="152.3" x2="410" y2="152.3" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="520" y1="152.3" x2="556" y2="152.3" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="666" y1="312.3" x2="702" y2="312.3" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="812" y1="285.6" x2="848" y2="285.6" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="173" y="442" font-size="24" text-anchor="middle" fill="#222">32.7</text>
+<text x="319" y="142" font-size="24" text-anchor="middle" fill="#222">112.7</text>
+<text x="465" y="142" font-size="24" text-anchor="middle" fill="#222">145.4</text>
+<text x="611" y="342" font-size="24" text-anchor="middle" fill="#A35A00">−60</text>
+<text x="757" y="275" font-size="24" text-anchor="middle" fill="#222">+10</text>
+<text x="903" y="275" font-size="24" text-anchor="middle" fill="#222">95.4</text>
+<text x="173" y="575" font-size="24" text-anchor="middle" fill="#333">5년 FCFF</text>
+<text x="173" y="605" font-size="24" text-anchor="middle" fill="#333">현재가치</text>
+<text x="319" y="575" font-size="24" text-anchor="middle" fill="#333">잔존가치</text>
+<text x="319" y="605" font-size="24" text-anchor="middle" fill="#333">현재가치</text>
+<text x="465" y="575" font-size="24" text-anchor="middle" fill="#333">기업가치</text>
+<text x="465" y="605" font-size="24" text-anchor="middle" fill="#333">(EV)</text>
+<text x="611" y="575" font-size="24" text-anchor="middle" fill="#333">빚</text>
+<text x="611" y="605" font-size="24" text-anchor="middle" fill="#333">빼기</text>
+<text x="757" y="575" font-size="24" text-anchor="middle" fill="#333">현금</text>
+<text x="757" y="605" font-size="24" text-anchor="middle" fill="#333">더하기</text>
+<text x="903" y="575" font-size="24" text-anchor="middle" fill="#333">주주 몫</text>
+<text x="903" y="605" font-size="24" text-anchor="middle" fill="#333">9,541원/주</text>
+</svg>
