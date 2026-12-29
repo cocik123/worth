@@ -41,7 +41,8 @@ const match=x=>{const all=fs.readdirSync(x.svg).filter(n=>n.endsWith('.svg')),fs
  return o};
 const pics=new Set();
 const pic=(x,url,i)=>{let f;const n=(url.match(/[?&]name=([\w.-]+)/)||[])[1];
- if(n)f=P.join(n.startsWith('re')?RE:P.join(ST,'img'),n);
+ if(n&&x.svg&&fs.existsSync(P.join(x.svg,n)))f=P.join(x.svg,n);
+ else if(n)f=P.join(n.startsWith('re')?RE:P.join(ST,'img'),n);
  else if(x.su=='r')f=P.join(RE,up[url]||(x.no==2&&R2[i])||stop(`${x.id} 그림 ${i+1}의 원본을 모름`));
  else f=P.join(x.svg,(x.pair??=match(x))[url]||stop(`${x.id} 그림 ${i+1}의 짝을 찾지 못함`));
  if(!fs.existsSync(f))stop('파일 없음 '+f);const name=P.basename(f);fs.copyFileSync(f,at('img',name));pics.add(name);return name};
@@ -60,21 +61,36 @@ const TRUE={'맞은 때':'원리대로 된 때','맞지 않은 때':'원리와 �
 const lead=s=>{const m=s.match(/^<b>([^<]{2,45})<\/b>(?:\s+(.*))?$/);if(!m||!m[2]&&/=|\?$/.test(m[1]))return;const t=m[1];
  if(!/^(\d+\.|[①-⑩]|첫째|둘째|셋째|맞은 때|맞지 않은 때)/.test(t)&&/[요다까]\s*[.?!]$/.test(t)||m[2]&&/^[^\s(「"]/.test(m[2])==false&&!/^[("「]/.test(m[2]))return;
  return[t.replace(/^(맞은 때|맞지 않은 때)/,w=>TRUE[w]).replace(/\.$/,''),m[2]||'']};
-const inl=t=>esc(t).replace(/&lt;mention-page url=&quot;(.*?)&quot; ?\/&gt;/g,(_,u)=>link(src.find(x=>x.id==byUrl[hex(u)])?.ti||'노션 페이지',u)).replace(/&lt;mention url=&quot;(.*?)&quot;&gt;(.*?)&lt;\/mention&gt;/g,(_,u,s)=>link(s,u)).replace(/&lt;(\/?[bi])&gt;/g,'<$1>').replace(/&lt;br ?\/?&gt;/g,'<br>')
+const inl=t=>esc(t).replace(/&lt;mention-page url=&quot;([^&]*)&quot;&gt;(.*?)&lt;\/mention-page&gt;/g,(_,u,s)=>link(s,u)).replace(/&lt;mention-page url=&quot;(.*?)&quot; ?\/&gt;/g,(_,u)=>link(src.find(x=>x.id==byUrl[hex(u)])?.ti||'노션 페이지',u)).replace(/&lt;mention url=&quot;(.*?)&quot;&gt;(.*?)&lt;\/mention&gt;/g,(_,u,s)=>link(s,u)).replace(/&lt;(\/?[bi])&gt;/g,'<$1>').replace(/&lt;br ?\/?&gt;/g,'<br>')
  .replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()]*\))+)\)/g,(_,s,u)=>link(s,u)).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\\([~*_$\[\]<>|\\])/g,'$1');
 const tidy=t=>t.replace(/<table-of-contents ?\/>/g,'').replace(/^\t+/gm,'')
+ .replace(/^\[그림 (s\d\d-[\w-]+\.svg): (.*)\]$/gm,'![$2]($1)') // 그림 자리를 글로만 적어 둔 원고(주식 20·22강)
+ .replace(/^!\[(그림 \d+)(?: \(s\d\d-[\w-]+\.svg\): |: s\d\d-[\w-]+\.svg — )/gm,'![$1. ') // 설명에 섞인 파일 이름(21·35강)
  .replace(/<image source="([^"]+)">\n([\s\S]*?)\n<\/image>/g,(_,u,c)=>`![${c.replace(/\n/g,' ')}](${u})`)
  .replace(/^- (질문 .*)\n  - (.*)$/gm,'<toggle>\n$1\n\n$2\n</toggle>')
  .replace(/(?:^>.*\n?)+/gm,b=>{const s=b.replace(/^> ?/gm,'').trim(),m=s.match(/^(🎯|📜|🔁|💬|⚠️|🔄)\s*/u);return`<callout icon="${m?m[1]:''}">\n${s.slice(m?m[0].length:0)}\n</callout>\n`});
+// 주식 원고는 한 문단이 길게는 900자가 넘는다. 폰에서 숨 쉴 곳이 생기게 문장 끝에서만 나눈다. 괄호나 굵은 글씨 안에서는 나누지 않는다
+const TURN=/^(<b>|\*\*)?(그런데|그래서|그러면|하지만|반대로|거꾸로|다만|첫째|둘째|셋째|넷째|이제|예를 들어|대신|한편|또 |정리하면|마지막으로|이번에는)/;
+const plain=s=>s.replace(/<[^>]*>|\*\*|\]\([^)]*\)/g,'');
+const even=s=>{const c=e=>(s.match(e)||[]).length;return c(/\(/g)==c(/\)/g)&&c(/「/g)==c(/」/g)&&c(/“/g)==c(/”/g)&&c(/"/g)%2==0&&c(/\*\*/g)%2==0&&c(/<b>/g)==c(/<\/b>/g)&&c(/<i>/g)==c(/<\/i>/g)};
+const split=s=>{if(plain(s).length<=230)return[s];const out=[];let cur='';const a=s.split(/(?<=[요다]\.|요\?|요\.\))\s+/);
+ a.forEach((t,i)=>{const n=plain(cur).length,left=plain(a.slice(i).join(' ')).length;if(cur&&even(cur)&&left>50&&(n>=170||n>=90&&TURN.test(t))){out.push(cur);cur=t}else cur+=(cur?' ':'')+t});
+ out.push(cur);return out};
+// 주식 원고에서 "왜 …일까요?"처럼 굵게 시작하는 문단은 소제목과 본문으로 나눈다
+const ask=s=>{const m=s.match(/^(?:<b>([^<]{4,70}[.?])<\/b>|\*\*([^*]{4,70}[.?])\*\*)\s+(.{40,})$/);return m&&[(m[1]||m[2]).replace(/\.$/,''),m[3]]};
+const dots=(s,f)=>{const a=s.split(/<br ?\/?>/);if(a.filter(t=>/^\s*· /.test(t)).length<2)return;let h='',li=[];const end=()=>{if(li.length)h+=`<ul>${li.map(t=>`<li>${f(t)}</li>`).join('')}</ul>`;li=[]};
+ for(const t of a){if(/^\s*· /.test(t))li.push(t.replace(/^\s*· /,''));else{end();if(t.trim())h+=`<p>${f(t.trim())}</p>`}}end();return h};
 const blocks=(x,t,n)=>{const L=t.split('\n'),out=[];let i=0;const until=e=>{const a=[];i++;while(i<L.length&&L[i].trim()!=e)a.push(L[i++]);i++;return a.join('\n')};
  while(i<L.length){const l=L[i],s=l.trim();let m;
   if(!s||s=='---'){i++;continue}
   if(s=='<toggle>'){const b=until('</toggle>').trim(),k=b.search(/\n|<br ?\/?>/);out.push(`<details><summary>${inl((k<0?b:b.slice(0,k)).replace(x.su=='r'?/^질문 \d+ · /:'',''))}</summary>${k<0?'':blocks(x,b.slice(k).replace(/^(\n|<br ?\/?>)/,''),n)}</details>`);continue}
   if(x.su=='r'&&s.startsWith('<callout icon="📜"')){const t=until('</callout>').trim().replace(/^<b>법으로 보면[^\n]*\n*/,'');out.push(`<details class="law"><summary>법으로 보면</summary>${blocks({...x,box:1},t,n)}</details>`);continue}
+  if(x.su=='s'&&s.startsWith('<callout icon="📜"')){let t=until('</callout>').trim();const m=t.match(/^(?:<b>([^<]+)<\/b>|\*\*([^*]+)\*\*)\s*(?:<br ?\/?>|\n|$)/);if(m)t=t.slice(m[0].length);
+   out.push(`<details class="law"><summary>${inl(m?(m[1]||m[2]).replace(/ — \d+단계 \((.*)\)$/,': $1').replace(/ — [\d·]+단계$/,''):'법과 규정으로 보면')}</summary>${blocks({...x,box:1},t,n)}</details>`);continue}
   if(m=s.match(/^<callout icon="(.*?)"/)){const c={'🎯':'key','📜':'law','🔁':'key'}[m[1]]||'';out.push(`<div class="box ${c}">${blocks({...x,box:1},until('</callout>'),n)}</div>`);continue}
   if(s.startsWith('```')){const b=until('```');out.push(`<pre>${esc(b)}</pre>`);continue}
   if(m=s.match(/^!\[(.*?)\]\((.*)\)$/)){const f=pic(x,m[2],n.i++);let cap='';let j=i+1;while(j<L.length&&!L[j].trim())j++;const c=(L[j]||'').trim().match(/^(?:<i>(.*)<\/i>|\*([^*].*)\*)$/);if(c){cap=c[1]||c[2];i=j}i++;
-   const r=x.su=='r',note=r?m[1].replace(/^직접 그린 그림\.? ?/,'').replace(/^(?!.*(자료|만든 예|가정|어림|이론|모의|추정|한도|세법|지방세법)).*$/,''):m[1];if(r)cap=cap.replace(/^이 그림에서 볼 것: /,'<b>볼 곳:</b> ');
+   const r=x.su=='r',note=r?m[1].replace(/^직접 그린 그림\.? ?/,'').replace(/^(?!.*(자료|만든 예|가정|어림|이론|모의|추정|한도|세법|지방세법)).*$/,''):cap?'':m[1];cap=cap.replace(/^이 그림에서 볼 것: /,'<b>볼 곳:</b> ');
    out.push(`<figure><button data-pic="${f}" aria-label="그림 크게 보기"><img src="img/${f}" alt="${inl(m[1])}" loading="lazy"></button><figcaption>${cap?inl(cap):''}${note?`<small>${inl(note)}</small>`:''}</figcaption></figure>`);continue}
   if(s[0]=='|'){const r=[];while(i<L.length&&L[i].trim()[0]=='|')r.push(L[i++].trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(c=>inl(c.trim())));
    const nc=r[0].length,mx=Math.max(...r.slice(2).flat().map(c=>c.replace(/<[^>]*>/g,'').length));
@@ -84,11 +100,17 @@ const blocks=(x,t,n)=>{const L=t.split('\n'),out=[];let i=0;const until=e=>{cons
   if(/^- \[[ x]\] /.test(s)){const a=[];while(i<L.length&&/^- \[[ x]\] /.test(L[i].trim()))a.push(L[i++].trim().slice(6));out.push(`<div class="todo">${a.map(c=>`<label><input type="checkbox" data-chk="${esc(c)}"><span>${inl(c)}</span></label>`).join('')}</div>`);continue}
   if(m=s.match(/^(-|\d+\.) /)){const ol=m[1]!='-',re=ol?/^\d+\. /:/^- /,a=[];while(i<L.length&&re.test(L[i].trim())&&!/^- \[[ x]\]/.test(L[i].trim()))a.push(L[i++].trim().replace(re,''));out.push(ol?`<ol start="${parseInt(m[1])}">${a.map(c=>`<li>${inl(c)}</li>`).join('')}</ol>`:`<ul>${a.map(c=>`<li>${inl(c)}</li>`).join('')}</ul>`);continue}
   if(x.su=='r'&&!x.box&&(m=lead(s))){out.push(`<h3>${inl(m[0])}</h3>${m[1]?`<p>${inl(m[1])}</p>`:''}`);i++;continue}
+  if(x.su=='s'){const d=dots(s,inl);if(d){out.push(d);i++;continue}
+   // 답과 문제의 ①②③은 한 줄에 붙어 있어도 하나씩 떼어 놓는다
+   if(/^① .* ② /s.test(s.replace(/<br ?\/?>/g,' '))){for(const p of s.split(/\s*<br ?\/?>\s*|\s+(?=[②-⑩] )/))if(p.trim())for(const t of split(p.trim()))out.push(`<p>${inl(t)}</p>`);i++;continue}
+   const a=!x.box&&ask(s);if(a)out.push(`<h3>${inl(a[0])}</h3>`);if(!/<br/.test(s)){for(const t of split(a?a[1]:s))out.push(`<p>${inl(t)}</p>`);i++;continue}}
   out.push(`<p>${inl(s)}</p>`);i++}
  return out.join('\n')};
 
 // 4. 한 강을 갈피로 나눈다. 한 화면에 한 단계만 보여 스크롤을 줄인다
 const lesson=x=>{let t=tidy(rd(x.f)).replace(/^# .*\n/,'').replace(/^(Notion|아이콘): .*\n/gm,''),wrote='',warn='';const n={i:0},sec=[],q=[],R=x.su=='r';
+ // 주식 원고의 첫 절 앞에는 노션 주소, 아이콘, 그림 목록 같은 메모만 있다
+ if(x.svg)t=t.replace(/^[\s\S]*?(?=^## )/m,'');
  // 부동산: 쓴 날은 출처 안으로 옮기고, 그 강에만 있는 주의만 핵심 끝에 남긴다. 화면 위 질문은 '한 줄 답'과 짝이 맞는 핵심 질문으로 바꾼다
  if(R){t=t.replace(/^기준 날짜: ([^.\n]*)\.? ?(.*)\n/m,(_,d,w)=>{wrote=d;warn=/^금리와 규제는/.test(w)?'':w;return''}).replace(/^<b>핵심 질문<\/b>: (.*)\n+/m,(_,a)=>{x.z=a.replace(/<[^>]*>/g,'').trim();return''});if(!wrote)console.log(x.id+': 쓴 날을 찾지 못함')}
  let end='',step=0;const add=(l,h,b)=>{const s=sec.find(s=>s[0]==l);if(s)s[2]+=(h?`<h2>${inl(h)}</h2>`:'')+b;else sec.push([l,h?inl(h):'',b])};
@@ -103,6 +125,7 @@ const lesson=x=>{let t=tidy(rd(x.f)).replace(/^# .*\n/,'').replace(/^(Notion|아
    const i=b.indexOf('<callout'),w=i<0?b:b.slice(0,i);add('핵심','',`<details><summary>처음 나오는 용어</summary>${blocks(x,w,n)}</details>`+(i<0?'':blocks(x,b.slice(i),n)))}
   else if(m=h.match(/^\d+단계 · (.*)/)||h.match(/^\d+\. (.*)/))add(String(++step),m[1],blocks(x,b,n));
   else if(/^실제 사례/.test(h))add('사례',h,blocks(x,b,n));
+  else if(/^이 방법이 안 통할 때/.test(h))add('한계',h,blocks(x,b,n));
   else if(/^집을 살 때/.test(h))add('쓰임',h,blocks(x,b,n));
   else if(/^직접 해 보기/.test(h))add('해 보기',h,blocks(x,b,n));
   else if(/^다시 한 번|^다른 (분야|페이지)와 연결/.test(h))end=(h[0]=='다'&&h[1]=='시'?blocks(x,b,n)+end:end+`<h2>${R?'함께 보면 좋은 강':h}</h2>`+blocks(x,b,n));
@@ -112,6 +135,8 @@ const lesson=x=>{let t=tidy(rd(x.f)).replace(/^# .*\n/,'').replace(/^(Notion|아
  return{id:x.id,su:x.su,no:x.no,ti:x.ti,z:x.z,u:x.u,g:x.part,s:sec,q}};
 fs.mkdirSync(at('img'),{recursive:true});
 const L=src.map(lesson);
+// 원본은 있는데 앱에 안 들어간 그림을 알린다. 원고의 그림 자리 모양이 바뀌면 조용히 빠지기 때문이다
+for(const x of src)if(x.svg)for(const f of fs.readdirSync(x.svg))if(f.endsWith('.svg')&&!pics.has(f)&&!['-fix','-v2'].some(e=>pics.has(f.replace('.svg',e+'.svg'))))console.log(`${x.id}: 안 쓴 그림 ${f}`);
 for(const f of fs.readdirSync(at('img')))if(!pics.has(f))fs.unlinkSync(at('img',f));
 fs.writeFileSync(at('data.js'),'// build.js가 만든 파일이다. 직접 고치지 않는다.\nconst L='+JSON.stringify(L).replace(/<\/script/gi,'<\\/script')+';\nconst TM='+JSON.stringify(TM.map(t=>[t[0],+t[1],t[2]]))+';\n');
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="30" y="50" font-size="26" font-weight="bold" fill="#222222">들킨 뒤 한빛전자 주가 = EPS × PER, 두 번 깎여요 (모형)</text>
+<text x="30" y="92" font-size="24" fill="#444444">보고된 주가에서 전체 −57.1%</text>
+<rect x="150" y="172" width="160" height="308" fill="#8A8F98"/>
+<rect x="420" y="260" width="160" height="220" fill="#1F5FA8"/>
+<rect x="690" y="348" width="160" height="132" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<line x1="80" y1="480" x2="940" y2="480" stroke="#8A8F98" stroke-width="2"/>
+<text x="230" y="162" font-size="24" text-anchor="middle" fill="#222222">14,000원</text>
+<text x="500" y="250" font-size="24" text-anchor="middle" fill="#222222">10,000원</text>
+<text x="770" y="338" font-size="24" text-anchor="middle" fill="#222222">6,000원</text>
+<text x="365" y="215" font-size="24" text-anchor="middle" font-weight="bold" fill="#222222">−28.6%</text>
+<text x="635" y="305" font-size="24" text-anchor="middle" font-weight="bold" fill="#222222">−40%</text>
+<text x="230" y="518" font-size="24" text-anchor="middle" fill="#222222">보고된 값</text>
+<text x="500" y="518" font-size="24" text-anchor="middle" fill="#222222">EPS 바로잡기</text>
+<text x="770" y="518" font-size="24" text-anchor="middle" fill="#222222">PER 신뢰 할인</text>
+<text x="230" y="554" font-size="24" text-anchor="middle" fill="#444444">1,400원 × 10</text>
+<text x="500" y="554" font-size="24" text-anchor="middle" fill="#444444">1,000원 × 10</text>
+<text x="770" y="554" font-size="24" text-anchor="middle" fill="#444444">1,000원 × 6</text>
+</svg>

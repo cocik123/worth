@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" font-family="sans-serif">
+<defs>
+<pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FCE8D0"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="590" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">같은 유가 20% 상승, 원인이 다르면 (누리항공 영업이익, 억 원, 모형)</text>
+<line x1="80" y1="400" x2="920" y2="400" stroke="#333" stroke-width="2"/>
+<rect x="150" y="260" width="140" height="140" fill="#8A8F98"/>
+<text x="220" y="248" font-size="24" text-anchor="middle" fill="#222">50</text>
+<rect x="430" y="400" width="140" height="28" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="500" y="458" font-size="24" text-anchor="middle" fill="#222">−10</text>
+<rect x="710" y="148" width="140" height="252" fill="#1F5FA8"/>
+<text x="780" y="136" font-size="24" text-anchor="middle" fill="#222">90</text>
+<text x="220" y="500" font-size="24" text-anchor="middle" fill="#222">기준</text>
+<text x="220" y="530" font-size="24" text-anchor="middle" fill="#444">유가·승객 그대로</text>
+<text x="500" y="500" font-size="24" text-anchor="middle" fill="#222">공급 충격</text>
+<text x="500" y="530" font-size="24" text-anchor="middle" fill="#444">유가 +20%</text>
+<text x="500" y="560" font-size="24" text-anchor="middle" fill="#444">승객 그대로</text>
+<text x="780" y="500" font-size="24" text-anchor="middle" fill="#222">수요 충격</text>
+<text x="780" y="530" font-size="24" text-anchor="middle" fill="#444">유가 +20%</text>
+<text x="780" y="560" font-size="24" text-anchor="middle" fill="#444">승객 매출 +10%</text>
+</svg>

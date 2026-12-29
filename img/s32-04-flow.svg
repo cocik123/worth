@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" font-family="sans-serif">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#444"/></marker></defs>
+<rect width="1000" height="680" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="28" font-weight="bold" fill="#222">'아는 것'에서 시작해 사기까지 — 조사의 다섯 걸음</text>
+<rect x="50" y="90" width="900" height="70" rx="10" fill="#F2F3F5" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="80" y="135" font-size="26" fill="#222"><tspan font-weight="bold">1 관찰</tspan> · 생활에서 늘어난 것을 본다</text>
+<rect x="50" y="200" width="900" height="70" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3"/>
+<text x="80" y="245" font-size="26" fill="#222"><tspan font-weight="bold">2 분류</tspan> · 여섯 종류 가운데 어디인가</text>
+<rect x="50" y="310" width="900" height="70" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3"/>
+<text x="80" y="355" font-size="26" fill="#222"><tspan font-weight="bold">3 숫자</tspan> · 그 종류에 맞는 숫자를 본다 (PER·성장률·빚·사이클)</text>
+<rect x="50" y="420" width="900" height="70" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3"/>
+<text x="80" y="465" font-size="26" fill="#222"><tspan font-weight="bold">4 이야기</tspan> · 왜 오를지 두세 문장으로 쓴다</text>
+<rect x="50" y="530" width="900" height="70" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3"/>
+<text x="80" y="575" font-size="26" fill="#222"><tspan font-weight="bold">5 점검</tspan> · 산 이유가 남았는지 때마다 다시 본다</text>
+<g stroke="#444" stroke-width="3" marker-end="url(#a)">
+<line x1="500" y1="160" x2="500" y2="192"/><line x1="500" y1="270" x2="500" y2="302"/><line x1="500" y1="380" x2="500" y2="412"/><line x1="500" y1="490" x2="500" y2="522"/>
+</g>
+<text x="40" y="650" font-size="24" fill="#444">회색 점선 칸에서 멈추면 '아는 것'만 있고 조사는 없어요</text>
+</svg>

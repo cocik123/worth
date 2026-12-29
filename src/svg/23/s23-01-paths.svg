@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="sans-serif">
+<defs>
+<marker id="mb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F5FA8"/></marker>
+<marker id="mo" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E07B00"/></marker>
+<marker id="mg" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8A8F98"/></marker>
+</defs>
+<rect width="1000" height="570" fill="#FFFFFF"/>
+<text x="40" y="48" font-size="28" font-weight="bold" fill="#222">바깥의 세 숫자가 주가에 닿는 길</text>
+<rect x="60" y="90" width="240" height="60" rx="8" fill="#DCE7F5" stroke="#1F5FA8" stroke-width="3"/>
+<text x="180" y="131" font-size="30" text-anchor="middle" fill="#1F5FA8" font-weight="bold">금리</text>
+<rect x="380" y="90" width="240" height="60" rx="8" fill="#FCE8D0" stroke="#E07B00" stroke-width="3"/>
+<text x="500" y="131" font-size="30" text-anchor="middle" fill="#A85A00" font-weight="bold">환율</text>
+<rect x="700" y="90" width="240" height="60" rx="8" fill="#E9EAEC" stroke="#8A8F98" stroke-width="3"/>
+<text x="820" y="131" font-size="30" text-anchor="middle" fill="#555" font-weight="bold">유가</text>
+<line x1="130" y1="150" x2="110" y2="402" stroke="#1F5FA8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="180" y1="150" x2="440" y2="402" stroke="#1F5FA8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="230" y1="150" x2="760" y2="402" stroke="#1F5FA8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="450" y1="150" x2="180" y2="402" stroke="#E07B00" stroke-width="4" stroke-dasharray="14,8" marker-end="url(#mo)"/>
+<line x1="550" y1="150" x2="840" y2="402" stroke="#E07B00" stroke-width="4" stroke-dasharray="14,8" marker-end="url(#mo)"/>
+<line x1="770" y1="150" x2="250" y2="402" stroke="#8A8F98" stroke-width="4" stroke-dasharray="4,6" marker-end="url(#mg)"/>
+<line x1="820" y1="150" x2="560" y2="402" stroke="#8A8F98" stroke-width="4" stroke-dasharray="4,6" marker-end="url(#mg)"/>
+<rect x="60" y="410" width="240" height="60" rx="8" fill="#FFFFFF" stroke="#333" stroke-width="3"/>
+<text x="180" y="449" font-size="26" text-anchor="middle" fill="#222">EPS (버는 돈)</text>
+<rect x="380" y="410" width="240" height="60" rx="8" fill="#FFFFFF" stroke="#333" stroke-width="3"/>
+<text x="500" y="449" font-size="26" text-anchor="middle" fill="#222">PER (배수)</text>
+<rect x="700" y="410" width="240" height="60" rx="8" fill="#FFFFFF" stroke="#333" stroke-width="3"/>
+<text x="820" y="449" font-size="26" text-anchor="middle" fill="#222">수급 (급한 주문)</text>
+<text x="180" y="508" font-size="24" text-anchor="middle" fill="#444">매출·원가·이자·환산손익</text>
+<text x="500" y="508" font-size="24" text-anchor="middle" fill="#444">할인율·성장 기대</text>
+<text x="820" y="508" font-size="24" text-anchor="middle" fill="#444">외국인의 달러 수익률</text>
+<text x="500" y="552" font-size="24" text-anchor="middle" fill="#444">파란 실선 = 금리, 주황 점선 = 환율, 회색 점선 = 유가</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#222222">두 자산의 5년 (모형, 처음 값 100)</text>
+<line x1="120" y1="80" x2="940" y2="80" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="120" y1="261.8" x2="940" y2="261.8" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="120" y1="443.6" x2="940" y2="443.6" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="120" y1="480" x2="940" y2="480" stroke="#555555" stroke-width="2"/>
+<text x="108" y="88" font-size="24" text-anchor="end" fill="#555555">150</text>
+<text x="108" y="270" font-size="24" text-anchor="end" fill="#555555">100</text>
+<text x="108" y="452" font-size="24" text-anchor="end" fill="#555555">50</text>
+<text x="120" y="515" font-size="24" text-anchor="middle" fill="#333333">0년</text>
+<text x="284" y="515" font-size="24" text-anchor="middle" fill="#333333">1년</text>
+<text x="448" y="515" font-size="24" text-anchor="middle" fill="#333333">2년</text>
+<text x="612" y="515" font-size="24" text-anchor="middle" fill="#333333">3년</text>
+<text x="776" y="515" font-size="24" text-anchor="middle" fill="#333333">4년</text>
+<text x="940" y="515" font-size="24" text-anchor="middle" fill="#333333">5년</text>
+<polyline points="120,261.8 284,352.7 448,243.6 612,320 776,213.1 940,172" fill="none" stroke="#1F5FA8" stroke-width="5"/>
+<polyline points="120,261.8 284,232.7 448,201.5 612,167.3 776,130.9 940,427.6" fill="none" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<circle cx="120" cy="261.8" r="7" fill="#1F5FA8"/>
+<circle cx="284" cy="352.7" r="7" fill="#1F5FA8"/>
+<circle cx="448" cy="243.6" r="7" fill="#1F5FA8"/>
+<circle cx="612" cy="320" r="7" fill="#1F5FA8"/>
+<circle cx="776" cy="213.1" r="7" fill="#1F5FA8"/>
+<circle cx="940" cy="172" r="7" fill="#1F5FA8"/>
+<rect x="277" y="225.7" width="14" height="14" fill="#E07B00"/>
+<rect x="441" y="194.5" width="14" height="14" fill="#E07B00"/>
+<rect x="605" y="160.3" width="14" height="14" fill="#E07B00"/>
+<rect x="769" y="123.9" width="14" height="14" fill="#E07B00"/>
+<rect x="933" y="420.6" width="14" height="14" fill="#E07B00"/>
+<line x1="140" y1="97" x2="190" y2="97" stroke="#1F5FA8" stroke-width="5"/>
+<text x="200" y="105" font-size="24" fill="#1F5FA8">A 흔들리는 주식 (5년 뒤 124.7)</text>
+<line x1="140" y1="137" x2="190" y2="137" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<text x="200" y="145" font-size="24" fill="#B35F00">B 조용한 고금리 대출 (5년 뒤 54.4)</text>
+<text x="284" y="392" font-size="24" text-anchor="middle" fill="#1F5FA8">−25%</text>
+<text x="560" y="472" font-size="24" fill="#B35F00">부도 −60%: 되돌아오지 않음</text>
+<text x="20" y="575" font-size="24" fill="#333333">흔들림(변동성)은 A가 크지만, 영구 손실은 B에서 났어요</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="6"/></pattern></defs>
+<rect width="1000" height="660" fill="#FFFFFF"/>
+<text x="500" y="46" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">버크셔와 S&amp;P 500의 10년 묶음별 연평균 수익률</text>
+<rect x="140" y="78" width="24" height="24" fill="#1F5FA8"/>
+<text x="174" y="99" font-size="24" fill="#222">버크셔 한 주의 시장가격</text>
+<rect x="520" y="78" width="24" height="24" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="554" y="99" font-size="24" fill="#222">S&amp;P 500 (배당 포함)</text>
+<text x="115" y="528" font-size="24" text-anchor="end" fill="#444">0%</text>
+<text x="115" y="448" font-size="24" text-anchor="end" fill="#444">10%</text>
+<text x="115" y="368" font-size="24" text-anchor="end" fill="#444">20%</text>
+<text x="115" y="288" font-size="24" text-anchor="end" fill="#444">30%</text>
+<text x="115" y="208" font-size="24" text-anchor="end" fill="#444">40%</text>
+<rect x="147" y="420" width="50" height="100" fill="#1F5FA8"/>
+<rect x="203" y="509" width="50" height="11" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="287" y="189" width="50" height="331" fill="#1F5FA8"/>
+<rect x="343" y="403" width="50" height="117" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="427" y="265" width="50" height="255" fill="#1F5FA8"/>
+<rect x="483" y="406" width="50" height="114" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="567" y="394" width="50" height="126" fill="#1F5FA8"/>
+<rect x="623" y="423" width="50" height="97" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="707" y="441" width="50" height="79" fill="#1F5FA8"/>
+<rect x="763" y="458" width="50" height="62" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="847" y="426" width="50" height="94" fill="#1F5FA8"/>
+<rect x="903" y="415" width="50" height="105" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<line x1="130" y1="520" x2="970" y2="520" stroke="#444" stroke-width="2"/>
+<text x="200" y="556" font-size="24" text-anchor="middle" fill="#222">1965–74</text>
+<text x="340" y="556" font-size="24" text-anchor="middle" fill="#222">1975–84</text>
+<text x="480" y="556" font-size="24" text-anchor="middle" fill="#222">1985–94</text>
+<text x="620" y="556" font-size="24" text-anchor="middle" fill="#222">1995–04</text>
+<text x="760" y="556" font-size="24" text-anchor="middle" fill="#222">2005–14</text>
+<text x="900" y="556" font-size="24" text-anchor="middle" fill="#222">2015–24</text>
+<text x="20" y="592" font-size="24" font-weight="bold" fill="#1F5FA8">버크셔</text>
+<text x="200" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">12.5%</text>
+<text x="340" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">41.4%</text>
+<text x="480" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">31.9%</text>
+<text x="620" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">15.7%</text>
+<text x="760" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">9.9%</text>
+<text x="900" y="592" font-size="24" text-anchor="middle" font-weight="bold" fill="#1F5FA8">11.7%</text>
+<text x="20" y="628" font-size="24" font-weight="bold" fill="#E07B00">S&amp;P</text>
+<text x="200" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">1.4%</text>
+<text x="340" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">14.6%</text>
+<text x="480" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">14.3%</text>
+<text x="620" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">12.1%</text>
+<text x="760" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">7.7%</text>
+<text x="900" y="628" font-size="24" text-anchor="middle" font-weight="bold" fill="#E07B00">13.1%</text>
+</svg>

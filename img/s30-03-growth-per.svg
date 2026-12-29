@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs>
+<pattern id="h" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)">
+<rect width="12" height="12" fill="#FCE3C4"/>
+<line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/>
+</pattern>
+</defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="80" y="60" font-size="24" fill="#333333">가정: 10년 동안 g씩, 10년 뒤 PER 15, 연 10% 바람, 배당 제외 (모형)</text>
+<line x1="120" y1="100" x2="120" y2="500" stroke="#333333" stroke-width="2"/>
+<line x1="120" y1="500" x2="960" y2="500" stroke="#333333" stroke-width="2"/>
+<text x="110" y="508" font-size="24" text-anchor="end" fill="#333333">0</text>
+<text x="110" y="348" font-size="24" text-anchor="end" fill="#333333">10</text>
+<text x="110" y="188" font-size="24" text-anchor="end" fill="#333333">20</text>
+<rect x="180" y="407.2" width="120" height="92.8" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="380" y="375.2" width="120" height="124.8" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="580" y="300" width="120" height="200" fill="#1F5FA8"/>
+<rect x="780" y="125.6" width="120" height="374.4" fill="#1F5FA8"/>
+<line x1="120" y1="339.5" x2="960" y2="339.5" stroke="#8A8F98" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="130" y="260" font-size="24" fill="#4A4F58">회색 점선 = 지금 주가</text>
+<text x="130" y="292" font-size="24" fill="#4A4F58">10,030원 (PER 10.0)</text>
+<text x="240" y="403" font-size="26" font-weight="bold" text-anchor="middle" fill="#9A5200">PER 5.8</text>
+<text x="440" y="371" font-size="26" font-weight="bold" text-anchor="middle" fill="#9A5200">PER 7.8</text>
+<text x="640" y="292" font-size="26" font-weight="bold" text-anchor="middle" fill="#1F5FA8">PER 12.5</text>
+<text x="840" y="118" font-size="26" font-weight="bold" text-anchor="middle" fill="#1F5FA8">PER 23.4</text>
+<text x="240" y="540" font-size="26" text-anchor="middle" fill="#333333">g 0%</text>
+<text x="440" y="540" font-size="26" text-anchor="middle" fill="#333333">g 3%</text>
+<text x="640" y="540" font-size="26" text-anchor="middle" fill="#333333">g 8%</text>
+<text x="840" y="540" font-size="26" text-anchor="middle" fill="#333333">g 15%</text>
+<text x="540" y="580" font-size="24" text-anchor="middle" fill="#333333">10년 동안의 EPS 성장률 g</text>
+</svg>

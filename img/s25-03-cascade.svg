@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="740" viewBox="0 0 1000 740" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="740" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="30" text-anchor="middle" fill="#222">반대매매가 다음 반대매매를 부를 때 누적 하락 (모형)</text>
+<text x="500" y="88" font-size="24" text-anchor="middle" fill="#444">첫 충격 −5%, 한 번 돌 때마다 직전 하락의 g배가 더해져요</text>
+<line x1="130" y1="420" x2="960" y2="420" stroke="#1F5FA8" stroke-width="3" stroke-dasharray="10,8"/>
+<line x1="130" y1="180" x2="960" y2="180" stroke="#E07B00" stroke-width="3" stroke-dasharray="10,8"/>
+<text x="140" y="405" font-size="24" fill="#1F5FA8">g = 0.5이면 끝까지 −10%</text>
+<text x="140" y="165" font-size="24" fill="#E07B00">g = 0.8이면 끝까지 −25%</text>
+<rect x="147" y="500" width="50" height="80" fill="#1F5FA8"/><rect x="203" y="500" width="50" height="80" fill="url(#h)"/>
+<rect x="287" y="460" width="50" height="120" fill="#1F5FA8"/><rect x="343" y="436" width="50" height="144" fill="url(#h)"/>
+<rect x="427" y="440" width="50" height="140" fill="#1F5FA8"/><rect x="483" y="385" width="50" height="195" fill="url(#h)"/>
+<rect x="567" y="430" width="50" height="150" fill="#1F5FA8"/><rect x="623" y="344" width="50" height="236" fill="url(#h)"/>
+<rect x="707" y="425" width="50" height="155" fill="#1F5FA8"/><rect x="763" y="311" width="50" height="269" fill="url(#h)"/>
+<rect x="847" y="423" width="50" height="157" fill="#1F5FA8"/><rect x="903" y="285" width="50" height="295" fill="url(#h)"/>
+<text x="928" y="273" font-size="24" text-anchor="middle" fill="#222">−18.45%</text>
+<line x1="130" y1="580" x2="970" y2="580" stroke="#444" stroke-width="2"/>
+<text x="200" y="615" font-size="24" text-anchor="middle" fill="#222">1회</text>
+<text x="340" y="615" font-size="24" text-anchor="middle" fill="#222">2회</text>
+<text x="480" y="615" font-size="24" text-anchor="middle" fill="#222">3회</text>
+<text x="620" y="615" font-size="24" text-anchor="middle" fill="#222">4회</text>
+<text x="760" y="615" font-size="24" text-anchor="middle" fill="#222">5회</text>
+<text x="900" y="615" font-size="24" text-anchor="middle" fill="#222">6회</text>
+<rect x="120" y="680" width="30" height="24" fill="#1F5FA8"/>
+<text x="160" y="700" font-size="24" fill="#222">g = 0.5 (호가가 두꺼울 때)</text>
+<rect x="500" y="680" width="30" height="24" fill="url(#h)"/>
+<text x="540" y="700" font-size="24" fill="#222">g = 0.8 (호가가 얇아졌을 때)</text>
+</svg>

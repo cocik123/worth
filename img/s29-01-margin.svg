@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="6"/></pattern></defs>
+<rect width="1000" height="660" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" fill="#222">추정 가치 10,000원인 한빛전자, 산 값에 따른 결과 (모형)</text>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#8A8F98" stroke-width="2"/>
+<rect x="120" y="400" width="90" height="75" fill="#1F5FA8"/>
+<rect x="230" y="380.75" width="90" height="19.25" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="400" y="398" width="90" height="4" fill="#1F5FA8"/>
+<rect x="510" y="265.5" width="90" height="134.5" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="680" y="325" width="90" height="75" fill="#1F5FA8"/>
+<rect x="790" y="150" width="90" height="250" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="165" y="502" font-size="24" text-anchor="middle" fill="#1F5FA8">−30%</text>
+<text x="275" y="372" font-size="24" text-anchor="middle" fill="#B35F00">+7.7%</text>
+<text x="445" y="390" font-size="24" text-anchor="middle" fill="#1F5FA8">0%</text>
+<text x="555" y="257" font-size="24" text-anchor="middle" fill="#B35F00">+53.8%</text>
+<text x="725" y="317" font-size="24" text-anchor="middle" fill="#1F5FA8">+30%</text>
+<text x="835" y="142" font-size="24" text-anchor="middle" fill="#B35F00">+100%</text>
+<text x="220" y="550" font-size="24" text-anchor="middle" fill="#222">진짜 가치 7,000원</text>
+<text x="500" y="550" font-size="24" text-anchor="middle" fill="#222">진짜 가치 10,000원</text>
+<text x="780" y="550" font-size="24" text-anchor="middle" fill="#222">진짜 가치 13,000원</text>
+<rect x="120" y="574" width="26" height="26" fill="#1F5FA8"/>
+<text x="160" y="596" font-size="24" fill="#222">10,000원에 산 경우 (안전마진 0%)</text>
+<rect x="120" y="614" width="26" height="26" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="160" y="636" font-size="24" fill="#222">6,500원에 산 경우 (안전마진 35%)</text>
+</svg>

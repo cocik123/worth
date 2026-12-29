@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="460" fill="#FFFFFF"/>
+<text x="30" y="50" font-size="26" font-weight="bold" fill="#222222">실제로 끝난 두 사례: 드러난 뒤 값이 줄어든 폭</text>
+<text x="40" y="122" font-size="24" fill="#222222">와이어카드: 2020-06-17 종가 → 06-22 장중 (약 5일)</text>
+<rect x="40" y="138" width="680" height="50" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="735" y="172" font-size="24" font-weight="bold" fill="#222222">−85%</text>
+<text x="40" y="222" font-size="24" fill="#444444">주가 기준 (Fortune·Bloomberg 보도)</text>
+<text x="40" y="275" font-size="24" fill="#222222">오스템임플란트: 거래정지 전 → 재개 첫날 종가 (시가총액)</text>
+<rect x="40" y="291" width="168" height="50" fill="#1F5FA8"/>
+<text x="223" y="325" font-size="24" font-weight="bold" fill="#222222">−21.0%</text>
+<text x="40" y="380" font-size="24" fill="#444444">2조 386억 원 → 1조 6,114억 원, 115일 동안 거래정지</text>
+<text x="40" y="430" font-size="24" fill="#444444">막대 길이: 줄어든 비율</text>
+</svg>

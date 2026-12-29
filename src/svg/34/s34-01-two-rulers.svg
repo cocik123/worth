@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<rect width="1000" height="640" fill="#FFFFFF"/>
+<text x="40" y="40" font-size="28" font-weight="bold" fill="#222222">두 자로 본 여섯 회사 (연습용 숫자)</text>
+<circle cx="150" cy="72" r="11" fill="#1F5FA8"/>
+<text x="170" y="80" font-size="24" fill="#222222">고른 2곳 (합산 순위 1·2위)</text>
+<circle cx="560" cy="72" r="10" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="580" y="80" font-size="24" fill="#222222">고르지 않은 곳</text>
+<g stroke="#E3E5E8" stroke-width="2">
+<line x1="340" y1="100" x2="340" y2="560"/>
+<line x1="540" y1="100" x2="540" y2="560"/>
+<line x1="740" y1="100" x2="740" y2="560"/>
+<line x1="940" y1="100" x2="940" y2="560"/>
+<line x1="140" y1="445" x2="940" y2="445"/>
+<line x1="140" y1="330" x2="940" y2="330"/>
+<line x1="140" y1="215" x2="940" y2="215"/>
+<line x1="140" y1="100" x2="940" y2="100"/>
+</g>
+<line x1="140" y1="100" x2="140" y2="560" stroke="#444444" stroke-width="2"/>
+<line x1="140" y1="560" x2="940" y2="560" stroke="#444444" stroke-width="2"/>
+<g font-size="24" fill="#444444" text-anchor="middle">
+<text x="140" y="592">0</text>
+<text x="340" y="592">4</text>
+<text x="540" y="592">8</text>
+<text x="740" y="592">12</text>
+<text x="940" y="592">16</text>
+</g>
+<g font-size="24" fill="#444444" text-anchor="end">
+<text x="125" y="568">0</text>
+<text x="125" y="453">20</text>
+<text x="125" y="338">40</text>
+<text x="125" y="223">60</text>
+<text x="125" y="108">80</text>
+</g>
+<text x="540" y="628" font-size="24" fill="#222222" text-anchor="middle">이익수익률 EBIT/EV (%) → 쌀수록 오른쪽</text>
+<text transform="translate(50,330) rotate(-90)" font-size="24" fill="#222222" text-anchor="middle">자본수익률 ROC (%) → 좋을수록 위</text>
+<circle cx="890" cy="359" r="12" fill="#1F5FA8"/>
+<text x="876" y="338" font-size="24" fill="#222222" text-anchor="end">라온 (합 3)</text>
+<circle cx="440" cy="158" r="12" fill="#1F5FA8"/>
+<text x="458" y="166" font-size="24" fill="#222222">다온 (합 6)</text>
+<circle cx="690" cy="423" r="10" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="708" y="431" font-size="24" fill="#222222">한빛 (합 7)</text>
+<circle cx="540" cy="388" r="10" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="522" y="396" font-size="24" fill="#222222" text-anchor="end">가람 (합 7)</text>
+<circle cx="790" cy="520" r="10" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="790" y="497" font-size="24" fill="#222222" text-anchor="middle">나래 (합 8)</text>
+<circle cx="340" cy="491" r="10" fill="#FFFFFF" stroke="#8A8F98" stroke-width="4"/>
+<text x="358" y="499" font-size="24" fill="#222222">마루 (합 11)</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="670" viewBox="0 0 1000 670" font-family="sans-serif">
+<rect width="1000" height="670" fill="#FFFFFF"/>
+<text x="40" y="45" font-size="28" font-weight="bold" fill="#222222">주식 1주의 손익: 되살 때(팔 때) 주가에 따라</text>
+<text x="20" y="82" font-size="24" fill="#555555">1주 손익(원)</text>
+<line x1="160" y1="100" x2="160" y2="500" stroke="#555555" stroke-width="2"/>
+<line x1="160" y1="300" x2="900" y2="300" stroke="#8A8F98" stroke-width="2"/>
+<line x1="160" y1="500" x2="900" y2="500" stroke="#555555" stroke-width="2"/>
+<text x="150" y="108" font-size="24" fill="#555555" text-anchor="end">+10,000</text>
+<text x="150" y="308" font-size="24" fill="#555555" text-anchor="end">0</text>
+<text x="150" y="508" font-size="24" fill="#555555" text-anchor="end">−10,000</text>
+<line x1="160" y1="500.6" x2="900" y2="100.6" stroke="#1F5FA8" stroke-width="5"/>
+<line x1="160" y1="99.4" x2="900" y2="499.4" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<circle cx="531.1" cy="300" r="7" fill="#222222"/>
+<text x="160" y="535" font-size="24" fill="#555555" text-anchor="middle">0</text>
+<text x="531" y="535" font-size="24" fill="#555555" text-anchor="middle">10,030</text>
+<text x="900" y="535" font-size="24" fill="#555555" text-anchor="middle">20,000</text>
+<text x="530" y="568" font-size="24" fill="#555555" text-anchor="middle">되살 때(팔 때) 주가 (원)</text>
+<line x1="160" y1="600" x2="220" y2="600" stroke="#1F5FA8" stroke-width="5"/>
+<text x="235" y="608" font-size="24" fill="#222222">매수(산 주식): 주가가 0원이면 최대 10,030원 손실</text>
+<line x1="160" y1="640" x2="220" y2="640" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<text x="235" y="648" font-size="24" fill="#222222">공매도(빌려서 판 주식): 주가가 오를수록 손실이 끝없이 커져요</text>
+</svg>

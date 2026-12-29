@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="48" font-size="30" font-weight="bold" text-anchor="middle" fill="#222222">F-스코어별 다음 1년 시장 대비 수익률</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#444444">미국 PBR 하위 20%(1976~1996) · 전체 평균 +5.9%, 중앙값 −6.1%</text>
+<line x1="100" y1="376" x2="940" y2="376" stroke="#444444" stroke-width="2"/>
+<text x="100" y="204" font-size="24" text-anchor="end" fill="#555555">+15%</text>
+<text x="100" y="384" font-size="24" text-anchor="end" fill="#555555">0%</text>
+<text x="100" y="504" font-size="24" text-anchor="end" fill="#555555">−10%</text>
+<rect x="112" y="376" width="56" height="73.2" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="140" y="477" font-size="24" text-anchor="middle" fill="#B35F00">−6.1</text>
+<rect x="196" y="376" width="56" height="122.4" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="224" y="526" font-size="24" text-anchor="middle" fill="#B35F00">−10.2</text>
+<rect x="280" y="376" width="56" height="24" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="308" y="428" font-size="24" text-anchor="middle" fill="#B35F00">−2.0</text>
+<rect x="364" y="376" width="56" height="18" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="392" y="422" font-size="24" text-anchor="middle" fill="#B35F00">−1.5</text>
+<rect x="448" y="344.8" width="56" height="31.2" fill="#1F5FA8"/>
+<text x="476" y="336" font-size="24" text-anchor="middle" fill="#1F5FA8">+2.6</text>
+<rect x="532" y="312.4" width="56" height="63.6" fill="#1F5FA8"/>
+<text x="560" y="304" font-size="24" text-anchor="middle" fill="#1F5FA8">+5.3</text>
+<rect x="616" y="241.6" width="56" height="134.4" fill="#1F5FA8"/>
+<text x="644" y="233" font-size="24" text-anchor="middle" fill="#1F5FA8">+11.2</text>
+<rect x="700" y="236.8" width="56" height="139.2" fill="#1F5FA8"/>
+<text x="728" y="228" font-size="24" text-anchor="middle" fill="#1F5FA8">+11.6</text>
+<rect x="784" y="223.6" width="56" height="152.4" fill="#1F5FA8"/>
+<text x="812" y="215" font-size="24" text-anchor="middle" fill="#1F5FA8">+12.7</text>
+<rect x="868" y="185.2" width="56" height="190.8" fill="#1F5FA8"/>
+<text x="896" y="177" font-size="24" text-anchor="middle" fill="#1F5FA8">+15.9</text>
+<text x="140" y="560" font-size="24" text-anchor="middle" fill="#333333">0</text>
+<text x="224" y="560" font-size="24" text-anchor="middle" fill="#333333">1</text>
+<text x="308" y="560" font-size="24" text-anchor="middle" fill="#333333">2</text>
+<text x="392" y="560" font-size="24" text-anchor="middle" fill="#333333">3</text>
+<text x="476" y="560" font-size="24" text-anchor="middle" fill="#333333">4</text>
+<text x="560" y="560" font-size="24" text-anchor="middle" fill="#333333">5</text>
+<text x="644" y="560" font-size="24" text-anchor="middle" fill="#333333">6</text>
+<text x="728" y="560" font-size="24" text-anchor="middle" fill="#333333">7</text>
+<text x="812" y="560" font-size="24" text-anchor="middle" fill="#333333">8</text>
+<text x="896" y="560" font-size="24" text-anchor="middle" fill="#333333">9</text>
+<text x="500" y="600" font-size="24" text-anchor="middle" fill="#8A8F98">F-스코어 (좋은 재무 신호의 개수, 0~9) · 단위 %</text>
+</svg>

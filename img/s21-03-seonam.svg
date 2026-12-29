@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="28" font-weight="bold" fill="#222">서남 주가 — 기사로 확인한 네 날의 값</text>
+<line x1="120" y1="120" x2="120" y2="460" stroke="#8A8F98" stroke-width="2"/>
+<line x1="120" y1="460" x2="920" y2="460" stroke="#8A8F98" stroke-width="2"/>
+<line x1="120" y1="120" x2="920" y2="120" stroke="#DDDFE3" stroke-width="1"/>
+<text x="110" y="128" font-size="24" fill="#8A8F98" text-anchor="end">14,000</text>
+<text x="110" y="468" font-size="24" fill="#8A8F98" text-anchor="end">0</text>
+<polyline points="200,376.9 420,193.3 640,153.8 860,282.0" fill="none" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,8"/>
+<circle cx="200" cy="376.9" r="9" fill="#1F5FA8"/>
+<circle cx="420" cy="193.3" r="9" fill="#1F5FA8"/>
+<circle cx="640" cy="153.8" r="9" fill="#1F5FA8"/>
+<circle cx="860" cy="282.0" r="9" fill="#E07B00"/>
+<text x="200" y="414" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">3,420원</text>
+<text x="420" y="165" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">10,980원</text>
+<text x="640" y="126" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">12,610원</text>
+<text x="860" y="318" font-size="24" fill="#E07B00" text-anchor="middle" font-weight="bold">7,330원</text>
+<text x="200" y="495" font-size="24" fill="#222" text-anchor="middle">7월 27일</text>
+<text x="420" y="495" font-size="24" fill="#222" text-anchor="middle">8월 3일</text>
+<text x="640" y="495" font-size="24" fill="#222" text-anchor="middle">8월 7일</text>
+<text x="860" y="495" font-size="24" fill="#222" text-anchor="middle">8월 17일</text>
+<text x="40" y="545" font-size="24" fill="#8A8F98">점 사이의 움직임은 그리지 않았어요</text>
+</svg>

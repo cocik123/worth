@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" font-family="sans-serif">
+<rect width="1000" height="610" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="28" font-weight="bold" fill="#222222">지수 편입 발표 뒤 주가 모형 (연습용)</text>
+<line x1="120" y1="100" x2="120" y2="480" stroke="#555555" stroke-width="2"/>
+<line x1="120" y1="480" x2="900" y2="480" stroke="#555555" stroke-width="2"/>
+<text x="110" y="108" font-size="24" fill="#555555" text-anchor="end">10,400</text>
+<text x="110" y="203" font-size="24" fill="#555555" text-anchor="end">10,300</text>
+<text x="110" y="298" font-size="24" fill="#555555" text-anchor="end">10,200</text>
+<text x="110" y="393" font-size="24" fill="#555555" text-anchor="end">10,100</text>
+<text x="110" y="488" font-size="24" fill="#555555" text-anchor="end">10,000</text>
+<line x1="120" y1="451.5" x2="900" y2="451.5" stroke="#8A8F98" stroke-width="2" stroke-dasharray="3,6"/>
+<polyline points="120,451.5 198,166.5 900,166.5" fill="none" stroke="#1F5FA8" stroke-width="5"/>
+<polyline points="120,451.5 198,166.5 276,252 354,311.85 432,353.65 510,383.1 588,404 666,418.25 744,427.75 822,435.35 900,440.1" fill="none" stroke="#E07B00" stroke-width="5" stroke-dasharray="14,8"/>
+<text x="400" y="145" font-size="24" fill="#1F5FA8" font-weight="bold">정보가 담긴 주문: 10,330원에 머묾</text>
+<text x="420" y="300" font-size="24" fill="#E07B00" font-weight="bold">가격 압력: 2주 뒤 거의 되돌아감</text>
+<text x="120" y="515" font-size="24" fill="#555555" text-anchor="middle">0</text>
+<text x="198" y="515" font-size="24" fill="#555555" text-anchor="middle">1</text>
+<text x="510" y="515" font-size="24" fill="#555555" text-anchor="middle">5</text>
+<text x="900" y="515" font-size="24" fill="#555555" text-anchor="middle">10</text>
+<text x="510" y="548" font-size="24" fill="#555555" text-anchor="middle">발표 뒤 거래일</text>
+<line x1="120" y1="578" x2="170" y2="578" stroke="#8A8F98" stroke-width="3" stroke-dasharray="3,6"/>
+<text x="180" y="586" font-size="24" fill="#555555">회색 점선: 발표 전 주가 10,030원</text>
+</svg>

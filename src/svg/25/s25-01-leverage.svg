@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="720" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="30" text-anchor="middle" fill="#222">주가가 1% 움직일 때 내 돈은 몇 % 움직이나</text>
+<text x="500" y="88" font-size="24" text-anchor="middle" fill="#444">레버리지 배율 = 계좌평가금액 ÷ 내 돈</text>
+<text x="500" y="122" font-size="24" text-anchor="middle" fill="#8A8F98">모형: 내 돈 401.2만 원 + 융자 601.8만 원으로 1,000주</text>
+<line x1="694" y1="180" x2="694" y2="560" stroke="#8A8F98" stroke-width="3" stroke-dasharray="10,8"/>
+<text x="694" y="170" font-size="24" text-anchor="middle" fill="#444">반대매매 선(−16%)</text>
+<rect x="145" y="460" width="90" height="100" fill="#1F5FA8"/>
+<rect x="285" y="450" width="90" height="110" fill="#1F5FA8"/>
+<rect x="425" y="435" width="90" height="125" fill="#8A8F98"/>
+<rect x="565" y="410" width="90" height="150" fill="url(#h)"/>
+<rect x="705" y="360" width="90" height="200" fill="url(#h)"/>
+<rect x="845" y="210" width="90" height="350" fill="url(#h)"/>
+<line x1="110" y1="560" x2="970" y2="560" stroke="#444" stroke-width="2"/>
+<text x="190" y="448" font-size="26" text-anchor="middle" fill="#222">2.0배</text>
+<text x="330" y="438" font-size="26" text-anchor="middle" fill="#222">2.2배</text>
+<text x="470" y="423" font-size="26" text-anchor="middle" fill="#222">2.5배</text>
+<text x="610" y="398" font-size="26" text-anchor="middle" fill="#222">3.0배</text>
+<text x="750" y="348" font-size="26" text-anchor="middle" fill="#222">4.0배</text>
+<text x="890" y="198" font-size="26" text-anchor="middle" fill="#222">7.0배</text>
+<text x="190" y="600" font-size="26" text-anchor="middle" fill="#222">+20%</text>
+<text x="330" y="600" font-size="26" text-anchor="middle" fill="#222">+10%</text>
+<text x="470" y="600" font-size="26" text-anchor="middle" fill="#222">0%</text>
+<text x="610" y="600" font-size="26" text-anchor="middle" fill="#222">−10%</text>
+<text x="750" y="600" font-size="26" text-anchor="middle" fill="#222">−20%</text>
+<text x="890" y="600" font-size="26" text-anchor="middle" fill="#222">−30%</text>
+<text x="190" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 200%</text>
+<text x="330" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 183%</text>
+<text x="470" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 167%</text>
+<text x="610" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 150%</text>
+<text x="750" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 133%</text>
+<text x="890" y="636" font-size="24" text-anchor="middle" fill="#8A8F98">담보 117%</text>
+<text x="500" y="690" font-size="24" text-anchor="middle" fill="#444">파랑: 오를 때(배율이 줄어요) · 주황 빗금: 내릴 때(배율이 커져요)</text>
+</svg>

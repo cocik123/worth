@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="60" font-size="30" text-anchor="middle" fill="#222222">언제 샀느냐에 따른 2년 뒤 결과 (모형)</text>
+<line x1="140" y1="520" x2="960" y2="520" stroke="#444444" stroke-width="2"/>
+<rect x="170" y="220" width="180" height="300" fill="#1F5FA8"/>
+<rect x="460" y="370" width="180" height="150" fill="#8A8F98"/>
+<rect x="750" y="469" width="180" height="51" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<line x1="140" y1="400" x2="960" y2="400" stroke="#555555" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="770" y="390" font-size="24" fill="#333333">본전 1배</text>
+<text x="260" y="208" font-size="24" text-anchor="middle" fill="#1F5FA8">2.50배 (연 58.1%)</text>
+<text x="550" y="358" font-size="24" text-anchor="middle" fill="#555555">1.25배 (연 11.8%)</text>
+<text x="840" y="461" font-size="24" text-anchor="middle" fill="#B35F00">0.43배 (연 −34.6%)</text>
+<text x="260" y="562" font-size="24" text-anchor="middle" fill="#222222">공황 바닥에서 4,000원</text>
+<text x="550" y="562" font-size="24" text-anchor="middle" fill="#222222">회복 확인 뒤 8,000원</text>
+<text x="840" y="562" font-size="24" text-anchor="middle" fill="#222222">열광 때 23,400원</text>
+<text x="500" y="600" font-size="24" text-anchor="middle" fill="#444444">세 경우 모두 2년 뒤 주가 10,000원</text>
+</svg>

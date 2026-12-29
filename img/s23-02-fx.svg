@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs>
+<pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FCE8D0"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">환율에 따른 한빛전자 세 판의 EPS (원, 모형)</text>
+<text x="40" y="85" font-size="24" fill="#444">환율 1,200원에서 EPS 1,000원 (연습용 숫자)</text>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#333" stroke-width="2"/>
+<rect x="95" y="272.4" width="70" height="197.6" fill="#1F5FA8"/>
+<rect x="185" y="210" width="70" height="260" fill="#8A8F98"/>
+<rect x="275" y="147.6" width="70" height="322.4" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="130" y="262" font-size="24" text-anchor="middle" fill="#222">760</text>
+<text x="220" y="200" font-size="24" text-anchor="middle" fill="#222">1,000</text>
+<text x="310" y="138" font-size="24" text-anchor="middle" fill="#222">1,240</text>
+<rect x="375" y="210" width="70" height="260" fill="#1F5FA8"/>
+<rect x="465" y="210" width="70" height="260" fill="#8A8F98"/>
+<rect x="555" y="210" width="70" height="260" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="410" y="200" font-size="24" text-anchor="middle" fill="#222">1,000</text>
+<text x="500" y="200" font-size="24" text-anchor="middle" fill="#222">1,000</text>
+<text x="590" y="200" font-size="24" text-anchor="middle" fill="#222">1,000</text>
+<rect x="655" y="147.6" width="70" height="322.4" fill="#1F5FA8"/>
+<rect x="745" y="210" width="70" height="260" fill="#8A8F98"/>
+<rect x="835" y="272.4" width="70" height="197.6" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="690" y="138" font-size="24" text-anchor="middle" fill="#222">1,240</text>
+<text x="780" y="200" font-size="24" text-anchor="middle" fill="#222">1,000</text>
+<text x="870" y="262" font-size="24" text-anchor="middle" fill="#222">760</text>
+<text x="220" y="505" font-size="24" text-anchor="middle" fill="#222">1,080원</text>
+<text x="500" y="505" font-size="24" text-anchor="middle" fill="#222">1,200원</text>
+<text x="780" y="505" font-size="24" text-anchor="middle" fill="#222">1,320원</text>
+<text x="500" y="540" font-size="24" text-anchor="middle" fill="#444">원/달러 환율</text>
+<rect x="40" y="575" width="30" height="24" fill="#1F5FA8"/>
+<text x="80" y="596" font-size="24" fill="#222">수출판(+250만 달러)</text>
+<rect x="360" y="575" width="30" height="24" fill="#8A8F98"/>
+<text x="400" y="596" font-size="24" fill="#222">균형판(0)</text>
+<rect x="680" y="575" width="30" height="24" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="720" y="596" font-size="24" fill="#222">내수판(−250만 달러)</text>
+</svg>

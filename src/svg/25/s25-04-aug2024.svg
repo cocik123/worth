@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="730" fill="#FFFFFF"/>
+<text x="500" y="45" font-size="30" text-anchor="middle" fill="#222">2024년 8월 블랙먼데이 전후</text>
+<line x1="500" y1="80" x2="500" y2="620" stroke="#DDDDDD" stroke-width="2"/>
+<text x="260" y="100" font-size="26" text-anchor="middle" fill="#222">코스피 하루 등락률</text>
+<text x="170" y="150" font-size="24" text-anchor="middle" fill="#444">8월 2일</text>
+<text x="350" y="150" font-size="24" text-anchor="middle" fill="#444">8월 5일</text>
+<line x1="80" y1="170" x2="450" y2="170" stroke="#444" stroke-width="2"/>
+<rect x="120" y="170" width="100" height="128" fill="url(#h)"/>
+<rect x="300" y="170" width="100" height="307" fill="url(#h)"/>
+<text x="170" y="330" font-size="26" text-anchor="middle" fill="#222">−3.65%</text>
+<text x="350" y="510" font-size="26" text-anchor="middle" fill="#222">−8.77%</text>
+<text x="350" y="545" font-size="24" text-anchor="middle" fill="#444">서킷브레이커 발동</text>
+<text x="750" y="100" font-size="26" text-anchor="middle" fill="#222">신용거래융자 잔고</text>
+<text x="750" y="140" font-size="24" text-anchor="middle" fill="#8A8F98">세로축은 15조 원부터</text>
+<text x="750" y="190" font-size="24" text-anchor="middle" fill="#444">−2.39조 원(−12.2%)</text>
+<rect x="595" y="244" width="110" height="316" fill="#1F5FA8"/>
+<rect x="795" y="411" width="110" height="149" fill="#8A8F98"/>
+<line x1="560" y1="560" x2="940" y2="560" stroke="#444" stroke-width="2"/>
+<text x="650" y="232" font-size="26" text-anchor="middle" fill="#222">19.52조</text>
+<text x="850" y="399" font-size="26" text-anchor="middle" fill="#222">17.13조</text>
+<text x="650" y="595" font-size="24" text-anchor="middle" fill="#444">8월 1일</text>
+<text x="850" y="595" font-size="24" text-anchor="middle" fill="#444">8월 8일</text>
+<text x="750" y="640" font-size="24" text-anchor="middle" fill="#222">8월 6일 미수 반대매매 433억 원</text>
+<text x="750" y="672" font-size="24" text-anchor="middle" fill="#444">(영풍제지 사태 뒤 가장 큼)</text>
+<text x="500" y="712" font-size="24" text-anchor="middle" fill="#8A8F98">자료: 뉴스1, 뉴데일리·연합뉴스(금융투자협회 인용)</text>
+</svg>

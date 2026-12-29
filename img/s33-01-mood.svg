@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="640" fill="#FFFFFF"/>
+<text x="500" y="60" font-size="30" text-anchor="middle" fill="#222222">분위기에 따른 한빛전자 주가 (모형)</text>
+<line x1="140" y1="520" x2="960" y2="520" stroke="#444444" stroke-width="2"/>
+<rect x="170" y="360" width="180" height="160" fill="#1F5FA8"/>
+<rect x="460" y="456" width="180" height="64" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="750" y="145.6" width="180" height="374.4" fill="#8A8F98"/>
+<line x1="140" y1="387.8" x2="960" y2="387.8" stroke="#555555" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="440" y="376" font-size="24" fill="#333333">셈한 가치 8,264원</text>
+<text x="260" y="350" font-size="24" text-anchor="middle" fill="#1F5FA8">10,000원</text>
+<text x="550" y="444" font-size="24" text-anchor="middle" fill="#B35F00">4,000원</text>
+<text x="840" y="134" font-size="24" text-anchor="middle" fill="#555555">23,400원</text>
+<text x="260" y="562" font-size="26" text-anchor="middle" fill="#222222">평상시</text>
+<text x="550" y="562" font-size="26" text-anchor="middle" fill="#222222">공황</text>
+<text x="840" y="562" font-size="26" text-anchor="middle" fill="#222222">열광</text>
+<text x="260" y="600" font-size="24" text-anchor="middle" fill="#444444">EPS 1,000 × PER 10</text>
+<text x="550" y="600" font-size="24" text-anchor="middle" fill="#444444">EPS 600 × PER 6.7</text>
+<text x="840" y="600" font-size="24" text-anchor="middle" fill="#444444">EPS 1,300 × PER 18</text>
+</svg>

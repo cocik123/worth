@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" font-family="sans-serif">
+<defs>
+<pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FCE8D0"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="590" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">2022년 한국 시장 — 세 숫자가 한꺼번에 불리했던 해</text>
+<text x="170" y="140" font-size="24" text-anchor="middle" fill="#222">원화로 센 코스피</text>
+<text x="370" y="140" font-size="24" text-anchor="middle" fill="#222">달러로 센 코스피</text>
+<line x1="80" y1="170" x2="480" y2="170" stroke="#333" stroke-width="2"/>
+<rect x="110" y="170" width="120" height="224" fill="#1F5FA8"/>
+<text x="170" y="424" font-size="24" text-anchor="middle" fill="#222">−24.9%</text>
+<rect x="310" y="170" width="120" height="264.6" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="370" y="465" font-size="24" text-anchor="middle" fill="#222">−29.4%</text>
+<line x1="520" y1="110" x2="520" y2="500" stroke="#8A8F98" stroke-width="2"/>
+<text x="560" y="150" font-size="24" font-weight="bold" fill="#222">원/달러 환율 (연말 종가)</text>
+<text x="560" y="185" font-size="24" fill="#222">1,188.8원 → 1,264.5원 (+6.4%)</text>
+<text x="560" y="222" font-size="24" fill="#444">장중 최고 1,444.2원 (10월 25일)</text>
+<text x="560" y="285" font-size="24" font-weight="bold" fill="#222">한국은행 기준금리</text>
+<text x="560" y="320" font-size="24" fill="#222">1.00% → 3.25% (7번 인상)</text>
+<text x="560" y="383" font-size="24" font-weight="bold" fill="#222">코스피 (연말 종가)</text>
+<text x="560" y="418" font-size="24" fill="#222">2,977.65 → 2,236.40</text>
+<text x="40" y="560" font-size="24" fill="#444">달러 기준 = (2,236.40 ÷ 2,977.65) × (1,188.8 ÷ 1,264.5) − 1, 내 계산</text>
+</svg>

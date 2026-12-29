@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="48" font-size="30" font-weight="bold" text-anchor="middle" fill="#222222">ROE 5%면 번 돈을 남길수록 값이 깎인다 (모형)</text>
+<text x="500" y="88" font-size="24" text-anchor="middle" fill="#444444">적정 PBR = (ROE − g) ÷ (r − g), r = 10%, g = ROE × (1 − 배당성향)</text>
+<rect x="160" y="108" width="28" height="28" fill="#1F5FA8"/>
+<text x="198" y="130" font-size="24" fill="#333333">ROE 10% = 자본비용</text>
+<rect x="520" y="108" width="28" height="28" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="558" y="130" font-size="24" fill="#333333">ROE 5%</text>
+<line x1="120" y1="520" x2="940" y2="520" stroke="#444444" stroke-width="2"/>
+<text x="108" y="228" font-size="24" text-anchor="end" fill="#555555">1.0</text>
+<text x="108" y="378" font-size="24" text-anchor="end" fill="#555555">0.5</text>
+<text x="108" y="528" font-size="24" text-anchor="end" fill="#555555">0</text>
+<rect x="155" y="220" width="70" height="300" fill="#1F5FA8"/>
+<text x="190" y="210" font-size="24" text-anchor="middle" fill="#1F5FA8">1.00</text>
+<rect x="235" y="370" width="70" height="150" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="270" y="360" font-size="24" font-weight="bold" text-anchor="middle" fill="#B35F00">0.50</text>
+<rect x="345" y="220" width="70" height="300" fill="#1F5FA8"/>
+<text x="380" y="210" font-size="24" text-anchor="middle" fill="#1F5FA8">1.00</text>
+<rect x="425" y="396.5" width="70" height="123.5" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="460" y="386" font-size="24" font-weight="bold" text-anchor="middle" fill="#B35F00">0.41</text>
+<rect x="535" y="220" width="70" height="300" fill="#1F5FA8"/>
+<text x="570" y="210" font-size="24" text-anchor="middle" fill="#1F5FA8">1.00</text>
+<rect x="615" y="420" width="70" height="100" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="650" y="410" font-size="24" font-weight="bold" text-anchor="middle" fill="#B35F00">0.33</text>
+<rect x="725" y="220" width="70" height="300" fill="#1F5FA8"/>
+<text x="760" y="210" font-size="24" text-anchor="middle" fill="#1F5FA8">1.00</text>
+<rect x="805" y="450.8" width="70" height="69.2" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="840" y="441" font-size="24" font-weight="bold" text-anchor="middle" fill="#B35F00">0.23</text>
+<text x="230" y="555" font-size="24" text-anchor="middle" fill="#333333">100%</text>
+<text x="420" y="555" font-size="24" text-anchor="middle" fill="#333333">70%</text>
+<text x="610" y="555" font-size="24" text-anchor="middle" fill="#333333">50%</text>
+<text x="800" y="555" font-size="24" text-anchor="middle" fill="#333333">30%</text>
+<text x="500" y="596" font-size="24" text-anchor="middle" fill="#8A8F98">배당성향 (번 돈 가운데 배당으로 돌려주는 몫)</text>
+</svg>

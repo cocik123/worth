@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="40" y="44" font-size="28" font-weight="bold" fill="#222222">실력이 있어도 시장에 질 확률 (모형)</text>
+<text x="40" y="80" font-size="24" fill="#444444">해마다 평균 4%p 앞서고, 시장과의 차이가 해마다 15%p 흔들릴 때</text>
+<g stroke="#E3E5E8" stroke-width="2">
+<line x1="130" y1="400" x2="920" y2="400"/>
+<line x1="130" y1="330" x2="920" y2="330"/>
+<line x1="130" y1="260" x2="920" y2="260"/>
+<line x1="130" y1="190" x2="920" y2="190"/>
+</g>
+<line x1="130" y1="120" x2="920" y2="120" stroke="#8A8F98" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="920" y="148" font-size="24" fill="#444444" text-anchor="end">50% = 동전 던지기</text>
+<line x1="130" y1="120" x2="130" y2="470" stroke="#444444" stroke-width="2"/>
+<g font-size="24" fill="#444444" text-anchor="end">
+<text x="115" y="478">0</text>
+<text x="115" y="408">10</text>
+<text x="115" y="338">20</text>
+<text x="115" y="268">30</text>
+<text x="115" y="198">40</text>
+<text x="115" y="128">50</text>
+</g>
+<rect x="160" y="193.5" width="140" height="276.5" fill="#1F5FA8"/>
+<rect x="360" y="244.6" width="140" height="225.4" fill="#1F5FA8"/>
+<rect x="560" y="276.8" width="140" height="193.2" fill="#1F5FA8"/>
+<rect x="760" y="330" width="140" height="140" fill="#1F5FA8"/>
+<line x1="130" y1="470" x2="920" y2="470" stroke="#444444" stroke-width="2"/>
+<g font-size="26" fill="#222222" text-anchor="middle" font-weight="bold">
+<text x="230" y="181">39.5%</text>
+<text x="430" y="232">32.2%</text>
+<text x="630" y="264">27.5%</text>
+<text x="830" y="318">20.0%</text>
+</g>
+<g font-size="24" fill="#222222" text-anchor="middle">
+<text x="230" y="505">1년</text>
+<text x="430" y="505">3년</text>
+<text x="630" y="505">5년</text>
+<text x="830" y="505">10년</text>
+<text x="530" y="545">들고 있는 기간</text>
+</g>
+<text x="40" y="585" font-size="24" fill="#444444">정규분포로 어림한 연습용 모형, 실제 값이 아니에요</text>
+</svg>

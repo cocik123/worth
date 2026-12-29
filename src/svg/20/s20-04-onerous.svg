@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="sans-serif">
+<defs>
+<pattern id="o" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFF3E0"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern>
+</defs>
+<rect width="1000" height="570" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" fill="#222222">배 한 척 계약 모형: 해마다 잡히는 영업손익(억 원)</text>
+<line x1="120" y1="110" x2="120" y2="470" stroke="#444444" stroke-width="2"/>
+<line x1="120" y1="150" x2="720" y2="150" stroke="#444444" stroke-width="2"/>
+<text x="105" y="158" font-size="24" fill="#444444" text-anchor="end">0</text>
+<text x="105" y="358" font-size="24" fill="#444444" text-anchor="end">−100</text>
+<text x="105" y="458" font-size="24" fill="#444444" text-anchor="end">−150</text>
+<rect x="210" y="150" width="80" height="280" fill="#1F5FA8"/>
+<rect x="310" y="150" width="80" height="84" fill="url(#o)" stroke="#E07B00" stroke-width="2"/>
+<line x1="530" y1="150" x2="610" y2="150" stroke="#1F5FA8" stroke-width="6"/>
+<rect x="630" y="150" width="80" height="196" fill="url(#o)" stroke="#E07B00" stroke-width="2"/>
+<text x="250" y="462" font-size="24" fill="#1F5FA8" text-anchor="middle">−140</text>
+<text x="350" y="266" font-size="24" fill="#E07B00" text-anchor="middle">−42</text>
+<text x="570" y="140" font-size="24" fill="#1F5FA8" text-anchor="middle">0</text>
+<text x="670" y="378" font-size="24" fill="#E07B00" text-anchor="middle">−98</text>
+<text x="300" y="510" font-size="24" fill="#444444" text-anchor="middle">1년째 · 30% 지음</text>
+<text x="620" y="510" font-size="24" fill="#444444" text-anchor="middle">2년째 · 다 지음</text>
+<rect x="740" y="200" width="30" height="30" fill="#1F5FA8"/>
+<text x="780" y="224" font-size="24" fill="#222222">손실부담계약 규칙</text>
+<rect x="740" y="260" width="30" height="30" fill="url(#o)" stroke="#E07B00" stroke-width="2"/>
+<text x="780" y="284" font-size="24" fill="#222222">진행률대로 나누면</text>
+<text x="500" y="552" font-size="24" fill="#444444" text-anchor="middle">두 방식 모두 합계는 −140억 원이에요</text>
+</svg>

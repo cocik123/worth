@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="sans-serif">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#FBE3C7"/><line x1="0" y1="0" x2="0" y2="10" stroke="#E07B00" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="570" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="28" font-weight="bold" fill="#222">고성장주: 성장이 얼마나 이어지나에 달린 결과 (모형)</text>
+<line x1="660" y1="140" x2="660" y2="485" stroke="#8A8F98" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="660" y="130" font-size="24" text-anchor="middle" fill="#555">요구수익률 10%</text>
+<line x1="560" y1="140" x2="560" y2="485" stroke="#444" stroke-width="2"/>
+<text x="40" y="190" font-size="24" fill="#222">성장이 2년 만에 멈추고 PER 12로 내림</text>
+<rect x="426" y="205" width="134" height="45" fill="url(#h)" stroke="#E07B00"/>
+<text x="416" y="236" font-size="24" text-anchor="end" fill="#222">−13.4%, 0.75배</text>
+<text x="40" y="300" font-size="24" fill="#222">5년 동안 25%로 크고 PER 15로 내림</text>
+<rect x="560" y="315" width="129" height="45" fill="#1F5FA8"/>
+<text x="699" y="346" font-size="24" fill="#222">+12.9%, 1.83배</text>
+<text x="40" y="410" font-size="24" fill="#222">10년 동안 25%로 크고 PER 15로 내림</text>
+<rect x="560" y="425" width="188" height="45" fill="#1F5FA8"/>
+<text x="758" y="456" font-size="24" fill="#222">+18.8%, 5.59배</text>
+<text x="40" y="530" font-size="24" fill="#444">모두 PER 25에 사서 EPS가 연 25% 큰다고 놓음 (모형)</text>
+</svg>

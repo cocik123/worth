@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#ffffff" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="620" fill="#ffffff"/>
+<text x="40" y="45" font-size="28" font-weight="bold" fill="#222">거품에 맞선 공매도 펀드의 자기자본 (모형)</text>
+<text x="40" y="85" font-size="24" fill="#555">자기자본 3억 원, 한빛전자 1만 주를 3만 원에 공매도</text>
+<text x="140" y="170" font-size="24" fill="#222">5만 원에서 고객이 돈을 빼면</text>
+<text x="140" y="205" font-size="24" fill="#222">오른쪽 막대에는 닿지 못해요</text>
+<rect x="190" y="275" width="120" height="225" fill="#8A8F98"/>
+<rect x="370" y="350" width="120" height="150" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="550" y="425" width="120" height="75" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<line x1="700" y1="150" x2="700" y2="500" stroke="#8A8F98" stroke-width="2" stroke-dasharray="8,6"/>
+<rect x="730" y="170" width="120" height="330" fill="#1F5FA8"/>
+<line x1="150" y1="500" x2="890" y2="500" stroke="#222" stroke-width="2"/>
+<text x="250" y="263" font-size="24" text-anchor="middle" fill="#222">3.0억 원</text>
+<text x="430" y="338" font-size="24" text-anchor="middle" fill="#222">2.0억 원</text>
+<text x="610" y="413" font-size="24" text-anchor="middle" fill="#222">1.0억 원</text>
+<text x="790" y="158" font-size="24" text-anchor="middle" fill="#222">4.4억 원</text>
+<text x="250" y="538" font-size="24" text-anchor="middle" fill="#222">주가 3만 원</text>
+<text x="430" y="538" font-size="24" text-anchor="middle" fill="#222">4만 원</text>
+<text x="610" y="538" font-size="24" text-anchor="middle" fill="#222">5만 원</text>
+<text x="790" y="538" font-size="24" text-anchor="middle" fill="#222">1.6만 원</text>
+<text x="250" y="575" font-size="24" text-anchor="middle" fill="#555">(시작)</text>
+<text x="430" y="575" font-size="24" text-anchor="middle" fill="#555">(−33%)</text>
+<text x="610" y="575" font-size="24" text-anchor="middle" fill="#555">(−67%)</text>
+<text x="790" y="575" font-size="24" text-anchor="middle" fill="#555">(버텼을 때)</text>
+</svg>

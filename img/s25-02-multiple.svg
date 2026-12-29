@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="740" viewBox="0 0 1000 740" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="740" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="30" text-anchor="middle" fill="#222">부족한 담보 1원에 몇 원어치를 팔아야 하나</text>
+<text x="500" y="88" font-size="24" text-anchor="middle" fill="#444">담보유지비율 140%, 파는 값 = 전일 종가 × (1 − 할인율), 모형</text>
+<rect x="145" y="512" width="110" height="48" fill="#8A8F98"/>
+<rect x="345" y="487" width="110" height="73" fill="#8A8F98"/>
+<rect x="545" y="402" width="110" height="158" fill="url(#h)"/>
+<rect x="745" y="180" width="110" height="380" fill="#8A8F98"/>
+<line x1="100" y1="560" x2="920" y2="560" stroke="#444" stroke-width="2"/>
+<text x="200" y="500" font-size="26" text-anchor="middle" fill="#222">2.5배</text>
+<text x="400" y="475" font-size="26" text-anchor="middle" fill="#222">3.8배</text>
+<text x="600" y="390" font-size="26" text-anchor="middle" fill="#222">8.3배</text>
+<text x="800" y="168" font-size="26" text-anchor="middle" fill="#222">20.0배</text>
+<text x="200" y="600" font-size="26" text-anchor="middle" fill="#222">할인 0%</text>
+<text x="400" y="600" font-size="26" text-anchor="middle" fill="#222">할인 10%</text>
+<text x="600" y="600" font-size="26" text-anchor="middle" fill="#222">할인 20%</text>
+<text x="800" y="600" font-size="26" text-anchor="middle" fill="#222">할인 25%</text>
+<text x="600" y="636" font-size="24" text-anchor="middle" fill="#E07B00">설명서 예시</text>
+<text x="500" y="700" font-size="24" text-anchor="middle" fill="#444">할인이 28.6%를 넘으면 1.4 × (1 − 할인율)이 1보다 작아져 못 채워요</text>
+</svg>

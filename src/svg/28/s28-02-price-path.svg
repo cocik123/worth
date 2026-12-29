@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="630" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="30" font-weight="bold" text-anchor="middle" fill="#222222">PER 5가 그대로여도 주가는 내린다 (모형)</text>
+<rect x="150" y="98" width="28" height="28" fill="#1F5FA8"/>
+<text x="188" y="120" font-size="24" fill="#333333">g = −10% (값이 맞았던 경우)</text>
+<rect x="560" y="98" width="28" height="28" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="598" y="120" font-size="24" fill="#333333">g = −20% (함정)</text>
+<line x1="70" y1="520" x2="980" y2="520" stroke="#444444" stroke-width="2"/>
+<rect x="90" y="170" width="56" height="350" fill="#1F5FA8"/>
+<text x="118" y="160" font-size="24" text-anchor="middle" fill="#1F5FA8">5.0</text>
+<rect x="154" y="170" width="56" height="350" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="182" y="160" font-size="24" text-anchor="middle" fill="#B35F00">5.0</text>
+<rect x="240" y="205" width="56" height="315" fill="#1F5FA8"/>
+<text x="268" y="195" font-size="24" text-anchor="middle" fill="#1F5FA8">4.5</text>
+<rect x="304" y="240" width="56" height="280" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="332" y="230" font-size="24" text-anchor="middle" fill="#B35F00">4.0</text>
+<rect x="390" y="236.5" width="56" height="283.5" fill="#1F5FA8"/>
+<text x="418" y="226" font-size="24" text-anchor="middle" fill="#1F5FA8">4.1</text>
+<rect x="454" y="296" width="56" height="224" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="482" y="286" font-size="24" text-anchor="middle" fill="#B35F00">3.2</text>
+<rect x="540" y="264.8" width="56" height="255.2" fill="#1F5FA8"/>
+<text x="568" y="255" font-size="24" text-anchor="middle" fill="#1F5FA8">3.6</text>
+<rect x="604" y="340.8" width="56" height="179.2" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="632" y="331" font-size="24" text-anchor="middle" fill="#B35F00">2.6</text>
+<rect x="690" y="290.4" width="56" height="229.6" fill="#1F5FA8"/>
+<text x="718" y="280" font-size="24" text-anchor="middle" fill="#1F5FA8">3.3</text>
+<rect x="754" y="376.6" width="56" height="143.4" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="782" y="367" font-size="24" text-anchor="middle" fill="#B35F00">2.0</text>
+<rect x="840" y="313.3" width="56" height="206.7" fill="#1F5FA8"/>
+<text x="868" y="303" font-size="24" text-anchor="middle" fill="#1F5FA8">3.0</text>
+<rect x="904" y="405.3" width="56" height="114.7" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="932" y="395" font-size="24" text-anchor="middle" fill="#B35F00">1.6</text>
+<text x="150" y="555" font-size="24" text-anchor="middle" fill="#333333">처음</text>
+<text x="300" y="555" font-size="24" text-anchor="middle" fill="#333333">1년 뒤</text>
+<text x="450" y="555" font-size="24" text-anchor="middle" fill="#333333">2년 뒤</text>
+<text x="600" y="555" font-size="24" text-anchor="middle" fill="#333333">3년 뒤</text>
+<text x="750" y="555" font-size="24" text-anchor="middle" fill="#333333">4년 뒤</text>
+<text x="900" y="555" font-size="24" text-anchor="middle" fill="#333333">5년 뒤</text>
+<text x="500" y="602" font-size="24" text-anchor="middle" fill="#8A8F98">단위 천 원 · 5년 동안 받은 배당: 파랑 4.1, 주황 3.4</text>
+</svg>

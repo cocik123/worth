@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" font-family="sans-serif">
+<rect width="1000" height="630" fill="#FFFFFF"/>
+<g stroke="#8A8F98" stroke-width="3" stroke-dasharray="8 6">
+<line x1="340" y1="150" x2="370" y2="250"/>
+<line x1="660" y1="150" x2="630" y2="250"/>
+<line x1="340" y1="450" x2="370" y2="350"/>
+<line x1="660" y1="450" x2="630" y2="350"/>
+</g>
+<rect x="370" y="250" width="260" height="100" rx="12" fill="#FFFFFF" stroke="#333333" stroke-width="3"/>
+<text x="500" y="292" font-size="30" font-weight="bold" text-anchor="middle" fill="#222222">한빛전자</text>
+<text x="500" y="332" font-size="24" text-anchor="middle" fill="#333333">(장부 = 지난 일)</text>
+<rect x="40" y="40" width="300" height="110" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3"/>
+<text x="190" y="85" font-size="28" font-weight="bold" text-anchor="middle" fill="#1F5FA8">경쟁사</text>
+<text x="190" y="128" font-size="24" text-anchor="middle" fill="#222222">누가 이기고 있나</text>
+<rect x="660" y="40" width="300" height="110" rx="10" fill="#FCEBD6" stroke="#E07B00" stroke-width="3"/>
+<text x="810" y="85" font-size="28" font-weight="bold" text-anchor="middle" fill="#9A5200">고객</text>
+<text x="810" y="128" font-size="24" text-anchor="middle" fill="#222222">다시 살 것인가</text>
+<rect x="40" y="450" width="300" height="110" rx="10" fill="#EEEFF1" stroke="#8A8F98" stroke-width="3"/>
+<text x="190" y="495" font-size="28" font-weight="bold" text-anchor="middle" fill="#4A4F58">납품사</text>
+<text x="190" y="538" font-size="24" text-anchor="middle" fill="#222222">주문이 늘고 있나</text>
+<rect x="660" y="450" width="300" height="110" rx="10" fill="#E8EFF8" stroke="#1F5FA8" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="810" y="495" font-size="28" font-weight="bold" text-anchor="middle" fill="#1F5FA8">업계 연구자</text>
+<text x="810" y="538" font-size="24" text-anchor="middle" fill="#222222">기술이 앞서 있나</text>
+<text x="500" y="605" font-size="24" text-anchor="middle" fill="#333333">정보원마다 아는 것이 다르고, 보는 쪽도 달라요 (모형)</text>
+</svg>

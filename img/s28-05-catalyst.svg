@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="12" stroke="#FFFFFF" stroke-width="4"/></pattern></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="30" font-weight="bold" text-anchor="middle" fill="#222222">무엇이 바뀌어야 함정에서 나오나 (모형)</text>
+<text x="500" y="92" font-size="24" text-anchor="middle" fill="#444444">이익을 쌓아 둔 한빛전자 · BPS 20,000원 · 자본비용 10%</text>
+<line x1="120" y1="520" x2="880" y2="520" stroke="#444444" stroke-width="2"/>
+<rect x="180" y="436.9" width="140" height="83.1" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="250" y="425" font-size="24" font-weight="bold" text-anchor="middle" fill="#B35F00">4,615원</text>
+<rect x="430" y="340" width="140" height="180" fill="#1F5FA8"/>
+<text x="500" y="328" font-size="24" font-weight="bold" text-anchor="middle" fill="#1F5FA8">10,000원</text>
+<rect x="680" y="160" width="140" height="360" fill="#1F5FA8"/>
+<text x="750" y="148" font-size="24" font-weight="bold" text-anchor="middle" fill="#1F5FA8">20,000원</text>
+<text x="375" y="395" font-size="24" text-anchor="middle" fill="#555555">+116.7%</text>
+<text x="625" y="290" font-size="24" text-anchor="middle" fill="#555555">+100%</text>
+<text x="250" y="558" font-size="24" text-anchor="middle" fill="#333333">지금 그대로</text>
+<text x="250" y="590" font-size="24" text-anchor="middle" fill="#8A8F98">PBR 0.23</text>
+<text x="500" y="558" font-size="24" text-anchor="middle" fill="#333333">번 돈을 모두 배당</text>
+<text x="500" y="590" font-size="24" text-anchor="middle" fill="#8A8F98">PBR 0.50</text>
+<text x="750" y="558" font-size="24" text-anchor="middle" fill="#333333">ROE 10%로 개선</text>
+<text x="750" y="590" font-size="24" text-anchor="middle" fill="#8A8F98">PBR 1.00</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" font-family="sans-serif">
+<rect width="1000" height="520" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" font-weight="bold" fill="#222">같은 100.3억 원이 오르려면 테마 사업은 얼마여야 하나 (모형)</text>
+<line x1="300" y1="100" x2="300" y2="430" stroke="#8A8F98" stroke-width="2"/>
+<text x="40" y="144" font-size="24" fill="#222">A · 직접 만든다</text>
+<text x="40" y="174" font-size="24" fill="#8A8F98">노출도 100%</text>
+<rect x="300" y="120" width="24.6" height="60" fill="#1F5FA8"/>
+<text x="337" y="160" font-size="24" fill="#222" font-weight="bold">100.3억 원</text>
+<text x="40" y="264" font-size="24" fill="#222">B · 30% 자회사</text>
+<text x="40" y="294" font-size="24" fill="#8A8F98">노출도 30%</text>
+<rect x="300" y="240" width="82" height="60" fill="#1F5FA8"/>
+<text x="394" y="280" font-size="24" fill="#222" font-weight="bold">334.3억 원</text>
+<text x="40" y="384" font-size="24" fill="#222">C · 지분의 지분</text>
+<text x="40" y="414" font-size="24" fill="#8A8F98">노출도 4.92%</text>
+<rect x="300" y="360" width="500" height="60" fill="#1F5FA8"/>
+<text x="812" y="400" font-size="24" fill="#222" font-weight="bold">2,038억 원</text>
+<text x="40" y="480" font-size="24" fill="#222">C는 신성델타테크의 지분 구조(52.52% × 9.37%)를 빌린 숫자예요</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="30" y="50" font-size="26" font-weight="bold" fill="#222222">한빛전자 모형: 순이익과 영업현금흐름 (억 원)</text>
+<rect x="560" y="92" width="30" height="24" fill="#1F5FA8"/>
+<text x="600" y="113" font-size="24" fill="#222222">순이익</text>
+<rect x="700" y="92" width="30" height="24" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="740" y="113" font-size="24" fill="#222222">영업현금흐름</text>
+<rect x="145" y="280" width="70" height="200" fill="#1F5FA8"/>
+<rect x="225" y="260" width="70" height="220" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="180" y="270" font-size="24" text-anchor="middle" fill="#222222">10</text>
+<text x="260" y="250" font-size="24" text-anchor="middle" fill="#222222">11</text>
+<rect x="355" y="200" width="70" height="280" fill="#1F5FA8"/>
+<rect x="435" y="280" width="70" height="200" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="390" y="190" font-size="24" text-anchor="middle" fill="#222222">14</text>
+<text x="470" y="270" font-size="24" text-anchor="middle" fill="#222222">10</text>
+<rect x="565" y="184" width="70" height="296" fill="#1F5FA8"/>
+<rect x="645" y="284" width="70" height="196" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="600" y="174" font-size="24" text-anchor="middle" fill="#222222">14.8</text>
+<text x="680" y="274" font-size="24" text-anchor="middle" fill="#222222">9.8</text>
+<rect x="775" y="168" width="70" height="312" fill="#1F5FA8"/>
+<rect x="855" y="288" width="70" height="192" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<text x="810" y="158" font-size="24" text-anchor="middle" fill="#222222">15.6</text>
+<text x="890" y="278" font-size="24" text-anchor="middle" fill="#222222">9.6</text>
+<line x1="80" y1="480" x2="960" y2="480" stroke="#8A8F98" stroke-width="2"/>
+<text x="220" y="515" font-size="24" text-anchor="middle" fill="#222222">0년째(정직)</text>
+<text x="430" y="515" font-size="24" text-anchor="middle" fill="#222222">1년째</text>
+<text x="640" y="515" font-size="24" text-anchor="middle" fill="#222222">2년째</text>
+<text x="850" y="515" font-size="24" text-anchor="middle" fill="#222222">3년째</text>
+<text x="500" y="565" font-size="24" text-anchor="middle" fill="#444444">이익 − 현금(발생액): −1 → 4 → 5 → 6억 원</text>
+</svg>

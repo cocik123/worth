@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="sans-serif">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FBE3C4"/><line x1="0" y1="0" x2="0" y2="12" stroke="#E07B00" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="30" y="50" font-size="26" font-weight="bold" fill="#222222">가짜 매출이 쌓이면 늘어나는 매출채권 회전일수 (모형)</text>
+<text x="30" y="100" font-size="24" fill="#444444">회색 점선: 정직한 한빛전자 54.8일 · 주황 빗금: 가짜 매출이 섞인 해</text>
+<rect x="160" y="335.6" width="120" height="164.4" fill="#1F5FA8"/>
+<rect x="370" y="291.5" width="120" height="208.5" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="580" y="231.5" width="120" height="268.5" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<rect x="790" y="162.2" width="120" height="337.8" fill="url(#h)" stroke="#E07B00" stroke-width="2"/>
+<line x1="80" y1="335.6" x2="960" y2="335.6" stroke="#8A8F98" stroke-width="3" stroke-dasharray="12 8"/>
+<line x1="80" y1="500" x2="960" y2="500" stroke="#8A8F98" stroke-width="2"/>
+<text x="220" y="325" font-size="24" text-anchor="middle" fill="#222222">54.8일</text>
+<text x="430" y="281" font-size="24" text-anchor="middle" fill="#222222">69.5일</text>
+<text x="640" y="221" font-size="24" text-anchor="middle" fill="#222222">89.5일</text>
+<text x="850" y="152" font-size="24" text-anchor="middle" fill="#222222">112.6일</text>
+<text x="220" y="535" font-size="24" text-anchor="middle" fill="#222222">0년째(정직)</text>
+<text x="430" y="535" font-size="24" text-anchor="middle" fill="#222222">1년째</text>
+<text x="640" y="535" font-size="24" text-anchor="middle" fill="#222222">2년째</text>
+<text x="850" y="535" font-size="24" text-anchor="middle" fill="#222222">3년째</text>
+<text x="500" y="580" font-size="24" text-anchor="middle" fill="#444444">매출채권 회전일수 = 매출채권 ÷ 매출 × 365</text>
+</svg>

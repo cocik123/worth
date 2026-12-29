@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="sans-serif">
+<defs><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#E07B00"/><line x1="0" y1="0" x2="0" y2="14" stroke="#FFFFFF" stroke-width="5"/></pattern></defs>
+<rect width="1000" height="570" fill="#FFFFFF"/>
+<text x="500" y="50" font-size="28" text-anchor="middle" fill="#222">전환사채 20억 원이 주식으로 바뀔 때 생기는 주식 수 (모형)</text>
+<text x="500" y="95" font-size="24" text-anchor="middle" fill="#444">주가가 처음 전환가의 70%(7,000원) 아래로 가도 전환가는 7,000원에서 멈춰요</text>
+<line x1="60" y1="470" x2="940" y2="470" stroke="#444" stroke-width="2"/>
+<rect x="105" y="250" width="110" height="220" fill="#1F5FA8"/>
+<text x="160" y="238" font-size="24" text-anchor="middle" fill="#222">200,000주</text>
+<rect x="275" y="226" width="110" height="244" fill="#1F5FA8"/>
+<text x="330" y="214" font-size="24" text-anchor="middle" fill="#222">222,222주</text>
+<rect x="445" y="195" width="110" height="275" fill="#1F5FA8"/>
+<text x="500" y="183" font-size="24" text-anchor="middle" fill="#222">250,000주</text>
+<rect x="615" y="156" width="110" height="314" fill="#1F5FA8"/>
+<text x="670" y="144" font-size="24" text-anchor="middle" fill="#222">285,714주</text>
+<rect x="785" y="156" width="110" height="314" fill="url(#h)"/>
+<text x="840" y="144" font-size="24" text-anchor="middle" fill="#222">285,714주</text>
+<rect x="808" y="186" width="64" height="36" fill="#FFFFFF"/>
+<text x="840" y="213" font-size="26" text-anchor="middle" fill="#222" font-weight="bold">하한</text>
+<text x="160" y="505" font-size="24" text-anchor="middle" fill="#222">주가 10,000</text>
+<text x="160" y="537" font-size="24" text-anchor="middle" fill="#555">전환가 10,000</text>
+<text x="330" y="505" font-size="24" text-anchor="middle" fill="#222">주가 9,000</text>
+<text x="330" y="537" font-size="24" text-anchor="middle" fill="#555">전환가 9,000</text>
+<text x="500" y="505" font-size="24" text-anchor="middle" fill="#222">주가 8,000</text>
+<text x="500" y="537" font-size="24" text-anchor="middle" fill="#555">전환가 8,000</text>
+<text x="670" y="505" font-size="24" text-anchor="middle" fill="#222">주가 7,000</text>
+<text x="670" y="537" font-size="24" text-anchor="middle" fill="#555">전환가 7,000</text>
+<text x="840" y="505" font-size="24" text-anchor="middle" fill="#222">주가 6,000</text>
+<text x="840" y="537" font-size="24" text-anchor="middle" fill="#555">전환가 7,000</text>
+</svg>
